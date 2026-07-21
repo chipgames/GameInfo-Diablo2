@@ -1,0 +1,477 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameId": "diablo-2-resurrected",
+  "type": "runes",
+  "generatedAt": "2026-07-21T00:00:00.000Z",
+  "gameVersion": "TBD",
+  "source": {
+    "method": "manual",
+    "nameLocalizationUrl": "https://news.blizzard.com/ko-kr/article/23721822/ii-hell",
+    "note": "한국어 룬 이름은 블리자드 코리아의 출시 번역 변경 공지와 게임 내 표기를 기준으로 교정. 장착 효과는 게시 전 현재 패치 기준 추가 검수 필요."
+  },
+  "items": [
+    {
+      "number": 1,
+      "key": "el",
+      "name": "엘 (El)",
+      "nameEn": "El",
+      "requiredLevel": 11,
+      "tier": "low",
+      "effects": {
+        "weapon": "+50 공격 정확도(AR), +1 광원 반경",
+        "armorHelm": "+15 방어력, +1 광원 반경",
+        "shield": "+15 방어력, +1 광원 반경"
+      },
+      "verified": false
+    },
+    {
+      "number": 2,
+      "key": "eld",
+      "name": "엘드 (Eld)",
+      "nameEn": "Eld",
+      "requiredLevel": 11,
+      "tier": "low",
+      "effects": {
+        "weapon": "언데드에게 +75% 피해, 언데드 상대 +50 AR",
+        "armorHelm": "체력(스태미나) 소모 15% 감소",
+        "shield": "+7% 블록 확률"
+      },
+      "verified": false
+    },
+    {
+      "number": 3,
+      "key": "tir",
+      "name": "티르 (Tir)",
+      "nameEn": "Tir",
+      "requiredLevel": 13,
+      "tier": "low",
+      "effects": {
+        "weapon": "처치 시 +2 마나",
+        "armorHelm": "처치 시 +2 마나",
+        "shield": "처치 시 +2 마나"
+      },
+      "verified": false
+    },
+    {
+      "number": 4,
+      "key": "nef",
+      "name": "네프 (Nef)",
+      "nameEn": "Nef",
+      "requiredLevel": 13,
+      "tier": "low",
+      "effects": {
+        "weapon": "넉백",
+        "armorHelm": "원거리 공격에 대한 +30 방어력",
+        "shield": "원거리 공격에 대한 +30 방어력"
+      },
+      "verified": false
+    },
+    {
+      "number": 5,
+      "key": "eth",
+      "name": "에드 (Eth)",
+      "nameEn": "Eth",
+      "requiredLevel": 15,
+      "tier": "low",
+      "effects": {
+        "weapon": "대상 방어력 -25%",
+        "armorHelm": "마나 재생 15%",
+        "shield": "마나 재생 15%"
+      },
+      "verified": false
+    },
+    {
+      "number": 6,
+      "key": "ith",
+      "name": "아이드 (Ith)",
+      "nameEn": "Ith",
+      "requiredLevel": 15,
+      "tier": "low",
+      "effects": {
+        "weapon": "+9 최대 피해",
+        "armorHelm": "받는 피해의 15%를 마나로 전환",
+        "shield": "받는 피해의 15%를 마나로 전환"
+      },
+      "verified": false
+    },
+    {
+      "number": 7,
+      "key": "tal",
+      "name": "탈 (Tal)",
+      "nameEn": "Tal",
+      "requiredLevel": 17,
+      "tier": "low",
+      "effects": {
+        "weapon": "5초간 +75 독 피해",
+        "armorHelm": "+30% 독 저항",
+        "shield": "+35% 독 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 8,
+      "key": "ral",
+      "name": "랄 (Ral)",
+      "nameEn": "Ral",
+      "requiredLevel": 19,
+      "tier": "low",
+      "effects": {
+        "weapon": "+5-30 화염 피해",
+        "armorHelm": "+30% 화염 저항",
+        "shield": "+35% 화염 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 9,
+      "key": "ort",
+      "name": "오르트 (Ort)",
+      "nameEn": "Ort",
+      "requiredLevel": 21,
+      "tier": "low",
+      "effects": {
+        "weapon": "+1-50 번개 피해",
+        "armorHelm": "+30% 번개 저항",
+        "shield": "+35% 번개 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 10,
+      "key": "thul",
+      "name": "주울 (Thul)",
+      "nameEn": "Thul",
+      "requiredLevel": 23,
+      "tier": "low",
+      "effects": {
+        "weapon": "+3-14 냉기 피해",
+        "armorHelm": "+30% 냉기 저항",
+        "shield": "+35% 냉기 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 11,
+      "key": "amn",
+      "name": "앰 (Amn)",
+      "nameEn": "Amn",
+      "requiredLevel": 25,
+      "tier": "low",
+      "effects": {
+        "weapon": "타격 시 생명력 흡수 7%",
+        "armorHelm": "공격자에게 14 피해",
+        "shield": "공격자에게 14 피해"
+      },
+      "verified": false
+    },
+    {
+      "number": 12,
+      "key": "sol",
+      "name": "솔 (Sol)",
+      "nameEn": "Sol",
+      "requiredLevel": 27,
+      "tier": "mid",
+      "effects": {
+        "weapon": "+9 최소 피해",
+        "armorHelm": "받는 피해 7 감소",
+        "shield": "받는 피해 7 감소"
+      },
+      "verified": false
+    },
+    {
+      "number": 13,
+      "key": "shael",
+      "name": "샤엘 (Shael)",
+      "nameEn": "Shael",
+      "requiredLevel": 29,
+      "tier": "mid",
+      "effects": {
+        "weapon": "+20% 공격 속도(IAS)",
+        "armorHelm": "+20% 피격 회복 속도(FHR)",
+        "shield": "+20% 블록 속도(FBR)"
+      },
+      "verified": false
+    },
+    {
+      "number": 14,
+      "key": "dol",
+      "name": "돌 (Dol)",
+      "nameEn": "Dol",
+      "requiredLevel": 31,
+      "tier": "mid",
+      "effects": {
+        "weapon": "타격 시 25% 확률로 적 도주",
+        "armorHelm": "생명력 재생 +7",
+        "shield": "생명력 재생 +7"
+      },
+      "verified": false
+    },
+    {
+      "number": 15,
+      "key": "hel",
+      "name": "헬 (Hel)",
+      "nameEn": "Hel",
+      "requiredLevel": null,
+      "tier": "mid",
+      "effects": {
+        "weapon": "요구 조건 -20%",
+        "armorHelm": "요구 조건 -15%",
+        "shield": "요구 조건 -15%"
+      },
+      "note": "착용 요구 레벨 없음",
+      "verified": false
+    },
+    {
+      "number": 16,
+      "key": "io",
+      "name": "이오 (Io)",
+      "nameEn": "Io",
+      "requiredLevel": 35,
+      "tier": "mid",
+      "effects": {
+        "weapon": "+10 활력",
+        "armorHelm": "+10 활력",
+        "shield": "+10 활력"
+      },
+      "verified": false
+    },
+    {
+      "number": 17,
+      "key": "lum",
+      "name": "룸 (Lum)",
+      "nameEn": "Lum",
+      "requiredLevel": 37,
+      "tier": "mid",
+      "effects": {
+        "weapon": "+10 에너지",
+        "armorHelm": "+10 에너지",
+        "shield": "+10 에너지"
+      },
+      "verified": false
+    },
+    {
+      "number": 18,
+      "key": "ko",
+      "name": "코 (Ko)",
+      "nameEn": "Ko",
+      "requiredLevel": 39,
+      "tier": "mid",
+      "effects": {
+        "weapon": "+10 민첩성",
+        "armorHelm": "+10 민첩성",
+        "shield": "+10 민첩성"
+      },
+      "verified": false
+    },
+    {
+      "number": 19,
+      "key": "fal",
+      "name": "팔 (Fal)",
+      "nameEn": "Fal",
+      "requiredLevel": 41,
+      "tier": "mid",
+      "effects": {
+        "weapon": "+10 힘",
+        "armorHelm": "+10 힘",
+        "shield": "+10 힘"
+      },
+      "verified": false
+    },
+    {
+      "number": 20,
+      "key": "lem",
+      "name": "렘 (Lem)",
+      "nameEn": "Lem",
+      "requiredLevel": 43,
+      "tier": "mid",
+      "effects": {
+        "weapon": "몬스터 골드 획득 +75%",
+        "armorHelm": "몬스터 골드 획득 +50%",
+        "shield": "몬스터 골드 획득 +50%"
+      },
+      "verified": false
+    },
+    {
+      "number": 21,
+      "key": "pul",
+      "name": "풀 (Pul)",
+      "nameEn": "Pul",
+      "requiredLevel": 45,
+      "tier": "mid",
+      "effects": {
+        "weapon": "악마에게 +75% 피해, 악마 상대 +100 AR",
+        "armorHelm": "+30% 방어력 증가",
+        "shield": "+30% 방어력 증가"
+      },
+      "verified": false
+    },
+    {
+      "number": 22,
+      "key": "um",
+      "name": "우움 (Um)",
+      "nameEn": "Um",
+      "requiredLevel": 47,
+      "tier": "mid",
+      "effects": {
+        "weapon": "25% 확률로 상처 벌리기(Open Wounds)",
+        "armorHelm": "+15% 모든 저항",
+        "shield": "+22% 모든 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 23,
+      "key": "mal",
+      "name": "말 (Mal)",
+      "nameEn": "Mal",
+      "requiredLevel": 49,
+      "tier": "high",
+      "effects": {
+        "weapon": "몬스터 회복 차단",
+        "armorHelm": "마법 피해 7 감소",
+        "shield": "마법 피해 7 감소"
+      },
+      "verified": false
+    },
+    {
+      "number": 24,
+      "key": "ist",
+      "name": "이스트 (Ist)",
+      "nameEn": "Ist",
+      "requiredLevel": 51,
+      "tier": "high",
+      "effects": {
+        "weapon": "매직 아이템 획득 확률 +30%",
+        "armorHelm": "매직 아이템 획득 확률 +25%",
+        "shield": "매직 아이템 획득 확률 +25%"
+      },
+      "verified": false
+    },
+    {
+      "number": 25,
+      "key": "gul",
+      "name": "굴 (Gul)",
+      "nameEn": "Gul",
+      "requiredLevel": 53,
+      "tier": "high",
+      "effects": {
+        "weapon": "공격 정확도 +20%",
+        "armorHelm": "+5% 최대 독 저항",
+        "shield": "+5% 최대 독 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 26,
+      "key": "vex",
+      "name": "벡스 (Vex)",
+      "nameEn": "Vex",
+      "requiredLevel": 55,
+      "tier": "high",
+      "effects": {
+        "weapon": "타격 시 마나 흡수 7%",
+        "armorHelm": "+5% 최대 화염 저항",
+        "shield": "+5% 최대 화염 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 27,
+      "key": "ohm",
+      "name": "오움 (Ohm)",
+      "nameEn": "Ohm",
+      "requiredLevel": 57,
+      "tier": "high",
+      "effects": {
+        "weapon": "+50% 피해 증가",
+        "armorHelm": "+5% 최대 냉기 저항",
+        "shield": "+5% 최대 냉기 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 28,
+      "key": "lo",
+      "name": "로 (Lo)",
+      "nameEn": "Lo",
+      "requiredLevel": 59,
+      "tier": "high",
+      "effects": {
+        "weapon": "20% 치명타(Deadly Strike)",
+        "armorHelm": "+5% 최대 번개 저항",
+        "shield": "+5% 최대 번개 저항"
+      },
+      "verified": false
+    },
+    {
+      "number": 29,
+      "key": "sur",
+      "name": "수르 (Sur)",
+      "nameEn": "Sur",
+      "requiredLevel": 61,
+      "tier": "high",
+      "effects": {
+        "weapon": "타격 시 대상 실명",
+        "armorHelm": "최대 마나 5% 증가",
+        "shield": "+50 마나"
+      },
+      "verified": false
+    },
+    {
+      "number": 30,
+      "key": "ber",
+      "name": "베르 (Ber)",
+      "nameEn": "Ber",
+      "requiredLevel": 63,
+      "tier": "high",
+      "effects": {
+        "weapon": "20% 확률로 강타(Crushing Blow)",
+        "armorHelm": "받는 피해 8% 감소",
+        "shield": "받는 피해 8% 감소"
+      },
+      "verified": false
+    },
+    {
+      "number": 31,
+      "key": "jah",
+      "name": "자 (Jah)",
+      "nameEn": "Jah",
+      "requiredLevel": 65,
+      "tier": "high",
+      "effects": {
+        "weapon": "대상 방어력 무시",
+        "armorHelm": "최대 생명력 5% 증가",
+        "shield": "+50 생명력"
+      },
+      "verified": false
+    },
+    {
+      "number": 32,
+      "key": "cham",
+      "name": "참 (Cham)",
+      "nameEn": "Cham",
+      "requiredLevel": 67,
+      "tier": "high",
+      "effects": {
+        "weapon": "대상 빙결 +3",
+        "armorHelm": "빙결되지 않음",
+        "shield": "빙결되지 않음"
+      },
+      "verified": false
+    },
+    {
+      "number": 33,
+      "key": "zod",
+      "name": "조드 (Zod)",
+      "nameEn": "Zod",
+      "requiredLevel": 69,
+      "tier": "high",
+      "effects": {
+        "weapon": "파괴되지 않음(Indestructible)",
+        "armorHelm": "파괴되지 않음(Indestructible)",
+        "shield": "파괴되지 않음(Indestructible)"
+      },
+      "verified": false
+    }
+  ]
+}
