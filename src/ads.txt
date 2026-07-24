@@ -1,3 +1,4 @@
-# 주의: AdSense가 참조하는 ads.txt는 루트 도메인(https://chipgames.github.io/ads.txt)이다.
-# 프로젝트 하위 경로의 ads.txt는 인식되지 않으므로 아래 라인을 루트 ads.txt에도 반영해야 한다.
+# GameInfo-Diablo2 project copy
+# AdSense crawls the domain root first: https://chipgames.github.io/ads.txt
+# This file is also published at: https://chipgames.github.io/GameInfo-Diablo2/ads.txt
 google.com, pub-2533613198240039, DIRECT, f08c47fec0942fa0
