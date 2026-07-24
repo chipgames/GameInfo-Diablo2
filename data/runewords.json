@@ -1,0 +1,1178 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameId": "diablo-2-resurrected",
+  "type": "runewords",
+  "generatedAt": "2026-07-24T00:00:00.000Z",
+  "gameVersion": "TBD",
+  "source": {
+    "method": "manual",
+    "nameLocalizationNote": "룬어 한국어 명칭은 디아블로 2: 레저렉션 게임 내 표기(공식 현지화) 기준. 커뮤니티 음역/약칭은 aliases에만 둠.",
+    "nameLocalizationUrl": "https://news.blizzard.com/ko-kr/article/23721822/ii-hell",
+    "note": "인기·자주 찾는 룬어 초안. 룬 순서·수치·허용 베이스는 게시 전 현재 패치 기준 추가 검수 필요.",
+    "effectsLocalizationNote": "효과 문구는 디아블로 2: 레저렉션 공식 한국어 옵션 표기 스타일로 정리한 초안. 수치는 검수 전(verified:false)."
+  },
+  "items": [
+    {
+      "id": "spirit",
+      "name": "영혼 (Spirit)",
+      "nameEn": "Spirit",
+      "aliases": [
+        "스피릿",
+        "스피리트"
+      ],
+      "runes": [
+        "tal",
+        "thul",
+        "ort",
+        "amn"
+      ],
+      "sockets": 4,
+      "bases": [
+        "검",
+        "방패"
+      ],
+      "category": "mixed",
+      "reqLevel": 25,
+      "effects": [
+        "모든 기술 +2",
+        "시전 속도 +25~35% (가변)",
+        "타격 회복 속도 +55%",
+        "원거리 공격 방어력 +250",
+        "활력 +22",
+        "마나 +89~112 (가변)",
+        "마법 흡수 +3~8 (가변)",
+        "방패: 냉기/번개/독 저항 +35%, 공격자가 피해를 14 받음",
+        "무기: 번개·냉기·독 피해 추가, 적중당 생명력 7% 훔침"
+      ],
+      "verified": false
+    },
+    {
+      "id": "insight",
+      "name": "통찰 (Insight)",
+      "nameEn": "Insight",
+      "aliases": [
+        "통찰력",
+        "인사이트",
+        "인싸"
+      ],
+      "runes": [
+        "ral",
+        "tir",
+        "tal",
+        "sol"
+      ],
+      "sockets": 4,
+      "bases": [
+        "폴암",
+        "지팡이"
+      ],
+      "category": "weapon",
+      "reqLevel": 27,
+      "effects": [
+        "장착 시 12~17 레벨 명상 오라 효과 적용 (가변)",
+        "시전 속도 +35%",
+        "피해 +200~260% 증가 (가변)",
+        "최소 피해 +9",
+        "명중률 보너스 180~250% (가변)",
+        "화염 피해 5-30 추가",
+        "독 피해 +75 (5초에 걸쳐)",
+        "치명타 +1~6 (가변)",
+        "모든 능력치 +5",
+        "적 처치 시 마나 +2"
+      ],
+      "verified": false
+    },
+    {
+      "id": "enigma",
+      "name": "수수께끼 (Enigma)",
+      "nameEn": "Enigma",
+      "aliases": [
+        "에니그마",
+        "에니"
+      ],
+      "runes": [
+        "jah",
+        "ber",
+        "ber"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 65,
+      "effects": [
+        "모든 기술 +2",
+        "달리기/걷기 속도 +45%",
+        "+1 순간이동",
+        "방어력 +750~775 (가변)",
+        "힘 +(캐릭터 레벨에 비례, 최대 +74)",
+        "최대 생명력 5% 증가",
+        "피해 8% 감소",
+        "적 처치 시 생명력 +14",
+        "받는 피해의 15%만큼 마나 회복",
+        "마법 아이템 발견 확률 +(캐릭터 레벨에 비례)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "heart-of-the-oak",
+      "name": "참나무의 심장 (Heart of the Oak)",
+      "nameEn": "Heart of the Oak",
+      "aliases": [
+        "호크",
+        "HOTO",
+        "오심",
+        "오크의 심장"
+      ],
+      "runes": [
+        "ko",
+        "vex",
+        "pul",
+        "thul"
+      ],
+      "sockets": 4,
+      "bases": [
+        "지팡이",
+        "철퇴"
+      ],
+      "category": "weapon",
+      "reqLevel": 55,
+      "effects": [
+        "모든 기술 +3",
+        "시전 속도 +40%",
+        "악마에게 주는 피해 +75%",
+        "악마에 대한 명중률 +100",
+        "냉기 피해 3-14 추가",
+        "적중당 마나 7% 훔침",
+        "민첩 +10",
+        "생명력 회복 +20",
+        "최대 마나 15% 증가",
+        "모든 저항 +30~40 (가변)",
+        "4 레벨 참나무 현자 (충전)",
+        "14 레벨 큰까마귀 (충전)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "call-to-arms",
+      "name": "소집 (Call to Arms)",
+      "nameEn": "Call to Arms",
+      "aliases": [
+        "CTA",
+        "콜투",
+        "콜투암스"
+      ],
+      "runes": [
+        "amn",
+        "ral",
+        "mal",
+        "ist",
+        "ohm"
+      ],
+      "sockets": 5,
+      "bases": [
+        "무기"
+      ],
+      "category": "weapon",
+      "reqLevel": 57,
+      "effects": [
+        "모든 기술 +1",
+        "공격 속도 +40%",
+        "피해 +250~290% 증가 (가변)",
+        "화염 피해 5-30 추가",
+        "적중당 생명력 7% 훔침",
+        "+2~6 전투 명령 (가변)",
+        "+1~6 전투 지시 (가변)",
+        "+1~4 전투의 함성 (가변)",
+        "괴물 회복 저지",
+        "생명력 회복 +12",
+        "마법 아이템 발견 확률 30% 증가"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fortitude",
+      "name": "인내 (Fortitude)",
+      "nameEn": "Fortitude",
+      "aliases": [
+        "포티"
+      ],
+      "runes": [
+        "el",
+        "sol",
+        "dol",
+        "lo"
+      ],
+      "sockets": 4,
+      "bases": [
+        "무기",
+        "갑옷"
+      ],
+      "category": "mixed",
+      "reqLevel": 59,
+      "effects": [
+        "피격 시 20% 확률로 15 레벨 냉기 갑옷 시전",
+        "시전 속도 +25%",
+        "피해 +300% 증가",
+        "방어력 +200% 증가 (갑옷)",
+        "모든 저항 +25~30 (가변)",
+        "생명력 +(캐릭터 레벨에 비례)",
+        "갑옷: 피해 7 감소, 생명력 회복 +7",
+        "무기: 치명적 공격 20%, 명중률 +50"
+      ],
+      "verified": false
+    },
+    {
+      "id": "grief",
+      "name": "슬픔 (Grief)",
+      "nameEn": "Grief",
+      "aliases": [
+        "그리프",
+        "깊은 고뇌"
+      ],
+      "runes": [
+        "eth",
+        "tir",
+        "lo",
+        "mal",
+        "ral"
+      ],
+      "sockets": 5,
+      "bases": [
+        "검",
+        "도끼"
+      ],
+      "category": "weapon",
+      "reqLevel": 59,
+      "effects": [
+        "타격 시 35% 확률로 15 레벨 맹독 시전",
+        "공격 속도 +30~40% (가변)",
+        "피해 +340~400 (가변)",
+        "대상의 방어력 무시",
+        "대상의 방어력 -25%",
+        "화염 피해 5-30 추가",
+        "적의 독 저항 -20~25% (가변)",
+        "치명적 공격 20%",
+        "괴물 회복 저지",
+        "적 처치 시 마나 +2",
+        "적 처치 시 생명력 +10~15 (가변)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "infinity",
+      "name": "무한 (Infinity)",
+      "nameEn": "Infinity",
+      "aliases": [
+        "인피",
+        "무한의 공간"
+      ],
+      "runes": [
+        "ber",
+        "mal",
+        "ber",
+        "ist"
+      ],
+      "sockets": 4,
+      "bases": [
+        "폴암"
+      ],
+      "category": "weapon",
+      "reqLevel": 63,
+      "effects": [
+        "적 처치 시 50% 확률로 20 레벨 연쇄 번개 시전",
+        "장착 시 12 레벨 선고 오라 효과 적용",
+        "달리기/걷기 속도 +35%",
+        "피해 +255~325% 증가 (가변)",
+        "적의 번개 저항 -45~55% (가변)",
+        "강타 확률 40%",
+        "괴물 회복 저지",
+        "활력 +(캐릭터 레벨에 비례)",
+        "마법 아이템 발견 확률 30% 증가"
+      ],
+      "verified": false
+    },
+    {
+      "id": "faith",
+      "name": "신념 (Faith)",
+      "nameEn": "Faith",
+      "aliases": [
+        "페이스",
+        "신뢰"
+      ],
+      "runes": [
+        "ohm",
+        "jah",
+        "lem",
+        "eld"
+      ],
+      "sockets": 4,
+      "bases": [
+        "활",
+        "석궁"
+      ],
+      "category": "weapon",
+      "reqLevel": 65,
+      "effects": [
+        "장착 시 12~15 레벨 광신 오라 효과 적용 (가변)",
+        "모든 기술 +1~2 (가변)",
+        "피해 +330% 증가",
+        "대상의 방어력 무시",
+        "명중률 보너스 300%",
+        "언데드에게 주는 피해 +75%",
+        "언데드에 대한 명중률 +50",
+        "화염 피해 +120",
+        "모든 저항 +15",
+        "처치 시 10% 확률로 되돌아온 자 소생"
+      ],
+      "verified": false
+    },
+    {
+      "id": "breath-of-the-dying",
+      "name": "죽어가는 자의 숨결 (Breath of the Dying)",
+      "nameEn": "Breath of the Dying",
+      "aliases": [
+        "봇디",
+        "BotD",
+        "죽숨",
+        "죽음의 숨결"
+      ],
+      "runes": [
+        "vex",
+        "hel",
+        "el",
+        "eld",
+        "zod",
+        "eth"
+      ],
+      "sockets": 6,
+      "bases": [
+        "무기"
+      ],
+      "category": "weapon",
+      "reqLevel": 69,
+      "effects": [
+        "적 처치 시 50% 확률로 20 레벨 맹독 확산 시전",
+        "파괴 불가",
+        "공격 속도 +60%",
+        "피해 +350~400% 증가 (가변)",
+        "대상의 방어력 -25%",
+        "명중률 +50",
+        "언데드에게 주는 피해 +200%",
+        "언데드에 대한 명중률 +50",
+        "적중당 마나 7% 훔침",
+        "적중당 생명력 12~15% 훔침 (가변)",
+        "괴물 회복 저지",
+        "모든 능력치 +30",
+        "착용 조건 -20%"
+      ],
+      "verified": false
+    },
+    {
+      "id": "chains-of-honor",
+      "name": "명예의 굴레 (Chains of Honor)",
+      "nameEn": "Chains of Honor",
+      "aliases": [
+        "COH",
+        "명굴"
+      ],
+      "runes": [
+        "dol",
+        "um",
+        "ber",
+        "ist"
+      ],
+      "sockets": 4,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 63,
+      "effects": [
+        "모든 기술 +2",
+        "악마에게 주는 피해 +200%",
+        "언데드에게 주는 피해 +100%",
+        "적중당 생명력 8% 훔침",
+        "방어력 +70% 증가",
+        "힘 +20",
+        "생명력 회복 +7",
+        "모든 저항 +65",
+        "피해 8% 감소",
+        "마법 아이템 발견 확률 25% 증가"
+      ],
+      "verified": false
+    },
+    {
+      "id": "duress",
+      "name": "협박 (Duress)",
+      "nameEn": "Duress",
+      "aliases": [
+        "듀레스"
+      ],
+      "runes": [
+        "shael",
+        "um",
+        "thul"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 47,
+      "effects": [
+        "타격 회복 속도 +40%",
+        "피해 +10~20% 증가 (가변)",
+        "강타 확률 15%",
+        "상처 악화 확률 33%",
+        "방어력 +150~200% 증가 (가변)",
+        "지구력 고갈 속도 -20%",
+        "냉기 저항 +45%",
+        "번개/화염/독 저항 +15%",
+        "물리 피해 감소 관련 옵션은 검수 필요"
+      ],
+      "verified": false
+    },
+    {
+      "id": "treachery",
+      "name": "배신 (Treachery)",
+      "nameEn": "Treachery",
+      "aliases": [
+        "트레처리"
+      ],
+      "runes": [
+        "shael",
+        "thul",
+        "lem"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 43,
+      "effects": [
+        "피격 시 5% 확률로 15 레벨 흐리기 시전",
+        "타격 시 25% 확률로 15 레벨 맹독 시전",
+        "암살자 기술 레벨 +2",
+        "공격 속도 +45%",
+        "타격 회복 속도 +20%",
+        "냉기 저항 +30%",
+        "괴물에게서 얻는 금화 50% 증가"
+      ],
+      "verified": false
+    },
+    {
+      "id": "stealth",
+      "name": "잠행 (Stealth)",
+      "nameEn": "Stealth",
+      "aliases": [
+        "스텔스"
+      ],
+      "runes": [
+        "tal",
+        "eth"
+      ],
+      "sockets": 2,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 17,
+      "effects": [
+        "달리기/걷기 속도 +25%",
+        "시전 속도 +25%",
+        "타격 회복 속도 +25%",
+        "민첩 +6",
+        "마나 재생 15%",
+        "최대 지구력 +15",
+        "독 저항 +30%",
+        "마법 피해 3 감소"
+      ],
+      "verified": false
+    },
+    {
+      "id": "smoke",
+      "name": "연기 (Smoke)",
+      "nameEn": "Smoke",
+      "aliases": [
+        "스모크"
+      ],
+      "runes": [
+        "nef",
+        "lum"
+      ],
+      "sockets": 2,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 37,
+      "effects": [
+        "타격 회복 속도 +20%",
+        "방어력 +75% 증가",
+        "원거리 공격 방어력 +280",
+        "마력 +10",
+        "모든 저항 +50",
+        "시야 -1",
+        "6 레벨 약화 (충전)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lore",
+      "name": "전승 (Lore)",
+      "nameEn": "Lore",
+      "aliases": [
+        "학식",
+        "로어"
+      ],
+      "runes": [
+        "ort",
+        "sol"
+      ],
+      "sockets": 2,
+      "bases": [
+        "투구"
+      ],
+      "category": "helm",
+      "reqLevel": 27,
+      "effects": [
+        "모든 기술 +1",
+        "마력 +10",
+        "번개 저항 +30%",
+        "피해 7 감소",
+        "적 처치 시 마나 +2",
+        "시야 +2"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rhyme",
+      "name": "각운 (Rhyme)",
+      "nameEn": "Rhyme",
+      "aliases": [
+        "제왕운시",
+        "라임"
+      ],
+      "runes": [
+        "shael",
+        "eth"
+      ],
+      "sockets": 2,
+      "bases": [
+        "방패"
+      ],
+      "category": "shield",
+      "reqLevel": 29,
+      "effects": [
+        "막기 속도 +40%",
+        "막기 확률 20% 증가",
+        "마나 재생 15%",
+        "모든 저항 +25",
+        "빙결되지 않음",
+        "괴물에게서 얻는 금화 50% 증가",
+        "마법 아이템 발견 확률 25% 증가"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ancients-pledge",
+      "name": "고대인의 서약 (Ancient's Pledge)",
+      "nameEn": "Ancient's Pledge",
+      "aliases": [
+        "ANC",
+        "고대인의서약"
+      ],
+      "runes": [
+        "ral",
+        "ort",
+        "tal"
+      ],
+      "sockets": 3,
+      "bases": [
+        "방패"
+      ],
+      "category": "shield",
+      "reqLevel": 21,
+      "effects": [
+        "방어력 +50% 증가",
+        "냉기 저항 +43%",
+        "번개 저항 +48%",
+        "화염 저항 +48%",
+        "독 저항 +48%",
+        "받는 피해의 10%만큼 마나 회복"
+      ],
+      "verified": false
+    },
+    {
+      "id": "leaf",
+      "name": "잎새 (Leaf)",
+      "nameEn": "Leaf",
+      "aliases": [
+        "꽃잎",
+        "리프"
+      ],
+      "runes": [
+        "tir",
+        "ral"
+      ],
+      "sockets": 2,
+      "bases": [
+        "지팡이"
+      ],
+      "category": "weapon",
+      "reqLevel": 19,
+      "effects": [
+        "화염 기술 +3",
+        "화염 피해 5-30 추가",
+        "+3 지옥불 / 온기 / 화염탄 (원소술사 전용, 가변)",
+        "방어력 +(캐릭터 레벨에 비례)",
+        "냉기 저항 +33%",
+        "적 처치 시 마나 +2"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zephyr",
+      "name": "서풍 (Zephyr)",
+      "nameEn": "Zephyr",
+      "aliases": [
+        "제퍼",
+        "제피르"
+      ],
+      "runes": [
+        "ort",
+        "eth"
+      ],
+      "sockets": 2,
+      "bases": [
+        "미사일 무기"
+      ],
+      "category": "weapon",
+      "reqLevel": 21,
+      "effects": [
+        "피격 시 7% 확률로 1 레벨 돌개바람 시전",
+        "달리기/걷기 속도 +25%",
+        "공격 속도 +25%",
+        "피해 +33% 증가",
+        "대상의 방어력 -25%",
+        "명중률 +66",
+        "번개 피해 1-50 추가",
+        "방어력 +25"
+      ],
+      "verified": false
+    },
+    {
+      "id": "strength",
+      "name": "강함 (Strength)",
+      "nameEn": "Strength",
+      "aliases": [
+        "스트렝스"
+      ],
+      "runes": [
+        "amn",
+        "tir"
+      ],
+      "sockets": 2,
+      "bases": [
+        "근접 무기"
+      ],
+      "category": "weapon",
+      "reqLevel": 25,
+      "effects": [
+        "피해 +35% 증가",
+        "적중당 생명력 7% 훔침",
+        "강타 확률 25%",
+        "힘 +20",
+        "활력 +10",
+        "적 처치 시 마나 +2"
+      ],
+      "verified": false
+    },
+    {
+      "id": "honor",
+      "name": "명예 (Honor)",
+      "nameEn": "Honor",
+      "aliases": [
+        "아너"
+      ],
+      "runes": [
+        "amn",
+        "el",
+        "ith",
+        "tir",
+        "sol"
+      ],
+      "sockets": 5,
+      "bases": [
+        "근접 무기"
+      ],
+      "category": "weapon",
+      "reqLevel": 27,
+      "effects": [
+        "모든 기술 +1",
+        "피해 +160% 증가",
+        "최소 피해 +9",
+        "최대 피해 +9",
+        "치명적 공격 25%",
+        "명중률 +250",
+        "적중당 생명력 7% 훔침",
+        "힘 +10",
+        "생명력 회복 +10",
+        "적 처치 시 마나 +2",
+        "시야 +1"
+      ],
+      "verified": false
+    },
+    {
+      "id": "obedience",
+      "name": "순종 (Obedience)",
+      "nameEn": "Obedience",
+      "aliases": [
+        "오비"
+      ],
+      "runes": [
+        "hel",
+        "ko",
+        "thul",
+        "eth",
+        "fal"
+      ],
+      "sockets": 5,
+      "bases": [
+        "폴암"
+      ],
+      "category": "weapon",
+      "reqLevel": 41,
+      "effects": [
+        "적 처치 시 30% 확률로 21 레벨 마법부여 시전",
+        "타격 회복 속도 +40%",
+        "피해 +370% 증가",
+        "대상의 방어력 -25%",
+        "적의 화염 저항 -25%",
+        "강타 확률 40%",
+        "방어력 +200~300 (가변)",
+        "힘 +10 / 민첩 +10",
+        "모든 저항 +20~30 (가변)",
+        "착용 조건 -20%"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crescent-moon",
+      "name": "초승달 (Crescent Moon)",
+      "nameEn": "Crescent Moon",
+      "aliases": [
+        "크레센트"
+      ],
+      "runes": [
+        "shael",
+        "um",
+        "tir"
+      ],
+      "sockets": 3,
+      "bases": [
+        "도끼",
+        "검",
+        "폴암"
+      ],
+      "category": "weapon",
+      "reqLevel": 47,
+      "effects": [
+        "타격 시 10% 확률로 17 레벨 연쇄 번개 시전",
+        "타격 시 7% 확률로 13 레벨 전자기장 시전",
+        "공격 속도 +20%",
+        "피해 +180~220% 증가 (가변)",
+        "대상의 방어력 무시",
+        "적의 번개 저항 -35%",
+        "상처 악화 확률 25%",
+        "마법 흡수 +9~11 (가변)",
+        "적 처치 시 마나 +2"
+      ],
+      "verified": false
+    },
+    {
+      "id": "oath",
+      "name": "서약 (Oath)",
+      "nameEn": "Oath",
+      "aliases": [
+        "오스"
+      ],
+      "runes": [
+        "shael",
+        "um",
+        "pul",
+        "lum"
+      ],
+      "sockets": 4,
+      "bases": [
+        "검",
+        "도끼",
+        "철퇴"
+      ],
+      "category": "weapon",
+      "reqLevel": 49,
+      "effects": [
+        "파괴 불가",
+        "타격 시 30% 확률로 20 레벨 뼈 영혼 시전",
+        "공격 속도 +50%",
+        "피해 +210~340% 증가 (가변)",
+        "악마에게 주는 피해 +75%",
+        "악마에 대한 명중률 +100",
+        "괴물 회복 저지",
+        "마력 +10",
+        "마법 흡수 +10~15",
+        "울버린의 심장 / 강철 골렘 (충전)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "death",
+      "name": "죽음 (Death)",
+      "nameEn": "Death",
+      "aliases": [
+        "데스"
+      ],
+      "runes": [
+        "hel",
+        "el",
+        "vex",
+        "ort",
+        "gul"
+      ],
+      "sockets": 5,
+      "bases": [
+        "검",
+        "도끼"
+      ],
+      "category": "weapon",
+      "reqLevel": 55,
+      "effects": [
+        "사망 시 100% 확률로 44 레벨 연쇄 번개 시전",
+        "공격 시 25% 확률로 18 레벨 빙하 가시 시전",
+        "파괴 불가",
+        "피해 +300~385% 증가 (가변)",
+        "명중률 보너스 20%",
+        "명중률 +50",
+        "번개 피해 1-50 추가",
+        "적중 시 마나 7% 훔침",
+        "강타 확률 50%",
+        "치명적 공격 (캐릭터 레벨에 비례)",
+        "착용 조건 -20%"
+      ],
+      "verified": false
+    },
+    {
+      "id": "phoenix",
+      "name": "불사조 (Phoenix)",
+      "nameEn": "Phoenix",
+      "aliases": [
+        "피닉스"
+      ],
+      "runes": [
+        "vex",
+        "vex",
+        "lo",
+        "jah"
+      ],
+      "sockets": 4,
+      "bases": [
+        "무기",
+        "방패"
+      ],
+      "category": "mixed",
+      "reqLevel": 65,
+      "effects": [
+        "레벨 상승 시 100% 확률로 40 레벨 불길 시전",
+        "타격 시 40% 확률로 22 레벨 화염폭풍 시전",
+        "장착 시 10~15 레벨 속죄 오라 효과 적용 (가변)",
+        "피해 +350~400% 증가 (가변)",
+        "적의 화염 저항 -28%",
+        "원거리 공격 방어력 +350~400 (가변)",
+        "화염 흡수 +15~21 (가변)",
+        "무기: 대상의 방어력 무시, 적중당 마나 14% 훔침"
+      ],
+      "verified": false
+    },
+    {
+      "id": "last-wish",
+      "name": "마지막 소원 (Last Wish)",
+      "nameEn": "Last Wish",
+      "aliases": [
+        "라위",
+        "LW",
+        "마소",
+        "마지막 소망"
+      ],
+      "runes": [
+        "jah",
+        "mal",
+        "jah",
+        "sur",
+        "jah",
+        "ber"
+      ],
+      "sockets": 6,
+      "bases": [
+        "검",
+        "도끼",
+        "해머"
+      ],
+      "category": "weapon",
+      "reqLevel": 65,
+      "effects": [
+        "피격 시 6% 확률로 11 레벨 흐리기 시전",
+        "타격 시 10% 확률로 18 레벨 생명력 추출 시전",
+        "공격 시 20% 확률로 20 레벨 번개 줄기 시전",
+        "장착 시 17 레벨 위세 오라 효과 적용",
+        "피해 +330~375% 증가 (가변)",
+        "대상의 방어력 무시",
+        "강타 확률 60~70% (가변)",
+        "괴물 회복 저지",
+        "적중 시 대상 실명",
+        "마법 아이템 발견 확률 (캐릭터 레벨에 비례)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "exile",
+      "name": "추방 (Exile)",
+      "nameEn": "Exile",
+      "aliases": [
+        "엑자일",
+        "망명"
+      ],
+      "runes": [
+        "vex",
+        "ohm",
+        "ist",
+        "dol"
+      ],
+      "sockets": 4,
+      "bases": [
+        "팔라딘 방패"
+      ],
+      "category": "shield",
+      "reqLevel": 57,
+      "effects": [
+        "타격 시 15% 확률로 5 레벨 생명력 추출 시전",
+        "장착 시 13~16 레벨 인내(디파이언스) 오라 효과 적용 (가변)",
+        "공격 오라 +2 (성기사 전용)",
+        "막기 속도 +30%",
+        "대상 빙결",
+        "방어력 +220~260% 증가 (가변)",
+        "생명력 회복 +7",
+        "최대 냉기/화염 저항 +5%",
+        "마법 아이템 발견 확률 25% 증가",
+        "내구도 1 회복 (4초마다)"
+      ],
+      "verified": false
+    },
+    {
+      "id": "wealth",
+      "name": "부 (Wealth)",
+      "nameEn": "Wealth",
+      "aliases": [
+        "웰스",
+        "웰쓰",
+        "돈갑옷"
+      ],
+      "runes": [
+        "lem",
+        "ko",
+        "tir"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 43,
+      "effects": [
+        "괴물에게서 얻는 금화 300% 증가",
+        "마법 아이템 발견 확률 100% 증가",
+        "적 처치 시 마나 +2",
+        "민첩 +10"
+      ],
+      "verified": false
+    },
+    {
+      "id": "peace",
+      "name": "평화 (Peace)",
+      "nameEn": "Peace",
+      "aliases": [
+        "피스"
+      ],
+      "runes": [
+        "shael",
+        "thul",
+        "amn"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 29,
+      "effects": [
+        "피격 시 4% 확률로 5 레벨 투사체 감속 시전",
+        "타격 시 2% 확률로 15 레벨 발키리 시전",
+        "아마존 기술 레벨 +2",
+        "타격 회복 속도 +20%",
+        "치명타 +2",
+        "냉기 저항 +30%",
+        "공격자가 피해를 14 받음"
+      ],
+      "verified": false
+    },
+    {
+      "id": "myth",
+      "name": "신화 (Myth)",
+      "nameEn": "Myth",
+      "aliases": [
+        "미스"
+      ],
+      "runes": [
+        "hel",
+        "amn",
+        "nef"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 25,
+      "effects": [
+        "피격 시 3% 확률로 1 레벨 포효 시전",
+        "타격 시 10% 확률로 1 레벨 도발 시전",
+        "야만용사 기술 레벨 +2",
+        "원거리 공격 방어력 +30",
+        "생명력 회복 +10",
+        "공격자가 피해를 14 받음",
+        "착용 조건 -15%"
+      ],
+      "verified": false
+    },
+    {
+      "id": "bone",
+      "name": "뼈 (Bone)",
+      "nameEn": "Bone",
+      "aliases": [
+        "본"
+      ],
+      "runes": [
+        "sol",
+        "um",
+        "um"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 47,
+      "effects": [
+        "피격 시 15% 확률로 10 레벨 뼈 갑옷 시전",
+        "타격 시 15% 확률로 10 레벨 뼈 창 시전",
+        "강령술사 기술 레벨 +2",
+        "마나 +100~150 (가변)",
+        "모든 저항 +30",
+        "피해 7 감소"
+      ],
+      "verified": false
+    },
+    {
+      "id": "principle",
+      "name": "원칙 (Principle)",
+      "nameEn": "Principle",
+      "aliases": [
+        "프린시플"
+      ],
+      "runes": [
+        "ral",
+        "gul",
+        "eld"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 53,
+      "effects": [
+        "타격 시 100% 확률로 5 레벨 신성한 빛줄기 시전",
+        "성기사 기술 레벨 +2",
+        "언데드에게 주는 피해 +50%",
+        "생명력 +100~150 (가변)",
+        "지구력 고갈 속도 15% 감소",
+        "최대 독 저항 +5%",
+        "화염 저항 +30%"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rain",
+      "name": "비 (Rain)",
+      "nameEn": "Rain",
+      "aliases": [
+        "레인"
+      ],
+      "runes": [
+        "ort",
+        "mal",
+        "ith"
+      ],
+      "sockets": 3,
+      "bases": [
+        "갑옷"
+      ],
+      "category": "armor",
+      "reqLevel": 49,
+      "effects": [
+        "피격 시 5% 확률로 15 레벨 회오리 갑옷 시전",
+        "타격 시 5% 확률로 15 레벨 돌개바람 시전",
+        "드루이드 기술 레벨 +2",
+        "마나 +100~150 (가변)",
+        "번개 저항 +30%",
+        "마법 피해 7 감소",
+        "받는 피해의 15%만큼 마나 회복"
+      ],
+      "verified": false
+    },
+    {
+      "id": "edge",
+      "name": "모서리 (Edge)",
+      "nameEn": "Edge",
+      "aliases": [
+        "엣지"
+      ],
+      "runes": [
+        "tir",
+        "tal",
+        "amn"
+      ],
+      "sockets": 3,
+      "bases": [
+        "미사일 무기"
+      ],
+      "category": "weapon",
+      "reqLevel": 25,
+      "effects": [
+        "장착 시 15 레벨 가시 오라 효과 적용",
+        "공격 속도 +35%",
+        "악마에게 주는 피해 +320~380% (가변)",
+        "언데드에게 주는 피해 +280%",
+        "독 피해 +75 (5초에 걸쳐)",
+        "적중당 생명력 7% 훔침",
+        "괴물 회복 저지",
+        "모든 능력치 +5~10 (가변)",
+        "적 처치 시 마나 +2",
+        "상점 물품 가격 15% 하락"
+      ],
+      "verified": false
+    }
+  ]
+}

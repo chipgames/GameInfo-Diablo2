@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>룬 · {{SITE_NAME}}</title>
+  <meta name="description" content="디아블로 2 레저렉션 룬 33종의 한국어·영문명, 요구 레벨, 무기·방어구·방패 장착 효과." />
+  {{INCLUDE:head}}
+</head>
+<body>
+  {{INCLUDE:header}}
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>룬</h1>
+      <p class="page-lead">
+        {{GAME_NAME}} 룬 목록입니다. 무기·방어구/투구·방패에 꽂았을 때의 효과를 비교할 수 있습니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        현재 항목은 <strong>초안</strong>입니다. 수치·명칭은 검수 중이며, 게임 내 표기와 공식 안내를 함께 확인하세요.
+        한국어 명칭 참고:
+        <a href="https://news.blizzard.com/ko-kr/article/23721822/ii-hell" target="_blank" rel="noopener noreferrer">블리자드 출시 번역 변경 안내</a>
+      </p>
+    </aside>
+
+    <section class="filter-bar" aria-label="룬 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="rune-search"
+          type="search"
+          placeholder="이름, 영문명, 효과…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">티어</span>
+        <select id="rune-tier">
+          <option value="all">전체</option>
+          <option value="low">하위 (1–11)</option>
+          <option value="mid">중위 (12–22)</option>
+          <option value="high">상위 (23–33)</option>
+        </select>
+      </label>
+      <p id="rune-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="rune-list" class="rune-list">
+      {{RUNES_STATIC}}
+    </div>
+
+    <p id="rune-empty" class="empty-state" hidden>조건에 맞는 룬이 없습니다.</p>
+  </main>
+  {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/runes.js"></script>
+</body>
+</html>

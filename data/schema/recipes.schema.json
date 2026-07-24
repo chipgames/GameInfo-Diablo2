@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "recipes.schema.json",
+  "title": "Cube recipes dataset",
+  "type": "object",
+  "required": ["schemaVersion", "gameId", "type", "generatedAt", "items"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "gameId": { "const": "diablo-2-resurrected" },
+    "type": { "const": "recipes" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "gameVersion": { "type": "string" },
+    "source": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "ingredients", "result", "verified"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "nameEn": { "type": "string" },
+          "category": { "type": "string" },
+          "ingredients": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "result": { "type": "string", "minLength": 1 },
+          "notes": { "type": ["string", "null"] },
+          "verified": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

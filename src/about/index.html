@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>사이트 소개 · {{SITE_NAME}}</title>
+  <meta name="description" content="ChipGames 디아블로 2 레저렉션 정보 사이트 소개와 운영 목적." />
+  {{INCLUDE:head}}
+</head>
+<body>
+  {{INCLUDE:header}}
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>사이트 소개</h1>
+      <p class="page-lead">ChipGames가 운영하는 {{GAME_NAME}} 기준정보 사이트입니다.</p>
+    </header>
+    <article class="prose">
+      <h2>무엇을 제공하나요?</h2>
+      <p>
+        블리자드 공식 소식과 함께, 직접 작성·검수한 룬·룬워드·큐브 조합법·아이템·가이드 정보를
+        한곳에서 찾아볼 수 있도록 구성합니다.
+      </p>
+      <h2>운영 원칙</h2>
+      <ul>
+        <li>커뮤니티·블로그 자동 크롤링은 하지 않습니다.</li>
+        <li>공식 뉴스 피드만 제한적으로 자동 동기화합니다.</li>
+        <li>게임 데이터는 검수 후 공개하며, 초안은 검색·색인에서 제외할 수 있습니다.</li>
+        <li>실시간 거래 시세는 다루지 않습니다.</li>
+      </ul>
+      <h2>비제휴 고지</h2>
+      <p>
+        본 사이트는 Blizzard Entertainment, Inc.와 제휴·후원 관계가 없습니다.
+        디아블로 II 및 관련 명칭·자산의 저작권은 해당 권리자에게 있습니다.
+      </p>
+      <p>문의: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
+    </article>
+  </main>
+  {{INCLUDE:footer}}
+</body>
+</html>

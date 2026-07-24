@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "runes.schema.json",
+  "title": "Runes dataset",
+  "type": "object",
+  "required": ["schemaVersion", "gameId", "type", "generatedAt", "items"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "gameId": { "const": "diablo-2-resurrected" },
+    "type": { "const": "runes" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "gameVersion": { "type": "string" },
+    "source": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["number", "key", "name", "nameEn", "verified"],
+        "additionalProperties": true,
+        "properties": {
+          "number": { "type": "integer", "minimum": 1 },
+          "key": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "nameEn": { "type": "string", "minLength": 1 },
+          "aliases": { "type": "array", "items": { "type": "string" } },
+          "requiredLevel": { "type": ["integer", "null"] },
+          "tier": { "type": ["string", "null"] },
+          "effects": {
+            "type": "object",
+            "properties": {
+              "weapon": { "type": ["string", "null"] },
+              "armorHelm": { "type": ["string", "null"] },
+              "shield": { "type": ["string", "null"] }
+            }
+          },
+          "verified": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

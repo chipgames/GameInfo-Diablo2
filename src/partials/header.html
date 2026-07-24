@@ -1,0 +1,40 @@
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{BASE_PATH}}">
+      <img src="{{BASE_PATH}}images/ChipGames_Logo.webp" alt="ChipGames" width="36" height="36" />
+      <span class="brand-text">
+        <span class="brand-mark">ChipGames</span>
+        <span class="brand-name">{{GAME_NAME}}</span>
+      </span>
+    </a>
+
+    <button
+      id="nav-toggle"
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="메뉴 열기"
+    >
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="{{BASE_PATH}}runes/">룬</a>
+      <a href="{{BASE_PATH}}runewords/">룬워드</a>
+      <a href="{{BASE_PATH}}recipes/">조합법</a>
+      <a href="{{BASE_PATH}}items/">아이템</a>
+      <a href="{{BASE_PATH}}guides/">가이드</a>
+      <a href="{{BASE_PATH}}videos/">영상</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환" aria-pressed="false">
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span class="theme-toggle-label">테마</span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>큐브 조합법 · {{SITE_NAME}}</title>
+  <meta name="description" content="디아블로 2 레저렉션 호라드릭 큐브 조합법: 룬·보석 승급, 소켓, 수리, 제작." />
+  {{INCLUDE:head}}
+</head>
+<body>
+  {{INCLUDE:header}}
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>큐브 조합법</h1>
+      <p class="page-lead">
+        {{GAME_NAME}} 호라드릭 큐브 조합입니다. 재료·결과·주의사항을 검색·분류로 찾을 수 있습니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        현재 항목은 <strong>초안</strong>입니다. 재료·결과는 검수 중이며, 게임 내 표기를 함께 확인하세요.
+        룬 이름은 <a href="{{BASE_PATH}}runes/">룬</a> 페이지 표기를 따릅니다.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-recipe" aria-label="조합법 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="recipe-search"
+          type="search"
+          placeholder="이름, 재료, 결과…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">분류</span>
+        <select id="recipe-category">
+          <option value="all">전체</option>
+          <option value="rune">룬</option>
+          <option value="gem">보석</option>
+          <option value="socket">소켓</option>
+          <option value="repair">수리·충전</option>
+          <option value="upgrade">승급·재굴림</option>
+          <option value="craft">제작</option>
+          <option value="misc">기타</option>
+        </select>
+      </label>
+      <p id="recipe-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="recipe-list" class="recipe-list">
+      {{RECIPES_STATIC}}
+    </div>
+
+    <p id="recipe-empty" class="empty-state" hidden>조건에 맞는 조합법이 없습니다.</p>
+  </main>
+  {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/recipes.js"></script>
+</body>
+</html>

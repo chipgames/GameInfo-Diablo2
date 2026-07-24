@@ -1,0 +1,33 @@
+{
+  "gameId": "diablo-2-resurrected",
+  "news": {
+    "sources": [
+      {
+        "id": "blizzard-official-ko",
+        "name": "블리자드 공식 뉴스 (한국어)",
+        "type": "rss",
+        "url": "https://news.blizzard.com/ko-kr/feed/diablo-2-resurrected",
+        "siteUrl": "https://news.blizzard.com/ko-kr/diablo2",
+        "enabled": true
+      }
+    ],
+    "request": {
+      "timeoutMs": 15000,
+      "retries": 2,
+      "userAgent": "ChipGames-GameInfo-Diablo2/1.0 (+https://chipgames.github.io/GameInfo-Diablo2/)"
+    },
+    "retention": {
+      "maxItems": 200,
+      "sortBy": "publishedAt",
+      "order": "desc"
+    },
+    "thumbnailPolicy": {
+      "rehostThumbnails": false,
+      "note": "외부 썸네일은 재호스팅하지 않는다. 없으면 기본 이미지(default-thumbnail)를 사용한다."
+    }
+  },
+  "excluded": {
+    "note": "아래 출처는 저작권·품질 위험으로 자동 수집하지 않는다.",
+    "communityCrawling": ["네이버 블로그", "네이버 카페", "티스토리", "기타 커뮤니티/팬 사이트"]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "runewords.schema.json",
+  "title": "Runewords dataset",
+  "type": "object",
+  "required": ["schemaVersion", "gameId", "type", "generatedAt", "items"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "gameId": { "const": "diablo-2-resurrected" },
+    "type": { "const": "runewords" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "gameVersion": { "type": "string" },
+    "source": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "nameEn", "runes", "sockets", "verified"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "nameEn": { "type": "string", "minLength": 1 },
+          "aliases": { "type": "array", "items": { "type": "string" } },
+          "runes": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "sockets": { "type": "integer", "minimum": 1 },
+          "bases": { "type": "array", "items": { "type": "string" } },
+          "reqLevel": { "type": ["integer", "null"] },
+          "effects": { "type": ["array", "string", "null"] },
+          "verified": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

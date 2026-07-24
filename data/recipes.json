@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameId": "diablo-2-resurrected",
+  "type": "recipes",
+  "generatedAt": "2026-07-24T00:00:00.000Z",
+  "gameVersion": "TBD",
+  "source": { "method": "manual", "note": "초안 — 게임 내 표기와 교차 검수 필요" },
+  "items": [
+    {
+      "id": "rune-upgrade-low",
+      "name": "하위 룬 승급",
+      "nameEn": "Upgrade Low Runes",
+      "category": "rune",
+      "ingredients": ["동일 룬 3개 (엘~오르트)"],
+      "result": "다음 단계 룬 1개",
+      "notes": "엘→엘드→티르→네프→에드→아이드→탈→랄→오르트. 보석 없이 3개만으로 승급됩니다.",
+      "verified": false
+    },
+    {
+      "id": "rune-upgrade-mid",
+      "name": "중위 룬 승급",
+      "nameEn": "Upgrade Mid Runes",
+      "category": "rune",
+      "ingredients": ["동일 룬 3개 (주울~풀)", "조각난 보석 1개"],
+      "result": "다음 단계 룬 1개",
+      "notes": "주울→앰→솔→샤엘→돌→헬→이오→룸→코→팔→렘→풀. 조각난 보석의 종류는 무관합니다.",
+      "verified": false
+    },
+    {
+      "id": "rune-upgrade-high",
+      "name": "상위 룬 승급",
+      "nameEn": "Upgrade High Runes",
+      "category": "rune",
+      "ingredients": ["동일 룬 2개 (우움~참)", "흠없는 보석 1개"],
+      "result": "다음 단계 룬 1개",
+      "notes": "우움→말→이스트→굴→벡스→오움→로→수르→베르→자→참→조드. 흠없는(Flawless) 보석이 필요합니다.",
+      "verified": false
+    },
+    {
+      "id": "gem-chipped-to-flawed",
+      "name": "조각난 보석 → 흠집난 보석",
+      "nameEn": "3 Chipped Gems → Flawed Gem",
+      "category": "gem",
+      "ingredients": ["동일 종류 조각난 보석 3개"],
+      "result": "동일 종류 흠집난 보석 1개",
+      "notes": "루비·사파이어·에메랄드·자수정·다이아몬드·토파즈·해골 각각 적용.",
+      "verified": false
+    },
+    {
+      "id": "gem-flawed-to-normal",
+      "name": "흠집난 보석 → 일반 보석",
+      "nameEn": "3 Flawed Gems → Normal Gem",
+      "category": "gem",
+      "ingredients": ["동일 종류 흠집난 보석 3개"],
+      "result": "동일 종류 일반 보석 1개",
+      "notes": null,
+      "verified": false
+    },
+    {
+      "id": "gem-normal-to-flawless",
+      "name": "일반 보석 → 흠없는 보석",
+      "nameEn": "3 Normal Gems → Flawless Gem",
+      "category": "gem",
+      "ingredients": ["동일 종류 일반 보석 3개"],
+      "result": "동일 종류 흠없는 보석 1개",
+      "notes": null,
+      "verified": false
+    },
+    {
+      "id": "gem-flawless-to-perfect",
+      "name": "흠없는 보석 → 완벽한 보석",
+      "nameEn": "3 Flawless Gems → Perfect Gem",
+      "category": "gem",
+      "ingredients": ["동일 종류 흠없는 보석 3개"],
+      "result": "동일 종류 완벽한 보석 1개",
+      "notes": "완벽한 보석은 조합·제작에 자주 쓰입니다.",
+      "verified": false
+    },
+    {
+      "id": "repair-weapon",
+      "name": "무기 수리",
+      "nameEn": "Repair Weapon",
+      "category": "repair",
+      "ingredients": ["손상된 무기 1개", "오르트(Ort) 룬 1개", "조각난 보석 1개"],
+      "result": "내구도가 회복된 동일 무기",
+      "notes": "충전형 고유 무기의 충전 횟수는 이 조합으로 회복되지 않습니다.",
+      "verified": false
+    },
+    {
+      "id": "repair-armor",
+      "name": "방어구 수리",
+      "nameEn": "Repair Armor",
+      "category": "repair",
+      "ingredients": ["손상된 방어구 1개", "랄(Ral) 룬 1개", "조각난 보석 1개"],
+      "result": "내구도가 회복된 동일 방어구",
+      "notes": "갑옷·투구·방패·장갑·허리띠·신발 등에 적용됩니다.",
+      "verified": false
+    },
+    {
+      "id": "recharge-item",
+      "name": "충전 아이템 재충전",
+      "nameEn": "Recharge Charged Item",
+      "category": "repair",
+      "ingredients": ["충전형 아이템 1개", "랄(Ral) 룬 1개", "완벽한 보석 1개"],
+      "result": "충전 횟수가 회복된 동일 아이템",
+      "notes": "레벨·옵션은 그대로이며 충전만 회복됩니다.",
+      "verified": false
+    },
+    {
+      "id": "unsocket",
+      "name": "소켓 비우기",
+      "nameEn": "Unsocket Item",
+      "category": "socket",
+      "ingredients": ["소켓 아이템 1개", "헬(Hel) 룬 1개", "마을 차원문 두루마리 1개"],
+      "result": "소켓이 비워진 동일 아이템",
+      "notes": "소켓에 있던 룬·보석·주얼은 파괴됩니다. 아이템 자체는 남습니다.",
+      "verified": false
+    },
+    {
+      "id": "socket-normal-weapon",
+      "name": "일반 무기에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Weapon",
+      "category": "socket",
+      "ingredients": ["일반(흰색) 무기 1개", "랄(Ral) 룬", "앰(Amn) 룬", "완벽한 자수정"],
+      "result": "소켓이 추가된 동일 무기",
+      "notes": "소켓 수는 아이템 종류·등급에 따라 랜덤(최대치 이내).",
+      "verified": false
+    },
+    {
+      "id": "socket-normal-armor",
+      "name": "일반 갑옷에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Armor",
+      "category": "socket",
+      "ingredients": ["일반(흰색) 갑옷 1개", "탈(Tal) 룬", "주울(Thul) 룬", "완벽한 토파즈"],
+      "result": "소켓이 추가된 동일 갑옷",
+      "notes": "소켓 수는 랜덤입니다.",
+      "verified": false
+    },
+    {
+      "id": "socket-normal-helm",
+      "name": "일반 투구에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Helm",
+      "category": "socket",
+      "ingredients": ["일반(흰색) 투구 1개", "랄(Ral) 룬", "주울(Thul) 룬", "완벽한 사파이어"],
+      "result": "소켓이 추가된 동일 투구",
+      "notes": "소켓 수는 랜덤입니다.",
+      "verified": false
+    },
+    {
+      "id": "socket-normal-shield",
+      "name": "일반 방패에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Shield",
+      "category": "socket",
+      "ingredients": ["일반(흰색) 방패 1개", "탈(Tal) 룬", "앰(Amn) 룬", "완벽한 루비"],
+      "result": "소켓이 추가된 동일 방패",
+      "notes": "소켓 수는 랜덤입니다.",
+      "verified": false
+    },
+    {
+      "id": "low-quality-to-normal",
+      "name": "저품질 → 일반 아이템",
+      "nameEn": "Low Quality → Normal",
+      "category": "upgrade",
+      "ingredients": ["저품질(또는 금이 간) 무기/방어구 1개", "엘(El) 룬 1개", "조각난 보석 1개"],
+      "result": "일반 품질의 동일 베이스 아이템",
+      "notes": "품질만 일반으로 바뀌며, 이후 소켓 추가 등에 쓸 수 있습니다.",
+      "verified": false
+    },
+    {
+      "id": "upgrade-rare-weapon",
+      "name": "희귀 무기 승급",
+      "nameEn": "Upgrade Rare Weapon",
+      "category": "upgrade",
+      "ingredients": ["희귀(노란) 무기 1개", "오르트(Ort) 룬", "앰(Amn) 룬", "완벽한 사파이어"],
+      "result": "다음 등급 베이스의 동일 희귀 무기",
+      "notes": "노멀→익셉셔널→엘리트. 요구 레벨·스탯이 올라갑니다.",
+      "verified": false
+    },
+    {
+      "id": "upgrade-rare-armor",
+      "name": "희귀 방어구 승급",
+      "nameEn": "Upgrade Rare Armor",
+      "category": "upgrade",
+      "ingredients": ["희귀(노란) 방어구 1개", "랄(Ral) 룬", "주울(Thul) 룬", "완벽한 자수정"],
+      "result": "다음 등급 베이스의 동일 희귀 방어구",
+      "notes": "갑옷·투구·방패·장갑·허리띠·신발 등.",
+      "verified": false
+    },
+    {
+      "id": "upgrade-unique-weapon",
+      "name": "고유 무기 승급",
+      "nameEn": "Upgrade Unique Weapon",
+      "category": "upgrade",
+      "ingredients": ["고유 무기 1개", "랄(Ral) 룬", "오르트(Ort) 룬", "완벽한 에메랄드"],
+      "result": "다음 등급 베이스의 동일 고유 무기",
+      "notes": "옵션은 유지되고 베이스·요구치만 상승합니다.",
+      "verified": false
+    },
+    {
+      "id": "upgrade-unique-armor",
+      "name": "고유 방어구 승급",
+      "nameEn": "Upgrade Unique Armor",
+      "category": "upgrade",
+      "ingredients": ["고유 방어구 1개", "탈(Tal) 룬", "샤엘(Shael) 룬", "완벽한 다이아몬드"],
+      "result": "다음 등급 베이스의 동일 고유 방어구",
+      "notes": null,
+      "verified": false
+    },
+    {
+      "id": "rare-to-magic",
+      "name": "희귀 아이템 → 매직 아이템",
+      "nameEn": "Rare → Magic",
+      "category": "upgrade",
+      "ingredients": ["희귀 아이템 1개", "완벽한 해골 6개"],
+      "result": "동일 베이스의 매직(파란) 아이템",
+      "notes": "옵션이 새로 굴려집니다. 희귀 옵션은 사라집니다.",
+      "verified": false
+    },
+    {
+      "id": "reroll-magic-weapon",
+      "name": "매직 무기 옵션 재굴림",
+      "nameEn": "Reroll Magic Weapon",
+      "category": "upgrade",
+      "ingredients": ["매직(파란) 무기 1개", "완벽한 보석 3개"],
+      "result": "동일 베이스의 새 매직 무기",
+      "notes": "아이템 레벨에 따라 접두·접미 풀이 달라집니다. 보석 종류는 무관합니다.",
+      "verified": false
+    },
+    {
+      "id": "reroll-magic-armor",
+      "name": "매직 방어구 옵션 재굴림",
+      "nameEn": "Reroll Magic Armor",
+      "category": "upgrade",
+      "ingredients": ["매직(파란) 방어구 1개", "완벽한 보석 3개"],
+      "result": "동일 베이스의 새 매직 방어구",
+      "notes": "보석 종류는 무관합니다.",
+      "verified": false
+    },
+    {
+      "id": "craft-blood-gloves",
+      "name": "제작 · 피의 장갑",
+      "nameEn": "Craft Blood Gloves",
+      "category": "craft",
+      "ingredients": ["매직 장갑 1개", "네프(Nef) 룬", "완벽한 루비", "보석함(Jewel) 1개"],
+      "result": "제작(주황) 피의 장갑",
+      "notes": "생명력 훔치기 등 고정 옵션 + 랜덤 옵션. 아이템 레벨이 결과에 영향.",
+      "verified": false
+    },
+    {
+      "id": "craft-blood-belt",
+      "name": "제작 · 피의 허리띠",
+      "nameEn": "Craft Blood Belt",
+      "category": "craft",
+      "ingredients": ["매직 허리띠 1개", "탈(Tal) 룬", "완벽한 루비", "보석함 1개"],
+      "result": "제작 피의 허리띠",
+      "notes": null,
+      "verified": false
+    },
+    {
+      "id": "craft-blood-ring",
+      "name": "제작 · 피의 반지",
+      "nameEn": "Craft Blood Ring",
+      "category": "craft",
+      "ingredients": ["매직 반지 1개", "솔(Sol) 룬", "완벽한 루비", "보석함 1개"],
+      "result": "제작 피의 반지",
+      "notes": null,
+      "verified": false
+    },
+    {
+      "id": "craft-caster-amulet",
+      "name": "제작 · 시전자 목걸이",
+      "nameEn": "Craft Caster Amulet",
+      "category": "craft",
+      "ingredients": ["매직 목걸이 1개", "랄(Ral) 룬", "완벽한 자수정", "보석함 1개"],
+      "result": "제작 시전자 목걸이",
+      "notes": "주문 속도·마나 관련 고정 옵션. 인기 제작 아이템입니다.",
+      "verified": false
+    },
+    {
+      "id": "craft-caster-ring",
+      "name": "제작 · 시전자 반지",
+      "nameEn": "Craft Caster Ring",
+      "category": "craft",
+      "ingredients": ["매직 반지 1개", "앰(Amn) 룬", "완벽한 자수정", "보석함 1개"],
+      "result": "제작 시전자 반지",
+      "notes": "마나·주문 관련 고정 옵션.",
+      "verified": false
+    },
+    {
+      "id": "craft-hitpower-gloves",
+      "name": "제작 · 타격력 장갑",
+      "nameEn": "Craft Hit Power Gloves",
+      "category": "craft",
+      "ingredients": ["매직 장갑 1개", "오르트(Ort) 룬", "완벽한 사파이어", "보석함 1개"],
+      "result": "제작 타격력 장갑",
+      "notes": "밀쳐내기(Knockback) 고정 옵션. 원거리 빌드에서 자주 쓰입니다.",
+      "verified": false
+    },
+    {
+      "id": "craft-hitpower-amulet",
+      "name": "제작 · 타격력 목걸이",
+      "nameEn": "Craft Hit Power Amulet",
+      "category": "craft",
+      "ingredients": ["매직 목걸이 1개", "티르(Tir) 룬", "완벽한 사파이어", "보석함 1개"],
+      "result": "제작 타격력 목걸이",
+      "notes": null,
+      "verified": false
+    },
+    {
+      "id": "craft-safety-shield",
+      "name": "제작 · 안전 방패",
+      "nameEn": "Craft Safety Shield",
+      "category": "craft",
+      "ingredients": ["매직 방패 1개", "네프(Nef) 룬", "완벽한 에메랄드", "보석함 1개"],
+      "result": "제작 안전 방패",
+      "notes": "저항·방어 관련 고정 옵션.",
+      "verified": false
+    },
+    {
+      "id": "token-of-absolution",
+      "name": "사면의 증표",
+      "nameEn": "Token of Absolution",
+      "category": "misc",
+      "ingredients": [
+        "고통의 뒤틀린 정수 (Twisted Essence of Suffering)",
+        "증오의 충전된 정수 (Charged Essence of Hatred)",
+        "공포의 불타는 정수 (Burning Essence of Terror)",
+        "파괴의 곪은 정수 (Festering Essence of Destruction)"
+      ],
+      "result": "사면의 증표 1개",
+      "notes": "사용 시 스킬·스탯 포인트를 초기화합니다. 각 지옥 난이도 보스에게서 정수를 얻을 수 있습니다.",
+      "verified": false
+    },
+    {
+      "id": "uber-keys-portal",
+      "name": "판데모니엄 열쇠 차원문",
+      "nameEn": "Pandemonium Key Portal",
+      "category": "misc",
+      "ingredients": ["공포의 열쇠 1개", "증오의 열쇠 1개", "파괴의 열쇠 1개"],
+      "result": "판데모니엄 이벤트용 붉은 차원문",
+      "notes": "지옥 난이도 하로가스에서 큐브로 조합합니다. 우버 트리스크램톤 관련 콘텐츠입니다.",
+      "verified": false
+    }
+  ]
+}

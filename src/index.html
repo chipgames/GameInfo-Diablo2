@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>{{SITE_NAME}}</title>
+  <meta name="description" content="{{SITE_DESCRIPTION}}" />
+  {{INCLUDE:head}}
+</head>
+<body>
+  {{INCLUDE:header}}
+
+  <section class="hero" aria-label="소개">
+    <div class="hero-media" role="img" aria-label="다크 판타지 분위기 배경"></div>
+    <div class="container hero-inner">
+      <p class="hero-brand">ChipGames</p>
+      <h1>{{GAME_NAME}} 정보</h1>
+      <p class="hero-desc">{{SITE_DESCRIPTION}}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">정보 둘러보기</a>
+        <a class="btn btn-ghost" href="#news">공식 소식</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" class="container page-main">
+    <div class="ad-slot" data-ad-slot="afterFirstSection" aria-hidden="true"></div>
+
+    <section id="news" aria-labelledby="news-heading" class="section">
+      <div class="section-head">
+        <h2 id="news-heading">공식 소식</h2>
+      </div>
+      <ul id="news-list" class="card-list">
+        <li class="empty-state">소식을 불러오는 중…</li>
+      </ul>
+    </section>
+
+    <section id="topics" aria-labelledby="topics-heading" class="section">
+      <div class="section-head">
+        <h2 id="topics-heading">정보 카테고리</h2>
+      </div>
+      <nav class="topic-grid" aria-label="정보 카테고리">
+        <a class="topic-card" href="{{BASE_PATH}}runes/">
+          <strong>룬</strong>
+          <span>33종 효과·요구 레벨</span>
+        </a>
+        <a class="topic-card" href="{{BASE_PATH}}runewords/">
+          <strong>룬워드</strong>
+          <span>인기 조합·베이스·효과</span>
+        </a>
+        <a class="topic-card" href="{{BASE_PATH}}recipes/">
+          <strong>큐브 조합법</strong>
+          <span>재료와 결과</span>
+        </a>
+        <a class="topic-card" href="{{BASE_PATH}}items/">
+          <strong>아이템</strong>
+          <span>세트·유니크 등</span>
+        </a>
+        <a class="topic-card" href="{{BASE_PATH}}guides/">
+          <strong>가이드</strong>
+          <span>직접 작성한 팁</span>
+        </a>
+        <a class="topic-card" href="{{BASE_PATH}}videos/">
+          <strong>영상</strong>
+          <span>공식·추천 링크</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/main.js"></script>
+</body>
+</html>

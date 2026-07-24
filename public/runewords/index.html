@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>룬워드 · ChipGames 디아블로 2 레저렉션 정보</title>
+  <meta name="description" content="디아블로 2 레저렉션 룬워드 조합: 룬 순서, 홈 수, 허용 베이스, 주요 효과." />
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://chipgames.github.io/GameInfo-Diablo2/runewords/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:title" content="룬워드 · ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:description" content="디아블로 2 레저렉션 룬워드 조합: 룬 순서, 홈 수, 허용 베이스, 주요 효과." />
+<meta property="og:url" content="https://chipgames.github.io/GameInfo-Diablo2/runewords/" />
+<meta property="og:image" content="https://chipgames.github.io/GameInfo-Diablo2/images/og-default.png" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="theme-color" content="#f5f5f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
+
+<link rel="icon" href="/GameInfo-Diablo2/images/ChipGames_favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/GameInfo-Diablo2/images/ChipGames_favicon-32x32.png" />
+<link rel="apple-touch-icon" href="/GameInfo-Diablo2/images/ChipGames_favicon-180x180.png" />
+<link rel="manifest" href="/GameInfo-Diablo2/manifest.webmanifest" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/GameInfo-Diablo2/assets/css/main.css" />
+
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/GameInfo-Diablo2/">
+      <img src="/GameInfo-Diablo2/images/ChipGames_Logo.webp" alt="ChipGames" width="36" height="36" />
+      <span class="brand-text">
+        <span class="brand-mark">ChipGames</span>
+        <span class="brand-name">디아블로 2: 레저렉션</span>
+      </span>
+    </a>
+
+    <button
+      id="nav-toggle"
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="메뉴 열기"
+    >
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="/GameInfo-Diablo2/runes/">룬</a>
+      <a href="/GameInfo-Diablo2/runewords/">룬워드</a>
+      <a href="/GameInfo-Diablo2/recipes/">조합법</a>
+      <a href="/GameInfo-Diablo2/items/">아이템</a>
+      <a href="/GameInfo-Diablo2/guides/">가이드</a>
+      <a href="/GameInfo-Diablo2/videos/">영상</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환" aria-pressed="false">
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span class="theme-toggle-label">테마</span>
+    </button>
+  </div>
+</header>
+
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>룬워드</h1>
+      <p class="page-lead">
+        디아블로 2: 레저렉션 룬워드 목록입니다. 룬 순서·홈 수·허용 베이스·주요 효과를 검색·필터로 찾을 수 있습니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        현재 항목은 <strong>초안</strong>입니다. 수치·허용 베이스는 검수 중이며, 게임 내 표기를 함께 확인하세요.
+        룬 개별 효과는 <a href="/GameInfo-Diablo2/runes/">룬</a> 페이지를 참고하세요.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-runeword" aria-label="룬워드 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="rw-search"
+          type="search"
+          placeholder="이름, 별칭, 룬, 효과…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">분류</span>
+        <select id="rw-category">
+          <option value="all">전체</option>
+          <option value="weapon">무기</option>
+          <option value="armor">갑옷</option>
+          <option value="helm">투구</option>
+          <option value="shield">방패</option>
+          <option value="mixed">복합</option>
+        </select>
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">홈 수</span>
+        <select id="rw-sockets">
+          <option value="all">전체</option>
+          <option value="2">2홈</option>
+          <option value="3">3홈</option>
+          <option value="4">4홈</option>
+          <option value="5">5홈</option>
+          <option value="6">6홈</option>
+        </select>
+      </label>
+      <p id="rw-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="rw-list" class="rw-list">
+      <article class="rw-card" id="rw-stealth" data-category="armor" data-sockets="2" data-search="잠행(stealth)stealthstealth스텔스taleth탈(tal)에드(eth)갑옷달리기/걷기속도+25%시전속도+25%타격회복속도+25%민첩+6마나재생15%최대지구력+15독저항+30%마법피해3감소">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 갑옷</p>
+      <h2 class="rw-name">잠행 (Stealth)</h2>
+      <p class="rw-meta">Stealth · 요구 레벨 17</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tal">탈 (Tal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eth">에드 (Eth)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>달리기/걷기 속도 +25%</li><li>시전 속도 +25%</li><li>타격 회복 속도 +25%</li><li>민첩 +6</li><li>마나 재생 15%</li><li>최대 지구력 +15</li><li>독 저항 +30%</li><li>마법 피해 3 감소</li></ul>
+</article>
+<article class="rw-card" id="rw-leaf" data-category="weapon" data-sockets="2" data-search="잎새(leaf)leafleaf꽃잎리프tirral티르(tir)랄(ral)지팡이화염기술+3화염피해5-30추가+3지옥불/온기/화염탄(원소술사전용,가변)방어력+(캐릭터레벨에비례)냉기저항+33%적처치시마나+2">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 무기</p>
+      <h2 class="rw-name">잎새 (Leaf)</h2>
+      <p class="rw-meta">Leaf · 요구 레벨 19</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ral">랄 (Ral)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 지팡이</p>
+  <ul class="rw-effects"><li>화염 기술 +3</li><li>화염 피해 5-30 추가</li><li>+3 지옥불 / 온기 / 화염탄 (원소술사 전용, 가변)</li><li>방어력 +(캐릭터 레벨에 비례)</li><li>냉기 저항 +33%</li><li>적 처치 시 마나 +2</li></ul>
+</article>
+<article class="rw-card" id="rw-ancients-pledge" data-category="shield" data-sockets="3" data-search="고대인의서약(ancient'spledge)ancient'spledgeancients-pledgeanc고대인의서약ralorttal랄(ral)오르트(ort)탈(tal)방패방어력+50%증가냉기저항+43%번개저항+48%화염저항+48%독저항+48%받는피해의10%만큼마나회복">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 방패</p>
+      <h2 class="rw-name">고대인의 서약 (Ancient's Pledge)</h2>
+      <p class="rw-meta">Ancient's Pledge · 요구 레벨 21</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ral">랄 (Ral)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ort">오르트 (Ort)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tal">탈 (Tal)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 방패</p>
+  <ul class="rw-effects"><li>방어력 +50% 증가</li><li>냉기 저항 +43%</li><li>번개 저항 +48%</li><li>화염 저항 +48%</li><li>독 저항 +48%</li><li>받는 피해의 10%만큼 마나 회복</li></ul>
+</article>
+<article class="rw-card" id="rw-zephyr" data-category="weapon" data-sockets="2" data-search="서풍(zephyr)zephyrzephyr제퍼제피르orteth오르트(ort)에드(eth)미사일무기피격시7%확률로1레벨돌개바람시전달리기/걷기속도+25%공격속도+25%피해+33%증가대상의방어력-25%명중률+66번개피해1-50추가방어력+25">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 무기</p>
+      <h2 class="rw-name">서풍 (Zephyr)</h2>
+      <p class="rw-meta">Zephyr · 요구 레벨 21</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ort">오르트 (Ort)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eth">에드 (Eth)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 미사일 무기</p>
+  <ul class="rw-effects"><li>피격 시 7% 확률로 1 레벨 돌개바람 시전</li><li>달리기/걷기 속도 +25%</li><li>공격 속도 +25%</li><li>피해 +33% 증가</li><li>대상의 방어력 -25%</li><li>명중률 +66</li><li>번개 피해 1-50 추가</li><li>방어력 +25</li></ul>
+</article>
+<article class="rw-card" id="rw-spirit" data-category="mixed" data-sockets="4" data-search="영혼(spirit)spiritspirit스피릿스피리트talthulortamn탈(tal)주울(thul)오르트(ort)앰(amn)검방패모든기술+2시전속도+25~35%(가변)타격회복속도+55%원거리공격방어력+250활력+22마나+89~112(가변)마법흡수+3~8(가변)방패:냉기/번개/독저항+35%,공격자가피해를14받음무기:번개·냉기·독피해추가,적중당생명력7%훔침">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 복합</p>
+      <h2 class="rw-name">영혼 (Spirit)</h2>
+      <p class="rw-meta">Spirit · 요구 레벨 25</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tal">탈 (Tal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-thul">주울 (Thul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ort">오르트 (Ort)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 검, 방패</p>
+  <ul class="rw-effects"><li>모든 기술 +2</li><li>시전 속도 +25~35% (가변)</li><li>타격 회복 속도 +55%</li><li>원거리 공격 방어력 +250</li><li>활력 +22</li><li>마나 +89~112 (가변)</li><li>마법 흡수 +3~8 (가변)</li><li>방패: 냉기/번개/독 저항 +35%, 공격자가 피해를 14 받음</li><li>무기: 번개·냉기·독 피해 추가, 적중당 생명력 7% 훔침</li></ul>
+</article>
+<article class="rw-card" id="rw-strength" data-category="weapon" data-sockets="2" data-search="강함(strength)strengthstrength스트렝스amntir앰(amn)티르(tir)근접무기피해+35%증가적중당생명력7%훔침강타확률25%힘+20활력+10적처치시마나+2">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 무기</p>
+      <h2 class="rw-name">강함 (Strength)</h2>
+      <p class="rw-meta">Strength · 요구 레벨 25</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 근접 무기</p>
+  <ul class="rw-effects"><li>피해 +35% 증가</li><li>적중당 생명력 7% 훔침</li><li>강타 확률 25%</li><li>힘 +20</li><li>활력 +10</li><li>적 처치 시 마나 +2</li></ul>
+</article>
+<article class="rw-card" id="rw-myth" data-category="armor" data-sockets="3" data-search="신화(myth)mythmyth미스helamnnef헬(hel)앰(amn)네프(nef)갑옷피격시3%확률로1레벨포효시전타격시10%확률로1레벨도발시전야만용사기술레벨+2원거리공격방어력+30생명력회복+10공격자가피해를14받음착용조건-15%">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">신화 (Myth)</h2>
+      <p class="rw-meta">Myth · 요구 레벨 25</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-hel">헬 (Hel)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-nef">네프 (Nef)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>피격 시 3% 확률로 1 레벨 포효 시전</li><li>타격 시 10% 확률로 1 레벨 도발 시전</li><li>야만용사 기술 레벨 +2</li><li>원거리 공격 방어력 +30</li><li>생명력 회복 +10</li><li>공격자가 피해를 14 받음</li><li>착용 조건 -15%</li></ul>
+</article>
+<article class="rw-card" id="rw-edge" data-category="weapon" data-sockets="3" data-search="모서리(edge)edgeedge엣지tirtalamn티르(tir)탈(tal)앰(amn)미사일무기장착시15레벨가시오라효과적용공격속도+35%악마에게주는피해+320~380%(가변)언데드에게주는피해+280%독피해+75(5초에걸쳐)적중당생명력7%훔침괴물회복저지모든능력치+5~10(가변)적처치시마나+2상점물품가격15%하락">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 무기</p>
+      <h2 class="rw-name">모서리 (Edge)</h2>
+      <p class="rw-meta">Edge · 요구 레벨 25</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tal">탈 (Tal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 미사일 무기</p>
+  <ul class="rw-effects"><li>장착 시 15 레벨 가시 오라 효과 적용</li><li>공격 속도 +35%</li><li>악마에게 주는 피해 +320~380% (가변)</li><li>언데드에게 주는 피해 +280%</li><li>독 피해 +75 (5초에 걸쳐)</li><li>적중당 생명력 7% 훔침</li><li>괴물 회복 저지</li><li>모든 능력치 +5~10 (가변)</li><li>적 처치 시 마나 +2</li><li>상점 물품 가격 15% 하락</li></ul>
+</article>
+<article class="rw-card" id="rw-insight" data-category="weapon" data-sockets="4" data-search="통찰(insight)insightinsight통찰력인사이트인싸raltirtalsol랄(ral)티르(tir)탈(tal)솔(sol)폴암지팡이장착시12~17레벨명상오라효과적용(가변)시전속도+35%피해+200~260%증가(가변)최소피해+9명중률보너스180~250%(가변)화염피해5-30추가독피해+75(5초에걸쳐)치명타+1~6(가변)모든능력치+5적처치시마나+2">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 무기</p>
+      <h2 class="rw-name">통찰 (Insight)</h2>
+      <p class="rw-meta">Insight · 요구 레벨 27</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ral">랄 (Ral)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tal">탈 (Tal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-sol">솔 (Sol)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 폴암, 지팡이</p>
+  <ul class="rw-effects"><li>장착 시 12~17 레벨 명상 오라 효과 적용 (가변)</li><li>시전 속도 +35%</li><li>피해 +200~260% 증가 (가변)</li><li>최소 피해 +9</li><li>명중률 보너스 180~250% (가변)</li><li>화염 피해 5-30 추가</li><li>독 피해 +75 (5초에 걸쳐)</li><li>치명타 +1~6 (가변)</li><li>모든 능력치 +5</li><li>적 처치 시 마나 +2</li></ul>
+</article>
+<article class="rw-card" id="rw-lore" data-category="helm" data-sockets="2" data-search="전승(lore)lorelore학식로어ortsol오르트(ort)솔(sol)투구모든기술+1마력+10번개저항+30%피해7감소적처치시마나+2시야+2">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 투구</p>
+      <h2 class="rw-name">전승 (Lore)</h2>
+      <p class="rw-meta">Lore · 요구 레벨 27</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ort">오르트 (Ort)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-sol">솔 (Sol)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 투구</p>
+  <ul class="rw-effects"><li>모든 기술 +1</li><li>마력 +10</li><li>번개 저항 +30%</li><li>피해 7 감소</li><li>적 처치 시 마나 +2</li><li>시야 +2</li></ul>
+</article>
+<article class="rw-card" id="rw-honor" data-category="weapon" data-sockets="5" data-search="명예(honor)honorhonor아너amnelithtirsol앰(amn)엘(el)아이드(ith)티르(tir)솔(sol)근접무기모든기술+1피해+160%증가최소피해+9최대피해+9치명적공격25%명중률+250적중당생명력7%훔침힘+10생명력회복+10적처치시마나+2시야+1">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">5홈 · 무기</p>
+      <h2 class="rw-name">명예 (Honor)</h2>
+      <p class="rw-meta">Honor · 요구 레벨 27</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-el">엘 (El)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ith">아이드 (Ith)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-sol">솔 (Sol)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 근접 무기</p>
+  <ul class="rw-effects"><li>모든 기술 +1</li><li>피해 +160% 증가</li><li>최소 피해 +9</li><li>최대 피해 +9</li><li>치명적 공격 25%</li><li>명중률 +250</li><li>적중당 생명력 7% 훔침</li><li>힘 +10</li><li>생명력 회복 +10</li><li>적 처치 시 마나 +2</li><li>시야 +1</li></ul>
+</article>
+<article class="rw-card" id="rw-rhyme" data-category="shield" data-sockets="2" data-search="각운(rhyme)rhymerhyme제왕운시라임shaeleth샤엘(shael)에드(eth)방패막기속도+40%막기확률20%증가마나재생15%모든저항+25빙결되지않음괴물에게서얻는금화50%증가마법아이템발견확률25%증가">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 방패</p>
+      <h2 class="rw-name">각운 (Rhyme)</h2>
+      <p class="rw-meta">Rhyme · 요구 레벨 29</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-shael">샤엘 (Shael)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eth">에드 (Eth)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 방패</p>
+  <ul class="rw-effects"><li>막기 속도 +40%</li><li>막기 확률 20% 증가</li><li>마나 재생 15%</li><li>모든 저항 +25</li><li>빙결되지 않음</li><li>괴물에게서 얻는 금화 50% 증가</li><li>마법 아이템 발견 확률 25% 증가</li></ul>
+</article>
+<article class="rw-card" id="rw-peace" data-category="armor" data-sockets="3" data-search="평화(peace)peacepeace피스shaelthulamn샤엘(shael)주울(thul)앰(amn)갑옷피격시4%확률로5레벨투사체감속시전타격시2%확률로15레벨발키리시전아마존기술레벨+2타격회복속도+20%치명타+2냉기저항+30%공격자가피해를14받음">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">평화 (Peace)</h2>
+      <p class="rw-meta">Peace · 요구 레벨 29</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-shael">샤엘 (Shael)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-thul">주울 (Thul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>피격 시 4% 확률로 5 레벨 투사체 감속 시전</li><li>타격 시 2% 확률로 15 레벨 발키리 시전</li><li>아마존 기술 레벨 +2</li><li>타격 회복 속도 +20%</li><li>치명타 +2</li><li>냉기 저항 +30%</li><li>공격자가 피해를 14 받음</li></ul>
+</article>
+<article class="rw-card" id="rw-smoke" data-category="armor" data-sockets="2" data-search="연기(smoke)smokesmoke스모크neflum네프(nef)룸(lum)갑옷타격회복속도+20%방어력+75%증가원거리공격방어력+280마력+10모든저항+50시야-16레벨약화(충전)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">2홈 · 갑옷</p>
+      <h2 class="rw-name">연기 (Smoke)</h2>
+      <p class="rw-meta">Smoke · 요구 레벨 37</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-nef">네프 (Nef)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lum">룸 (Lum)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>타격 회복 속도 +20%</li><li>방어력 +75% 증가</li><li>원거리 공격 방어력 +280</li><li>마력 +10</li><li>모든 저항 +50</li><li>시야 -1</li><li>6 레벨 약화 (충전)</li></ul>
+</article>
+<article class="rw-card" id="rw-obedience" data-category="weapon" data-sockets="5" data-search="순종(obedience)obedienceobedience오비helkothulethfal헬(hel)코(ko)주울(thul)에드(eth)팔(fal)폴암적처치시30%확률로21레벨마법부여시전타격회복속도+40%피해+370%증가대상의방어력-25%적의화염저항-25%강타확률40%방어력+200~300(가변)힘+10/민첩+10모든저항+20~30(가변)착용조건-20%">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">5홈 · 무기</p>
+      <h2 class="rw-name">순종 (Obedience)</h2>
+      <p class="rw-meta">Obedience · 요구 레벨 41</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-hel">헬 (Hel)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ko">코 (Ko)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-thul">주울 (Thul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eth">에드 (Eth)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-fal">팔 (Fal)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 폴암</p>
+  <ul class="rw-effects"><li>적 처치 시 30% 확률로 21 레벨 마법부여 시전</li><li>타격 회복 속도 +40%</li><li>피해 +370% 증가</li><li>대상의 방어력 -25%</li><li>적의 화염 저항 -25%</li><li>강타 확률 40%</li><li>방어력 +200~300 (가변)</li><li>힘 +10 / 민첩 +10</li><li>모든 저항 +20~30 (가변)</li><li>착용 조건 -20%</li></ul>
+</article>
+<article class="rw-card" id="rw-treachery" data-category="armor" data-sockets="3" data-search="배신(treachery)treacherytreachery트레처리shaelthullem샤엘(shael)주울(thul)렘(lem)갑옷피격시5%확률로15레벨흐리기시전타격시25%확률로15레벨맹독시전암살자기술레벨+2공격속도+45%타격회복속도+20%냉기저항+30%괴물에게서얻는금화50%증가">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">배신 (Treachery)</h2>
+      <p class="rw-meta">Treachery · 요구 레벨 43</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-shael">샤엘 (Shael)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-thul">주울 (Thul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lem">렘 (Lem)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>피격 시 5% 확률로 15 레벨 흐리기 시전</li><li>타격 시 25% 확률로 15 레벨 맹독 시전</li><li>암살자 기술 레벨 +2</li><li>공격 속도 +45%</li><li>타격 회복 속도 +20%</li><li>냉기 저항 +30%</li><li>괴물에게서 얻는 금화 50% 증가</li></ul>
+</article>
+<article class="rw-card" id="rw-wealth" data-category="armor" data-sockets="3" data-search="부(wealth)wealthwealth웰스웰쓰돈갑옷lemkotir렘(lem)코(ko)티르(tir)갑옷괴물에게서얻는금화300%증가마법아이템발견확률100%증가적처치시마나+2민첩+10">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">부 (Wealth)</h2>
+      <p class="rw-meta">Wealth · 요구 레벨 43</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lem">렘 (Lem)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ko">코 (Ko)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>괴물에게서 얻는 금화 300% 증가</li><li>마법 아이템 발견 확률 100% 증가</li><li>적 처치 시 마나 +2</li><li>민첩 +10</li></ul>
+</article>
+<article class="rw-card" id="rw-duress" data-category="armor" data-sockets="3" data-search="협박(duress)duressduress듀레스shaelumthul샤엘(shael)우움(um)주울(thul)갑옷타격회복속도+40%피해+10~20%증가(가변)강타확률15%상처악화확률33%방어력+150~200%증가(가변)지구력고갈속도-20%냉기저항+45%번개/화염/독저항+15%물리피해감소관련옵션은검수필요">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">협박 (Duress)</h2>
+      <p class="rw-meta">Duress · 요구 레벨 47</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-shael">샤엘 (Shael)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-um">우움 (Um)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-thul">주울 (Thul)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>타격 회복 속도 +40%</li><li>피해 +10~20% 증가 (가변)</li><li>강타 확률 15%</li><li>상처 악화 확률 33%</li><li>방어력 +150~200% 증가 (가변)</li><li>지구력 고갈 속도 -20%</li><li>냉기 저항 +45%</li><li>번개/화염/독 저항 +15%</li><li>물리 피해 감소 관련 옵션은 검수 필요</li></ul>
+</article>
+<article class="rw-card" id="rw-crescent-moon" data-category="weapon" data-sockets="3" data-search="초승달(crescentmoon)crescentmooncrescent-moon크레센트shaelumtir샤엘(shael)우움(um)티르(tir)도끼검폴암타격시10%확률로17레벨연쇄번개시전타격시7%확률로13레벨전자기장시전공격속도+20%피해+180~220%증가(가변)대상의방어력무시적의번개저항-35%상처악화확률25%마법흡수+9~11(가변)적처치시마나+2">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 무기</p>
+      <h2 class="rw-name">초승달 (Crescent Moon)</h2>
+      <p class="rw-meta">Crescent Moon · 요구 레벨 47</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-shael">샤엘 (Shael)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-um">우움 (Um)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 도끼, 검, 폴암</p>
+  <ul class="rw-effects"><li>타격 시 10% 확률로 17 레벨 연쇄 번개 시전</li><li>타격 시 7% 확률로 13 레벨 전자기장 시전</li><li>공격 속도 +20%</li><li>피해 +180~220% 증가 (가변)</li><li>대상의 방어력 무시</li><li>적의 번개 저항 -35%</li><li>상처 악화 확률 25%</li><li>마법 흡수 +9~11 (가변)</li><li>적 처치 시 마나 +2</li></ul>
+</article>
+<article class="rw-card" id="rw-bone" data-category="armor" data-sockets="3" data-search="뼈(bone)bonebone본solumum솔(sol)우움(um)우움(um)갑옷피격시15%확률로10레벨뼈갑옷시전타격시15%확률로10레벨뼈창시전강령술사기술레벨+2마나+100~150(가변)모든저항+30피해7감소">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">뼈 (Bone)</h2>
+      <p class="rw-meta">Bone · 요구 레벨 47</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-sol">솔 (Sol)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-um">우움 (Um)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-um">우움 (Um)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>피격 시 15% 확률로 10 레벨 뼈 갑옷 시전</li><li>타격 시 15% 확률로 10 레벨 뼈 창 시전</li><li>강령술사 기술 레벨 +2</li><li>마나 +100~150 (가변)</li><li>모든 저항 +30</li><li>피해 7 감소</li></ul>
+</article>
+<article class="rw-card" id="rw-oath" data-category="weapon" data-sockets="4" data-search="서약(oath)oathoath오스shaelumpullum샤엘(shael)우움(um)풀(pul)룸(lum)검도끼철퇴파괴불가타격시30%확률로20레벨뼈영혼시전공격속도+50%피해+210~340%증가(가변)악마에게주는피해+75%악마에대한명중률+100괴물회복저지마력+10마법흡수+10~15울버린의심장/강철골렘(충전)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 무기</p>
+      <h2 class="rw-name">서약 (Oath)</h2>
+      <p class="rw-meta">Oath · 요구 레벨 49</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-shael">샤엘 (Shael)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-um">우움 (Um)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-pul">풀 (Pul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lum">룸 (Lum)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 검, 도끼, 철퇴</p>
+  <ul class="rw-effects"><li>파괴 불가</li><li>타격 시 30% 확률로 20 레벨 뼈 영혼 시전</li><li>공격 속도 +50%</li><li>피해 +210~340% 증가 (가변)</li><li>악마에게 주는 피해 +75%</li><li>악마에 대한 명중률 +100</li><li>괴물 회복 저지</li><li>마력 +10</li><li>마법 흡수 +10~15</li><li>울버린의 심장 / 강철 골렘 (충전)</li></ul>
+</article>
+<article class="rw-card" id="rw-rain" data-category="armor" data-sockets="3" data-search="비(rain)rainrain레인ortmalith오르트(ort)말(mal)아이드(ith)갑옷피격시5%확률로15레벨회오리갑옷시전타격시5%확률로15레벨돌개바람시전드루이드기술레벨+2마나+100~150(가변)번개저항+30%마법피해7감소받는피해의15%만큼마나회복">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">비 (Rain)</h2>
+      <p class="rw-meta">Rain · 요구 레벨 49</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ort">오르트 (Ort)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-mal">말 (Mal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ith">아이드 (Ith)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>피격 시 5% 확률로 15 레벨 회오리 갑옷 시전</li><li>타격 시 5% 확률로 15 레벨 돌개바람 시전</li><li>드루이드 기술 레벨 +2</li><li>마나 +100~150 (가변)</li><li>번개 저항 +30%</li><li>마법 피해 7 감소</li><li>받는 피해의 15%만큼 마나 회복</li></ul>
+</article>
+<article class="rw-card" id="rw-principle" data-category="armor" data-sockets="3" data-search="원칙(principle)principleprinciple프린시플ralguleld랄(ral)굴(gul)엘드(eld)갑옷타격시100%확률로5레벨신성한빛줄기시전성기사기술레벨+2언데드에게주는피해+50%생명력+100~150(가변)지구력고갈속도15%감소최대독저항+5%화염저항+30%">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">원칙 (Principle)</h2>
+      <p class="rw-meta">Principle · 요구 레벨 53</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ral">랄 (Ral)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-gul">굴 (Gul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eld">엘드 (Eld)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>타격 시 100% 확률로 5 레벨 신성한 빛줄기 시전</li><li>성기사 기술 레벨 +2</li><li>언데드에게 주는 피해 +50%</li><li>생명력 +100~150 (가변)</li><li>지구력 고갈 속도 15% 감소</li><li>최대 독 저항 +5%</li><li>화염 저항 +30%</li></ul>
+</article>
+<article class="rw-card" id="rw-heart-of-the-oak" data-category="weapon" data-sockets="4" data-search="참나무의심장(heartoftheoak)heartoftheoakheart-of-the-oak호크hoto오심오크의심장kovexpulthul코(ko)벡스(vex)풀(pul)주울(thul)지팡이철퇴모든기술+3시전속도+40%악마에게주는피해+75%악마에대한명중률+100냉기피해3-14추가적중당마나7%훔침민첩+10생명력회복+20최대마나15%증가모든저항+30~40(가변)4레벨참나무현자(충전)14레벨큰까마귀(충전)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 무기</p>
+      <h2 class="rw-name">참나무의 심장 (Heart of the Oak)</h2>
+      <p class="rw-meta">Heart of the Oak · 요구 레벨 55</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ko">코 (Ko)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-vex">벡스 (Vex)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-pul">풀 (Pul)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-thul">주울 (Thul)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 지팡이, 철퇴</p>
+  <ul class="rw-effects"><li>모든 기술 +3</li><li>시전 속도 +40%</li><li>악마에게 주는 피해 +75%</li><li>악마에 대한 명중률 +100</li><li>냉기 피해 3-14 추가</li><li>적중당 마나 7% 훔침</li><li>민첩 +10</li><li>생명력 회복 +20</li><li>최대 마나 15% 증가</li><li>모든 저항 +30~40 (가변)</li><li>4 레벨 참나무 현자 (충전)</li><li>14 레벨 큰까마귀 (충전)</li></ul>
+</article>
+<article class="rw-card" id="rw-death" data-category="weapon" data-sockets="5" data-search="죽음(death)deathdeath데스helelvexortgul헬(hel)엘(el)벡스(vex)오르트(ort)굴(gul)검도끼사망시100%확률로44레벨연쇄번개시전공격시25%확률로18레벨빙하가시시전파괴불가피해+300~385%증가(가변)명중률보너스20%명중률+50번개피해1-50추가적중시마나7%훔침강타확률50%치명적공격(캐릭터레벨에비례)착용조건-20%">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">5홈 · 무기</p>
+      <h2 class="rw-name">죽음 (Death)</h2>
+      <p class="rw-meta">Death · 요구 레벨 55</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-hel">헬 (Hel)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-el">엘 (El)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-vex">벡스 (Vex)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ort">오르트 (Ort)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-gul">굴 (Gul)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 검, 도끼</p>
+  <ul class="rw-effects"><li>사망 시 100% 확률로 44 레벨 연쇄 번개 시전</li><li>공격 시 25% 확률로 18 레벨 빙하 가시 시전</li><li>파괴 불가</li><li>피해 +300~385% 증가 (가변)</li><li>명중률 보너스 20%</li><li>명중률 +50</li><li>번개 피해 1-50 추가</li><li>적중 시 마나 7% 훔침</li><li>강타 확률 50%</li><li>치명적 공격 (캐릭터 레벨에 비례)</li><li>착용 조건 -20%</li></ul>
+</article>
+<article class="rw-card" id="rw-call-to-arms" data-category="weapon" data-sockets="5" data-search="소집(calltoarms)calltoarmscall-to-armscta콜투콜투암스amnralmalistohm앰(amn)랄(ral)말(mal)이스트(ist)오움(ohm)무기모든기술+1공격속도+40%피해+250~290%증가(가변)화염피해5-30추가적중당생명력7%훔침+2~6전투명령(가변)+1~6전투지시(가변)+1~4전투의함성(가변)괴물회복저지생명력회복+12마법아이템발견확률30%증가">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">5홈 · 무기</p>
+      <h2 class="rw-name">소집 (Call to Arms)</h2>
+      <p class="rw-meta">Call to Arms · 요구 레벨 57</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-amn">앰 (Amn)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ral">랄 (Ral)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-mal">말 (Mal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ist">이스트 (Ist)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ohm">오움 (Ohm)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 무기</p>
+  <ul class="rw-effects"><li>모든 기술 +1</li><li>공격 속도 +40%</li><li>피해 +250~290% 증가 (가변)</li><li>화염 피해 5-30 추가</li><li>적중당 생명력 7% 훔침</li><li>+2~6 전투 명령 (가변)</li><li>+1~6 전투 지시 (가변)</li><li>+1~4 전투의 함성 (가변)</li><li>괴물 회복 저지</li><li>생명력 회복 +12</li><li>마법 아이템 발견 확률 30% 증가</li></ul>
+</article>
+<article class="rw-card" id="rw-exile" data-category="shield" data-sockets="4" data-search="추방(exile)exileexile엑자일망명vexohmistdol벡스(vex)오움(ohm)이스트(ist)돌(dol)팔라딘방패타격시15%확률로5레벨생명력추출시전장착시13~16레벨인내(디파이언스)오라효과적용(가변)공격오라+2(성기사전용)막기속도+30%대상빙결방어력+220~260%증가(가변)생명력회복+7최대냉기/화염저항+5%마법아이템발견확률25%증가내구도1회복(4초마다)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 방패</p>
+      <h2 class="rw-name">추방 (Exile)</h2>
+      <p class="rw-meta">Exile · 요구 레벨 57</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-vex">벡스 (Vex)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ohm">오움 (Ohm)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ist">이스트 (Ist)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-dol">돌 (Dol)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 팔라딘 방패</p>
+  <ul class="rw-effects"><li>타격 시 15% 확률로 5 레벨 생명력 추출 시전</li><li>장착 시 13~16 레벨 인내(디파이언스) 오라 효과 적용 (가변)</li><li>공격 오라 +2 (성기사 전용)</li><li>막기 속도 +30%</li><li>대상 빙결</li><li>방어력 +220~260% 증가 (가변)</li><li>생명력 회복 +7</li><li>최대 냉기/화염 저항 +5%</li><li>마법 아이템 발견 확률 25% 증가</li><li>내구도 1 회복 (4초마다)</li></ul>
+</article>
+<article class="rw-card" id="rw-fortitude" data-category="mixed" data-sockets="4" data-search="인내(fortitude)fortitudefortitude포티elsoldollo엘(el)솔(sol)돌(dol)로(lo)무기갑옷피격시20%확률로15레벨냉기갑옷시전시전속도+25%피해+300%증가방어력+200%증가(갑옷)모든저항+25~30(가변)생명력+(캐릭터레벨에비례)갑옷:피해7감소,생명력회복+7무기:치명적공격20%,명중률+50">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 복합</p>
+      <h2 class="rw-name">인내 (Fortitude)</h2>
+      <p class="rw-meta">Fortitude · 요구 레벨 59</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-el">엘 (El)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-sol">솔 (Sol)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-dol">돌 (Dol)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lo">로 (Lo)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 무기, 갑옷</p>
+  <ul class="rw-effects"><li>피격 시 20% 확률로 15 레벨 냉기 갑옷 시전</li><li>시전 속도 +25%</li><li>피해 +300% 증가</li><li>방어력 +200% 증가 (갑옷)</li><li>모든 저항 +25~30 (가변)</li><li>생명력 +(캐릭터 레벨에 비례)</li><li>갑옷: 피해 7 감소, 생명력 회복 +7</li><li>무기: 치명적 공격 20%, 명중률 +50</li></ul>
+</article>
+<article class="rw-card" id="rw-grief" data-category="weapon" data-sockets="5" data-search="슬픔(grief)griefgrief그리프깊은고뇌ethtirlomalral에드(eth)티르(tir)로(lo)말(mal)랄(ral)검도끼타격시35%확률로15레벨맹독시전공격속도+30~40%(가변)피해+340~400(가변)대상의방어력무시대상의방어력-25%화염피해5-30추가적의독저항-20~25%(가변)치명적공격20%괴물회복저지적처치시마나+2적처치시생명력+10~15(가변)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">5홈 · 무기</p>
+      <h2 class="rw-name">슬픔 (Grief)</h2>
+      <p class="rw-meta">Grief · 요구 레벨 59</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eth">에드 (Eth)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-tir">티르 (Tir)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lo">로 (Lo)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-mal">말 (Mal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ral">랄 (Ral)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 검, 도끼</p>
+  <ul class="rw-effects"><li>타격 시 35% 확률로 15 레벨 맹독 시전</li><li>공격 속도 +30~40% (가변)</li><li>피해 +340~400 (가변)</li><li>대상의 방어력 무시</li><li>대상의 방어력 -25%</li><li>화염 피해 5-30 추가</li><li>적의 독 저항 -20~25% (가변)</li><li>치명적 공격 20%</li><li>괴물 회복 저지</li><li>적 처치 시 마나 +2</li><li>적 처치 시 생명력 +10~15 (가변)</li></ul>
+</article>
+<article class="rw-card" id="rw-infinity" data-category="weapon" data-sockets="4" data-search="무한(infinity)infinityinfinity인피무한의공간bermalberist베르(ber)말(mal)베르(ber)이스트(ist)폴암적처치시50%확률로20레벨연쇄번개시전장착시12레벨선고오라효과적용달리기/걷기속도+35%피해+255~325%증가(가변)적의번개저항-45~55%(가변)강타확률40%괴물회복저지활력+(캐릭터레벨에비례)마법아이템발견확률30%증가">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 무기</p>
+      <h2 class="rw-name">무한 (Infinity)</h2>
+      <p class="rw-meta">Infinity · 요구 레벨 63</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ber">베르 (Ber)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-mal">말 (Mal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ber">베르 (Ber)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ist">이스트 (Ist)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 폴암</p>
+  <ul class="rw-effects"><li>적 처치 시 50% 확률로 20 레벨 연쇄 번개 시전</li><li>장착 시 12 레벨 선고 오라 효과 적용</li><li>달리기/걷기 속도 +35%</li><li>피해 +255~325% 증가 (가변)</li><li>적의 번개 저항 -45~55% (가변)</li><li>강타 확률 40%</li><li>괴물 회복 저지</li><li>활력 +(캐릭터 레벨에 비례)</li><li>마법 아이템 발견 확률 30% 증가</li></ul>
+</article>
+<article class="rw-card" id="rw-chains-of-honor" data-category="armor" data-sockets="4" data-search="명예의굴레(chainsofhonor)chainsofhonorchains-of-honorcoh명굴dolumberist돌(dol)우움(um)베르(ber)이스트(ist)갑옷모든기술+2악마에게주는피해+200%언데드에게주는피해+100%적중당생명력8%훔침방어력+70%증가힘+20생명력회복+7모든저항+65피해8%감소마법아이템발견확률25%증가">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 갑옷</p>
+      <h2 class="rw-name">명예의 굴레 (Chains of Honor)</h2>
+      <p class="rw-meta">Chains of Honor · 요구 레벨 63</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-dol">돌 (Dol)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-um">우움 (Um)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ber">베르 (Ber)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ist">이스트 (Ist)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>모든 기술 +2</li><li>악마에게 주는 피해 +200%</li><li>언데드에게 주는 피해 +100%</li><li>적중당 생명력 8% 훔침</li><li>방어력 +70% 증가</li><li>힘 +20</li><li>생명력 회복 +7</li><li>모든 저항 +65</li><li>피해 8% 감소</li><li>마법 아이템 발견 확률 25% 증가</li></ul>
+</article>
+<article class="rw-card" id="rw-enigma" data-category="armor" data-sockets="3" data-search="수수께끼(enigma)enigmaenigma에니그마에니jahberber자(jah)베르(ber)베르(ber)갑옷모든기술+2달리기/걷기속도+45%+1순간이동방어력+750~775(가변)힘+(캐릭터레벨에비례,최대+74)최대생명력5%증가피해8%감소적처치시생명력+14받는피해의15%만큼마나회복마법아이템발견확률+(캐릭터레벨에비례)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">3홈 · 갑옷</p>
+      <h2 class="rw-name">수수께끼 (Enigma)</h2>
+      <p class="rw-meta">Enigma · 요구 레벨 65</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-jah">자 (Jah)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ber">베르 (Ber)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ber">베르 (Ber)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 갑옷</p>
+  <ul class="rw-effects"><li>모든 기술 +2</li><li>달리기/걷기 속도 +45%</li><li>+1 순간이동</li><li>방어력 +750~775 (가변)</li><li>힘 +(캐릭터 레벨에 비례, 최대 +74)</li><li>최대 생명력 5% 증가</li><li>피해 8% 감소</li><li>적 처치 시 생명력 +14</li><li>받는 피해의 15%만큼 마나 회복</li><li>마법 아이템 발견 확률 +(캐릭터 레벨에 비례)</li></ul>
+</article>
+<article class="rw-card" id="rw-faith" data-category="weapon" data-sockets="4" data-search="신념(faith)faithfaith페이스신뢰ohmjahlemeld오움(ohm)자(jah)렘(lem)엘드(eld)활석궁장착시12~15레벨광신오라효과적용(가변)모든기술+1~2(가변)피해+330%증가대상의방어력무시명중률보너스300%언데드에게주는피해+75%언데드에대한명중률+50화염피해+120모든저항+15처치시10%확률로되돌아온자소생">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 무기</p>
+      <h2 class="rw-name">신념 (Faith)</h2>
+      <p class="rw-meta">Faith · 요구 레벨 65</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ohm">오움 (Ohm)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-jah">자 (Jah)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lem">렘 (Lem)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eld">엘드 (Eld)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 활, 석궁</p>
+  <ul class="rw-effects"><li>장착 시 12~15 레벨 광신 오라 효과 적용 (가변)</li><li>모든 기술 +1~2 (가변)</li><li>피해 +330% 증가</li><li>대상의 방어력 무시</li><li>명중률 보너스 300%</li><li>언데드에게 주는 피해 +75%</li><li>언데드에 대한 명중률 +50</li><li>화염 피해 +120</li><li>모든 저항 +15</li><li>처치 시 10% 확률로 되돌아온 자 소생</li></ul>
+</article>
+<article class="rw-card" id="rw-phoenix" data-category="mixed" data-sockets="4" data-search="불사조(phoenix)phoenixphoenix피닉스vexvexlojah벡스(vex)벡스(vex)로(lo)자(jah)무기방패레벨상승시100%확률로40레벨불길시전타격시40%확률로22레벨화염폭풍시전장착시10~15레벨속죄오라효과적용(가변)피해+350~400%증가(가변)적의화염저항-28%원거리공격방어력+350~400(가변)화염흡수+15~21(가변)무기:대상의방어력무시,적중당마나14%훔침">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">4홈 · 복합</p>
+      <h2 class="rw-name">불사조 (Phoenix)</h2>
+      <p class="rw-meta">Phoenix · 요구 레벨 65</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-vex">벡스 (Vex)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-vex">벡스 (Vex)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-lo">로 (Lo)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-jah">자 (Jah)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 무기, 방패</p>
+  <ul class="rw-effects"><li>레벨 상승 시 100% 확률로 40 레벨 불길 시전</li><li>타격 시 40% 확률로 22 레벨 화염폭풍 시전</li><li>장착 시 10~15 레벨 속죄 오라 효과 적용 (가변)</li><li>피해 +350~400% 증가 (가변)</li><li>적의 화염 저항 -28%</li><li>원거리 공격 방어력 +350~400 (가변)</li><li>화염 흡수 +15~21 (가변)</li><li>무기: 대상의 방어력 무시, 적중당 마나 14% 훔침</li></ul>
+</article>
+<article class="rw-card" id="rw-last-wish" data-category="weapon" data-sockets="6" data-search="마지막소원(lastwish)lastwishlast-wish라위lw마소마지막소망jahmaljahsurjahber자(jah)말(mal)자(jah)수르(sur)자(jah)베르(ber)검도끼해머피격시6%확률로11레벨흐리기시전타격시10%확률로18레벨생명력추출시전공격시20%확률로20레벨번개줄기시전장착시17레벨위세오라효과적용피해+330~375%증가(가변)대상의방어력무시강타확률60~70%(가변)괴물회복저지적중시대상실명마법아이템발견확률(캐릭터레벨에비례)">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">6홈 · 무기</p>
+      <h2 class="rw-name">마지막 소원 (Last Wish)</h2>
+      <p class="rw-meta">Last Wish · 요구 레벨 65</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-jah">자 (Jah)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-mal">말 (Mal)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-jah">자 (Jah)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-sur">수르 (Sur)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-jah">자 (Jah)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-ber">베르 (Ber)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 검, 도끼, 해머</p>
+  <ul class="rw-effects"><li>피격 시 6% 확률로 11 레벨 흐리기 시전</li><li>타격 시 10% 확률로 18 레벨 생명력 추출 시전</li><li>공격 시 20% 확률로 20 레벨 번개 줄기 시전</li><li>장착 시 17 레벨 위세 오라 효과 적용</li><li>피해 +330~375% 증가 (가변)</li><li>대상의 방어력 무시</li><li>강타 확률 60~70% (가변)</li><li>괴물 회복 저지</li><li>적중 시 대상 실명</li><li>마법 아이템 발견 확률 (캐릭터 레벨에 비례)</li></ul>
+</article>
+<article class="rw-card" id="rw-breath-of-the-dying" data-category="weapon" data-sockets="6" data-search="죽어가는자의숨결(breathofthedying)breathofthedyingbreath-of-the-dying봇디botd죽숨죽음의숨결vexheleleldzodeth벡스(vex)헬(hel)엘(el)엘드(eld)조드(zod)에드(eth)무기적처치시50%확률로20레벨맹독확산시전파괴불가공격속도+60%피해+350~400%증가(가변)대상의방어력-25%명중률+50언데드에게주는피해+200%언데드에대한명중률+50적중당마나7%훔침적중당생명력12~15%훔침(가변)괴물회복저지모든능력치+30착용조건-20%">
+  <header class="rw-card-head">
+    <div>
+      <p class="rw-sockets">6홈 · 무기</p>
+      <h2 class="rw-name">죽어가는 자의 숨결 (Breath of the Dying)</h2>
+      <p class="rw-meta">Breath of the Dying · 요구 레벨 69</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <p class="rw-runes" aria-label="룬 순서"><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-vex">벡스 (Vex)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-hel">헬 (Hel)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-el">엘 (El)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eld">엘드 (Eld)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-zod">조드 (Zod)</a><span class="rw-rune-sep">+</span><a class="rw-rune" href="/GameInfo-Diablo2/runes/#rune-eth">에드 (Eth)</a></p>
+  <p class="rw-bases"><strong>베이스</strong> 무기</p>
+  <ul class="rw-effects"><li>적 처치 시 50% 확률로 20 레벨 맹독 확산 시전</li><li>파괴 불가</li><li>공격 속도 +60%</li><li>피해 +350~400% 증가 (가변)</li><li>대상의 방어력 -25%</li><li>명중률 +50</li><li>언데드에게 주는 피해 +200%</li><li>언데드에 대한 명중률 +50</li><li>적중당 마나 7% 훔침</li><li>적중당 생명력 12~15% 훔침 (가변)</li><li>괴물 회복 저지</li><li>모든 능력치 +30</li><li>착용 조건 -20%</li></ul>
+</article>
+    </div>
+
+    <p id="rw-empty" class="empty-state" hidden>조건에 맞는 룬워드가 없습니다.</p>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="/GameInfo-Diablo2/about/">사이트 소개</a>
+        <a href="/GameInfo-Diablo2/sources/">출처·편집 원칙</a>
+        <a href="/GameInfo-Diablo2/privacy/">개인정보처리방침</a>
+        <a href="/GameInfo-Diablo2/terms/">이용약관</a>
+        <a href="/GameInfo-Diablo2/copyright/">저작권·삭제 요청</a>
+        <a href="/GameInfo-Diablo2/contact/">문의</a>
+      </nav>
+
+      <section class="related-services" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="related-title">ChipGames 서비스</h2>
+        <ul>
+          <li>
+            <a href="https://chipgames.github.io/" target="_blank" rel="noopener noreferrer">
+              게임 쉼터 <small>(무료 웹게임)</small>
+            </a>
+          </li>
+          <li>
+            <a href="https://lotto-generato.web.app/" target="_blank" rel="noopener noreferrer">
+              대박 나기 <small>(로또 번호 생성기 · 참고용, 당첨 보장 아님)</small>
+            </a>
+          </li>
+        </ul>
+        <p class="related-note">위 링크는 광고가 아니라 ChipGames의 자체·연계 서비스입니다.</p>
+      </section>
+    </div>
+
+    <p class="copyright">
+      &copy; <span id="year">2026</span> ChipGames ·
+      디아블로 II 및 관련 자산의 저작권은 Blizzard Entertainment, Inc.에 있으며 본 사이트와 제휴 관계가 없습니다.
+    </p>
+  </div>
+</footer>
+
+<script src="/GameInfo-Diablo2/assets/js/theme.js"></script>
+<script src="/GameInfo-Diablo2/assets/js/nav.js"></script>
+
+  <script type="module" src="/GameInfo-Diablo2/assets/js/runewords.js"></script>
+</body>
+</html>

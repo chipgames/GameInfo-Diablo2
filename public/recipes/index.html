@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>큐브 조합법 · ChipGames 디아블로 2 레저렉션 정보</title>
+  <meta name="description" content="디아블로 2 레저렉션 호라드릭 큐브 조합법: 룬·보석 승급, 소켓, 수리, 제작." />
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://chipgames.github.io/GameInfo-Diablo2/recipes/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:title" content="큐브 조합법 · ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:description" content="디아블로 2 레저렉션 호라드릭 큐브 조합법: 룬·보석 승급, 소켓, 수리, 제작." />
+<meta property="og:url" content="https://chipgames.github.io/GameInfo-Diablo2/recipes/" />
+<meta property="og:image" content="https://chipgames.github.io/GameInfo-Diablo2/images/og-default.png" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="theme-color" content="#f5f5f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
+
+<link rel="icon" href="/GameInfo-Diablo2/images/ChipGames_favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/GameInfo-Diablo2/images/ChipGames_favicon-32x32.png" />
+<link rel="apple-touch-icon" href="/GameInfo-Diablo2/images/ChipGames_favicon-180x180.png" />
+<link rel="manifest" href="/GameInfo-Diablo2/manifest.webmanifest" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/GameInfo-Diablo2/assets/css/main.css" />
+
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/GameInfo-Diablo2/">
+      <img src="/GameInfo-Diablo2/images/ChipGames_Logo.webp" alt="ChipGames" width="36" height="36" />
+      <span class="brand-text">
+        <span class="brand-mark">ChipGames</span>
+        <span class="brand-name">디아블로 2: 레저렉션</span>
+      </span>
+    </a>
+
+    <button
+      id="nav-toggle"
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="메뉴 열기"
+    >
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="/GameInfo-Diablo2/runes/">룬</a>
+      <a href="/GameInfo-Diablo2/runewords/">룬워드</a>
+      <a href="/GameInfo-Diablo2/recipes/">조합법</a>
+      <a href="/GameInfo-Diablo2/items/">아이템</a>
+      <a href="/GameInfo-Diablo2/guides/">가이드</a>
+      <a href="/GameInfo-Diablo2/videos/">영상</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환" aria-pressed="false">
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span class="theme-toggle-label">테마</span>
+    </button>
+  </div>
+</header>
+
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>큐브 조합법</h1>
+      <p class="page-lead">
+        디아블로 2: 레저렉션 호라드릭 큐브 조합입니다. 재료·결과·주의사항을 검색·분류로 찾을 수 있습니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        현재 항목은 <strong>초안</strong>입니다. 재료·결과는 검수 중이며, 게임 내 표기를 함께 확인하세요.
+        룬 이름은 <a href="/GameInfo-Diablo2/runes/">룬</a> 페이지 표기를 따릅니다.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-recipe" aria-label="조합법 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="recipe-search"
+          type="search"
+          placeholder="이름, 재료, 결과…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">분류</span>
+        <select id="recipe-category">
+          <option value="all">전체</option>
+          <option value="rune">룬</option>
+          <option value="gem">보석</option>
+          <option value="socket">소켓</option>
+          <option value="repair">수리·충전</option>
+          <option value="upgrade">승급·재굴림</option>
+          <option value="craft">제작</option>
+          <option value="misc">기타</option>
+        </select>
+      </label>
+      <p id="recipe-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="recipe-list" class="recipe-list">
+      <article class="recipe-card" id="recipe-rune-upgrade-low" data-category="rune" data-search="하위룬승급upgradelowrunesrune-upgrade-low다음단계룬1개엘→엘드→티르→네프→에드→아이드→탈→랄→오르트.보석없이3개만으로승급됩니다.동일룬3개(엘~오르트)">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">룬</p>
+      <h2 class="recipe-name">하위 룬 승급</h2>
+      <p class="recipe-meta">Upgrade Low Runes</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 룬 3개 (엘~오르트)</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 단계 룬 1개</p>
+    </div>
+  </div>
+  <p class="recipe-notes">엘→엘드→티르→네프→에드→아이드→탈→랄→오르트. 보석 없이 3개만으로 승급됩니다.</p>
+</article>
+<article class="recipe-card" id="recipe-rune-upgrade-mid" data-category="rune" data-search="중위룬승급upgrademidrunesrune-upgrade-mid다음단계룬1개주울→앰→솔→샤엘→돌→헬→이오→룸→코→팔→렘→풀.조각난보석의종류는무관합니다.동일룬3개(주울~풀)조각난보석1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">룬</p>
+      <h2 class="recipe-name">중위 룬 승급</h2>
+      <p class="recipe-meta">Upgrade Mid Runes</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 룬 3개 (주울~풀)</li><li>조각난 보석 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 단계 룬 1개</p>
+    </div>
+  </div>
+  <p class="recipe-notes">주울→앰→솔→샤엘→돌→헬→이오→룸→코→팔→렘→풀. 조각난 보석의 종류는 무관합니다.</p>
+</article>
+<article class="recipe-card" id="recipe-rune-upgrade-high" data-category="rune" data-search="상위룬승급upgradehighrunesrune-upgrade-high다음단계룬1개우움→말→이스트→굴→벡스→오움→로→수르→베르→자→참→조드.흠없는(flawless)보석이필요합니다.동일룬2개(우움~참)흠없는보석1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">룬</p>
+      <h2 class="recipe-name">상위 룬 승급</h2>
+      <p class="recipe-meta">Upgrade High Runes</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 룬 2개 (우움~참)</li><li>흠없는 보석 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 단계 룬 1개</p>
+    </div>
+  </div>
+  <p class="recipe-notes">우움→말→이스트→굴→벡스→오움→로→수르→베르→자→참→조드. 흠없는(Flawless) 보석이 필요합니다.</p>
+</article>
+<article class="recipe-card" id="recipe-gem-chipped-to-flawed" data-category="gem" data-search="조각난보석→흠집난보석3chippedgems→flawedgemgem-chipped-to-flawed동일종류흠집난보석1개루비·사파이어·에메랄드·자수정·다이아몬드·토파즈·해골각각적용.동일종류조각난보석3개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">보석</p>
+      <h2 class="recipe-name">조각난 보석 → 흠집난 보석</h2>
+      <p class="recipe-meta">3 Chipped Gems → Flawed Gem</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 종류 조각난 보석 3개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 종류 흠집난 보석 1개</p>
+    </div>
+  </div>
+  <p class="recipe-notes">루비·사파이어·에메랄드·자수정·다이아몬드·토파즈·해골 각각 적용.</p>
+</article>
+<article class="recipe-card" id="recipe-gem-flawed-to-normal" data-category="gem" data-search="흠집난보석→일반보석3flawedgems→normalgemgem-flawed-to-normal동일종류일반보석1개동일종류흠집난보석3개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">보석</p>
+      <h2 class="recipe-name">흠집난 보석 → 일반 보석</h2>
+      <p class="recipe-meta">3 Flawed Gems → Normal Gem</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 종류 흠집난 보석 3개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 종류 일반 보석 1개</p>
+    </div>
+  </div>
+  
+</article>
+<article class="recipe-card" id="recipe-gem-normal-to-flawless" data-category="gem" data-search="일반보석→흠없는보석3normalgems→flawlessgemgem-normal-to-flawless동일종류흠없는보석1개동일종류일반보석3개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">보석</p>
+      <h2 class="recipe-name">일반 보석 → 흠없는 보석</h2>
+      <p class="recipe-meta">3 Normal Gems → Flawless Gem</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 종류 일반 보석 3개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 종류 흠없는 보석 1개</p>
+    </div>
+  </div>
+  
+</article>
+<article class="recipe-card" id="recipe-gem-flawless-to-perfect" data-category="gem" data-search="흠없는보석→완벽한보석3flawlessgems→perfectgemgem-flawless-to-perfect동일종류완벽한보석1개완벽한보석은조합·제작에자주쓰입니다.동일종류흠없는보석3개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">보석</p>
+      <h2 class="recipe-name">흠없는 보석 → 완벽한 보석</h2>
+      <p class="recipe-meta">3 Flawless Gems → Perfect Gem</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>동일 종류 흠없는 보석 3개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 종류 완벽한 보석 1개</p>
+    </div>
+  </div>
+  <p class="recipe-notes">완벽한 보석은 조합·제작에 자주 쓰입니다.</p>
+</article>
+<article class="recipe-card" id="recipe-unsocket" data-category="socket" data-search="소켓비우기unsocketitemunsocket소켓이비워진동일아이템소켓에있던룬·보석·주얼은파괴됩니다.아이템자체는남습니다.소켓아이템1개헬(hel)룬1개마을차원문두루마리1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">소켓</p>
+      <h2 class="recipe-name">소켓 비우기</h2>
+      <p class="recipe-meta">Unsocket Item</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>소켓 아이템 1개</li><li>헬(Hel) 룬 1개</li><li>마을 차원문 두루마리 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">소켓이 비워진 동일 아이템</p>
+    </div>
+  </div>
+  <p class="recipe-notes">소켓에 있던 룬·보석·주얼은 파괴됩니다. 아이템 자체는 남습니다.</p>
+</article>
+<article class="recipe-card" id="recipe-socket-normal-weapon" data-category="socket" data-search="일반무기에소켓추가addsocketstonormalweaponsocket-normal-weapon소켓이추가된동일무기소켓수는아이템종류·등급에따라랜덤(최대치이내).일반(흰색)무기1개랄(ral)룬앰(amn)룬완벽한자수정">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">소켓</p>
+      <h2 class="recipe-name">일반 무기에 소켓 추가</h2>
+      <p class="recipe-meta">Add Sockets to Normal Weapon</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>일반(흰색) 무기 1개</li><li>랄(Ral) 룬</li><li>앰(Amn) 룬</li><li>완벽한 자수정</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">소켓이 추가된 동일 무기</p>
+    </div>
+  </div>
+  <p class="recipe-notes">소켓 수는 아이템 종류·등급에 따라 랜덤(최대치 이내).</p>
+</article>
+<article class="recipe-card" id="recipe-socket-normal-armor" data-category="socket" data-search="일반갑옷에소켓추가addsocketstonormalarmorsocket-normal-armor소켓이추가된동일갑옷소켓수는랜덤입니다.일반(흰색)갑옷1개탈(tal)룬주울(thul)룬완벽한토파즈">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">소켓</p>
+      <h2 class="recipe-name">일반 갑옷에 소켓 추가</h2>
+      <p class="recipe-meta">Add Sockets to Normal Armor</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>일반(흰색) 갑옷 1개</li><li>탈(Tal) 룬</li><li>주울(Thul) 룬</li><li>완벽한 토파즈</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">소켓이 추가된 동일 갑옷</p>
+    </div>
+  </div>
+  <p class="recipe-notes">소켓 수는 랜덤입니다.</p>
+</article>
+<article class="recipe-card" id="recipe-socket-normal-helm" data-category="socket" data-search="일반투구에소켓추가addsocketstonormalhelmsocket-normal-helm소켓이추가된동일투구소켓수는랜덤입니다.일반(흰색)투구1개랄(ral)룬주울(thul)룬완벽한사파이어">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">소켓</p>
+      <h2 class="recipe-name">일반 투구에 소켓 추가</h2>
+      <p class="recipe-meta">Add Sockets to Normal Helm</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>일반(흰색) 투구 1개</li><li>랄(Ral) 룬</li><li>주울(Thul) 룬</li><li>완벽한 사파이어</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">소켓이 추가된 동일 투구</p>
+    </div>
+  </div>
+  <p class="recipe-notes">소켓 수는 랜덤입니다.</p>
+</article>
+<article class="recipe-card" id="recipe-socket-normal-shield" data-category="socket" data-search="일반방패에소켓추가addsocketstonormalshieldsocket-normal-shield소켓이추가된동일방패소켓수는랜덤입니다.일반(흰색)방패1개탈(tal)룬앰(amn)룬완벽한루비">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">소켓</p>
+      <h2 class="recipe-name">일반 방패에 소켓 추가</h2>
+      <p class="recipe-meta">Add Sockets to Normal Shield</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>일반(흰색) 방패 1개</li><li>탈(Tal) 룬</li><li>앰(Amn) 룬</li><li>완벽한 루비</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">소켓이 추가된 동일 방패</p>
+    </div>
+  </div>
+  <p class="recipe-notes">소켓 수는 랜덤입니다.</p>
+</article>
+<article class="recipe-card" id="recipe-repair-weapon" data-category="repair" data-search="무기수리repairweaponrepair-weapon내구도가회복된동일무기충전형고유무기의충전횟수는이조합으로회복되지않습니다.손상된무기1개오르트(ort)룬1개조각난보석1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">수리·충전</p>
+      <h2 class="recipe-name">무기 수리</h2>
+      <p class="recipe-meta">Repair Weapon</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>손상된 무기 1개</li><li>오르트(Ort) 룬 1개</li><li>조각난 보석 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">내구도가 회복된 동일 무기</p>
+    </div>
+  </div>
+  <p class="recipe-notes">충전형 고유 무기의 충전 횟수는 이 조합으로 회복되지 않습니다.</p>
+</article>
+<article class="recipe-card" id="recipe-repair-armor" data-category="repair" data-search="방어구수리repairarmorrepair-armor내구도가회복된동일방어구갑옷·투구·방패·장갑·허리띠·신발등에적용됩니다.손상된방어구1개랄(ral)룬1개조각난보석1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">수리·충전</p>
+      <h2 class="recipe-name">방어구 수리</h2>
+      <p class="recipe-meta">Repair Armor</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>손상된 방어구 1개</li><li>랄(Ral) 룬 1개</li><li>조각난 보석 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">내구도가 회복된 동일 방어구</p>
+    </div>
+  </div>
+  <p class="recipe-notes">갑옷·투구·방패·장갑·허리띠·신발 등에 적용됩니다.</p>
+</article>
+<article class="recipe-card" id="recipe-recharge-item" data-category="repair" data-search="충전아이템재충전rechargechargeditemrecharge-item충전횟수가회복된동일아이템레벨·옵션은그대로이며충전만회복됩니다.충전형아이템1개랄(ral)룬1개완벽한보석1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">수리·충전</p>
+      <h2 class="recipe-name">충전 아이템 재충전</h2>
+      <p class="recipe-meta">Recharge Charged Item</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>충전형 아이템 1개</li><li>랄(Ral) 룬 1개</li><li>완벽한 보석 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">충전 횟수가 회복된 동일 아이템</p>
+    </div>
+  </div>
+  <p class="recipe-notes">레벨·옵션은 그대로이며 충전만 회복됩니다.</p>
+</article>
+<article class="recipe-card" id="recipe-low-quality-to-normal" data-category="upgrade" data-search="저품질→일반아이템lowquality→normallow-quality-to-normal일반품질의동일베이스아이템품질만일반으로바뀌며,이후소켓추가등에쓸수있습니다.저품질(또는금이간)무기/방어구1개엘(el)룬1개조각난보석1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">저품질 → 일반 아이템</h2>
+      <p class="recipe-meta">Low Quality → Normal</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>저품질(또는 금이 간) 무기/방어구 1개</li><li>엘(El) 룬 1개</li><li>조각난 보석 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">일반 품질의 동일 베이스 아이템</p>
+    </div>
+  </div>
+  <p class="recipe-notes">품질만 일반으로 바뀌며, 이후 소켓 추가 등에 쓸 수 있습니다.</p>
+</article>
+<article class="recipe-card" id="recipe-upgrade-rare-weapon" data-category="upgrade" data-search="희귀무기승급upgraderareweaponupgrade-rare-weapon다음등급베이스의동일희귀무기노멀→익셉셔널→엘리트.요구레벨·스탯이올라갑니다.희귀(노란)무기1개오르트(ort)룬앰(amn)룬완벽한사파이어">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">희귀 무기 승급</h2>
+      <p class="recipe-meta">Upgrade Rare Weapon</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>희귀(노란) 무기 1개</li><li>오르트(Ort) 룬</li><li>앰(Amn) 룬</li><li>완벽한 사파이어</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 등급 베이스의 동일 희귀 무기</p>
+    </div>
+  </div>
+  <p class="recipe-notes">노멀→익셉셔널→엘리트. 요구 레벨·스탯이 올라갑니다.</p>
+</article>
+<article class="recipe-card" id="recipe-upgrade-rare-armor" data-category="upgrade" data-search="희귀방어구승급upgraderarearmorupgrade-rare-armor다음등급베이스의동일희귀방어구갑옷·투구·방패·장갑·허리띠·신발등.희귀(노란)방어구1개랄(ral)룬주울(thul)룬완벽한자수정">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">희귀 방어구 승급</h2>
+      <p class="recipe-meta">Upgrade Rare Armor</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>희귀(노란) 방어구 1개</li><li>랄(Ral) 룬</li><li>주울(Thul) 룬</li><li>완벽한 자수정</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 등급 베이스의 동일 희귀 방어구</p>
+    </div>
+  </div>
+  <p class="recipe-notes">갑옷·투구·방패·장갑·허리띠·신발 등.</p>
+</article>
+<article class="recipe-card" id="recipe-upgrade-unique-weapon" data-category="upgrade" data-search="고유무기승급upgradeuniqueweaponupgrade-unique-weapon다음등급베이스의동일고유무기옵션은유지되고베이스·요구치만상승합니다.고유무기1개랄(ral)룬오르트(ort)룬완벽한에메랄드">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">고유 무기 승급</h2>
+      <p class="recipe-meta">Upgrade Unique Weapon</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>고유 무기 1개</li><li>랄(Ral) 룬</li><li>오르트(Ort) 룬</li><li>완벽한 에메랄드</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 등급 베이스의 동일 고유 무기</p>
+    </div>
+  </div>
+  <p class="recipe-notes">옵션은 유지되고 베이스·요구치만 상승합니다.</p>
+</article>
+<article class="recipe-card" id="recipe-upgrade-unique-armor" data-category="upgrade" data-search="고유방어구승급upgradeuniquearmorupgrade-unique-armor다음등급베이스의동일고유방어구고유방어구1개탈(tal)룬샤엘(shael)룬완벽한다이아몬드">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">고유 방어구 승급</h2>
+      <p class="recipe-meta">Upgrade Unique Armor</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>고유 방어구 1개</li><li>탈(Tal) 룬</li><li>샤엘(Shael) 룬</li><li>완벽한 다이아몬드</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">다음 등급 베이스의 동일 고유 방어구</p>
+    </div>
+  </div>
+  
+</article>
+<article class="recipe-card" id="recipe-rare-to-magic" data-category="upgrade" data-search="희귀아이템→매직아이템rare→magicrare-to-magic동일베이스의매직(파란)아이템옵션이새로굴려집니다.희귀옵션은사라집니다.희귀아이템1개완벽한해골6개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">희귀 아이템 → 매직 아이템</h2>
+      <p class="recipe-meta">Rare → Magic</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>희귀 아이템 1개</li><li>완벽한 해골 6개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 베이스의 매직(파란) 아이템</p>
+    </div>
+  </div>
+  <p class="recipe-notes">옵션이 새로 굴려집니다. 희귀 옵션은 사라집니다.</p>
+</article>
+<article class="recipe-card" id="recipe-reroll-magic-weapon" data-category="upgrade" data-search="매직무기옵션재굴림rerollmagicweaponreroll-magic-weapon동일베이스의새매직무기아이템레벨에따라접두·접미풀이달라집니다.보석종류는무관합니다.매직(파란)무기1개완벽한보석3개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">매직 무기 옵션 재굴림</h2>
+      <p class="recipe-meta">Reroll Magic Weapon</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직(파란) 무기 1개</li><li>완벽한 보석 3개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 베이스의 새 매직 무기</p>
+    </div>
+  </div>
+  <p class="recipe-notes">아이템 레벨에 따라 접두·접미 풀이 달라집니다. 보석 종류는 무관합니다.</p>
+</article>
+<article class="recipe-card" id="recipe-reroll-magic-armor" data-category="upgrade" data-search="매직방어구옵션재굴림rerollmagicarmorreroll-magic-armor동일베이스의새매직방어구보석종류는무관합니다.매직(파란)방어구1개완벽한보석3개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">승급·재굴림</p>
+      <h2 class="recipe-name">매직 방어구 옵션 재굴림</h2>
+      <p class="recipe-meta">Reroll Magic Armor</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직(파란) 방어구 1개</li><li>완벽한 보석 3개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">동일 베이스의 새 매직 방어구</p>
+    </div>
+  </div>
+  <p class="recipe-notes">보석 종류는 무관합니다.</p>
+</article>
+<article class="recipe-card" id="recipe-craft-blood-gloves" data-category="craft" data-search="제작·피의장갑craftbloodglovescraft-blood-gloves제작(주황)피의장갑생명력훔치기등고정옵션+랜덤옵션.아이템레벨이결과에영향.매직장갑1개네프(nef)룬완벽한루비보석함(jewel)1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 피의 장갑</h2>
+      <p class="recipe-meta">Craft Blood Gloves</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 장갑 1개</li><li>네프(Nef) 룬</li><li>완벽한 루비</li><li>보석함(Jewel) 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작(주황) 피의 장갑</p>
+    </div>
+  </div>
+  <p class="recipe-notes">생명력 훔치기 등 고정 옵션 + 랜덤 옵션. 아이템 레벨이 결과에 영향.</p>
+</article>
+<article class="recipe-card" id="recipe-craft-blood-belt" data-category="craft" data-search="제작·피의허리띠craftbloodbeltcraft-blood-belt제작피의허리띠매직허리띠1개탈(tal)룬완벽한루비보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 피의 허리띠</h2>
+      <p class="recipe-meta">Craft Blood Belt</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 허리띠 1개</li><li>탈(Tal) 룬</li><li>완벽한 루비</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 피의 허리띠</p>
+    </div>
+  </div>
+  
+</article>
+<article class="recipe-card" id="recipe-craft-blood-ring" data-category="craft" data-search="제작·피의반지craftbloodringcraft-blood-ring제작피의반지매직반지1개솔(sol)룬완벽한루비보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 피의 반지</h2>
+      <p class="recipe-meta">Craft Blood Ring</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 반지 1개</li><li>솔(Sol) 룬</li><li>완벽한 루비</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 피의 반지</p>
+    </div>
+  </div>
+  
+</article>
+<article class="recipe-card" id="recipe-craft-caster-amulet" data-category="craft" data-search="제작·시전자목걸이craftcasteramuletcraft-caster-amulet제작시전자목걸이주문속도·마나관련고정옵션.인기제작아이템입니다.매직목걸이1개랄(ral)룬완벽한자수정보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 시전자 목걸이</h2>
+      <p class="recipe-meta">Craft Caster Amulet</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 목걸이 1개</li><li>랄(Ral) 룬</li><li>완벽한 자수정</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 시전자 목걸이</p>
+    </div>
+  </div>
+  <p class="recipe-notes">주문 속도·마나 관련 고정 옵션. 인기 제작 아이템입니다.</p>
+</article>
+<article class="recipe-card" id="recipe-craft-caster-ring" data-category="craft" data-search="제작·시전자반지craftcasterringcraft-caster-ring제작시전자반지마나·주문관련고정옵션.매직반지1개앰(amn)룬완벽한자수정보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 시전자 반지</h2>
+      <p class="recipe-meta">Craft Caster Ring</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 반지 1개</li><li>앰(Amn) 룬</li><li>완벽한 자수정</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 시전자 반지</p>
+    </div>
+  </div>
+  <p class="recipe-notes">마나·주문 관련 고정 옵션.</p>
+</article>
+<article class="recipe-card" id="recipe-craft-hitpower-gloves" data-category="craft" data-search="제작·타격력장갑crafthitpowerglovescraft-hitpower-gloves제작타격력장갑밀쳐내기(knockback)고정옵션.원거리빌드에서자주쓰입니다.매직장갑1개오르트(ort)룬완벽한사파이어보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 타격력 장갑</h2>
+      <p class="recipe-meta">Craft Hit Power Gloves</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 장갑 1개</li><li>오르트(Ort) 룬</li><li>완벽한 사파이어</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 타격력 장갑</p>
+    </div>
+  </div>
+  <p class="recipe-notes">밀쳐내기(Knockback) 고정 옵션. 원거리 빌드에서 자주 쓰입니다.</p>
+</article>
+<article class="recipe-card" id="recipe-craft-hitpower-amulet" data-category="craft" data-search="제작·타격력목걸이crafthitpoweramuletcraft-hitpower-amulet제작타격력목걸이매직목걸이1개티르(tir)룬완벽한사파이어보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 타격력 목걸이</h2>
+      <p class="recipe-meta">Craft Hit Power Amulet</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 목걸이 1개</li><li>티르(Tir) 룬</li><li>완벽한 사파이어</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 타격력 목걸이</p>
+    </div>
+  </div>
+  
+</article>
+<article class="recipe-card" id="recipe-craft-safety-shield" data-category="craft" data-search="제작·안전방패craftsafetyshieldcraft-safety-shield제작안전방패저항·방어관련고정옵션.매직방패1개네프(nef)룬완벽한에메랄드보석함1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">제작</p>
+      <h2 class="recipe-name">제작 · 안전 방패</h2>
+      <p class="recipe-meta">Craft Safety Shield</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>매직 방패 1개</li><li>네프(Nef) 룬</li><li>완벽한 에메랄드</li><li>보석함 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">제작 안전 방패</p>
+    </div>
+  </div>
+  <p class="recipe-notes">저항·방어 관련 고정 옵션.</p>
+</article>
+<article class="recipe-card" id="recipe-token-of-absolution" data-category="misc" data-search="사면의증표tokenofabsolutiontoken-of-absolution사면의증표1개사용시스킬·스탯포인트를초기화합니다.각지옥난이도보스에게서정수를얻을수있습니다.고통의뒤틀린정수(twistedessenceofsuffering)증오의충전된정수(chargedessenceofhatred)공포의불타는정수(burningessenceofterror)파괴의곪은정수(festeringessenceofdestruction)">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">기타</p>
+      <h2 class="recipe-name">사면의 증표</h2>
+      <p class="recipe-meta">Token of Absolution</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>고통의 뒤틀린 정수 (Twisted Essence of Suffering)</li><li>증오의 충전된 정수 (Charged Essence of Hatred)</li><li>공포의 불타는 정수 (Burning Essence of Terror)</li><li>파괴의 곪은 정수 (Festering Essence of Destruction)</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">사면의 증표 1개</p>
+    </div>
+  </div>
+  <p class="recipe-notes">사용 시 스킬·스탯 포인트를 초기화합니다. 각 지옥 난이도 보스에게서 정수를 얻을 수 있습니다.</p>
+</article>
+<article class="recipe-card" id="recipe-uber-keys-portal" data-category="misc" data-search="판데모니엄열쇠차원문pandemoniumkeyportaluber-keys-portal판데모니엄이벤트용붉은차원문지옥난이도하로가스에서큐브로조합합니다.우버트리스크램톤관련콘텐츠입니다.공포의열쇠1개증오의열쇠1개파괴의열쇠1개">
+  <header class="recipe-card-head">
+    <div>
+      <p class="recipe-category">기타</p>
+      <h2 class="recipe-name">판데모니엄 열쇠 차원문</h2>
+      <p class="recipe-meta">Pandemonium Key Portal</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <div class="recipe-body">
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">재료</h3>
+      <ul class="recipe-ingredients"><li>공포의 열쇠 1개</li><li>증오의 열쇠 1개</li><li>파괴의 열쇠 1개</li></ul>
+    </div>
+    <div class="recipe-block">
+      <h3 class="recipe-block-title">결과</h3>
+      <p class="recipe-result">판데모니엄 이벤트용 붉은 차원문</p>
+    </div>
+  </div>
+  <p class="recipe-notes">지옥 난이도 하로가스에서 큐브로 조합합니다. 우버 트리스크램톤 관련 콘텐츠입니다.</p>
+</article>
+    </div>
+
+    <p id="recipe-empty" class="empty-state" hidden>조건에 맞는 조합법이 없습니다.</p>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="/GameInfo-Diablo2/about/">사이트 소개</a>
+        <a href="/GameInfo-Diablo2/sources/">출처·편집 원칙</a>
+        <a href="/GameInfo-Diablo2/privacy/">개인정보처리방침</a>
+        <a href="/GameInfo-Diablo2/terms/">이용약관</a>
+        <a href="/GameInfo-Diablo2/copyright/">저작권·삭제 요청</a>
+        <a href="/GameInfo-Diablo2/contact/">문의</a>
+      </nav>
+
+      <section class="related-services" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="related-title">ChipGames 서비스</h2>
+        <ul>
+          <li>
+            <a href="https://chipgames.github.io/" target="_blank" rel="noopener noreferrer">
+              게임 쉼터 <small>(무료 웹게임)</small>
+            </a>
+          </li>
+          <li>
+            <a href="https://lotto-generato.web.app/" target="_blank" rel="noopener noreferrer">
+              대박 나기 <small>(로또 번호 생성기 · 참고용, 당첨 보장 아님)</small>
+            </a>
+          </li>
+        </ul>
+        <p class="related-note">위 링크는 광고가 아니라 ChipGames의 자체·연계 서비스입니다.</p>
+      </section>
+    </div>
+
+    <p class="copyright">
+      &copy; <span id="year">2026</span> ChipGames ·
+      디아블로 II 및 관련 자산의 저작권은 Blizzard Entertainment, Inc.에 있으며 본 사이트와 제휴 관계가 없습니다.
+    </p>
+  </div>
+</footer>
+
+<script src="/GameInfo-Diablo2/assets/js/theme.js"></script>
+<script src="/GameInfo-Diablo2/assets/js/nav.js"></script>
+
+  <script type="module" src="/GameInfo-Diablo2/assets/js/recipes.js"></script>
+</body>
+</html>

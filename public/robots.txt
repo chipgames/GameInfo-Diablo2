@@ -1,0 +1,6 @@
+# 주의: chipgames.github.io는 사용자 페이지이므로 크롤러가 실제로 참조하는 robots.txt는
+# 루트(https://chipgames.github.io/robots.txt)다. 이 파일은 프로젝트 하위 경로용 참고본이다.
+User-agent: *
+Allow: /
+
+Sitemap: https://chipgames.github.io/GameInfo-Diablo2/sitemap.xml

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>룬워드 · {{SITE_NAME}}</title>
+  <meta name="description" content="디아블로 2 레저렉션 룬워드 조합: 룬 순서, 홈 수, 허용 베이스, 주요 효과." />
+  {{INCLUDE:head}}
+</head>
+<body>
+  {{INCLUDE:header}}
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>룬워드</h1>
+      <p class="page-lead">
+        {{GAME_NAME}} 룬워드 목록입니다. 룬 순서·홈 수·허용 베이스·주요 효과를 검색·필터로 찾을 수 있습니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        현재 항목은 <strong>초안</strong>입니다. 수치·허용 베이스는 검수 중이며, 게임 내 표기를 함께 확인하세요.
+        룬 개별 효과는 <a href="{{BASE_PATH}}runes/">룬</a> 페이지를 참고하세요.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-runeword" aria-label="룬워드 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="rw-search"
+          type="search"
+          placeholder="이름, 별칭, 룬, 효과…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">분류</span>
+        <select id="rw-category">
+          <option value="all">전체</option>
+          <option value="weapon">무기</option>
+          <option value="armor">갑옷</option>
+          <option value="helm">투구</option>
+          <option value="shield">방패</option>
+          <option value="mixed">복합</option>
+        </select>
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">홈 수</span>
+        <select id="rw-sockets">
+          <option value="all">전체</option>
+          <option value="2">2홈</option>
+          <option value="3">3홈</option>
+          <option value="4">4홈</option>
+          <option value="5">5홈</option>
+          <option value="6">6홈</option>
+        </select>
+      </label>
+      <p id="rw-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="rw-list" class="rw-list">
+      {{RUNEWORDS_STATIC}}
+    </div>
+
+    <p id="rw-empty" class="empty-state" hidden>조건에 맞는 룬워드가 없습니다.</p>
+  </main>
+  {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/runewords.js"></script>
+</body>
+</html>

@@ -540,3 +540,7 @@ playground.xcworkspace
 *.moved-aside
 *.xcuserstate
 *.xcscmblueprint
+
+# Local preview / build artifacts
+tmp-serve/
+

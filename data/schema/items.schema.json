@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "items.schema.json",
+  "title": "Items dataset",
+  "type": "object",
+  "required": ["schemaVersion", "gameId", "type", "generatedAt", "items"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "gameId": { "const": "diablo-2-resurrected" },
+    "type": { "const": "items" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "gameVersion": { "type": "string" },
+    "source": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "nameEn", "itemType", "verified"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "nameEn": { "type": "string", "minLength": 1 },
+          "aliases": { "type": "array", "items": { "type": "string" } },
+          "itemType": { "type": "string", "minLength": 1 },
+          "rarity": { "type": ["string", "null"] },
+          "base": { "type": ["string", "null"] },
+          "requirements": { "type": ["object", "null"] },
+          "options": { "type": ["array", "null"], "items": { "type": "string" } },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "verified": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

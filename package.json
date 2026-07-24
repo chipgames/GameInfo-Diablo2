@@ -1,0 +1,36 @@
+{
+  "name": "gameinfo-diablo2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ChipGames 디아블로 2 레저렉션 정보 사이트 (GitHub Pages 정적 사이트)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync:news": "node scripts/sync-news.js",
+    "normalize": "node scripts/normalize.js",
+    "validate": "node scripts/validate.js",
+    "dedupe": "node scripts/deduplicate.js",
+    "build:data": "node scripts/build-data.js",
+    "build:search": "node scripts/build-search-index.js",
+    "build:pages": "node scripts/build-pages.js",
+    "build:sitemap": "node scripts/build-sitemap.js",
+    "build": "npm run validate && npm run build:data && npm run build:search && npm run build:pages && npm run build:sitemap",
+    "preview": "node scripts/preview.js",
+    "test": "node --test",
+    "clean": "node scripts/utils/clean.js"
+  },
+  "keywords": [
+    "diablo-2-resurrected",
+    "chipgames",
+    "github-pages",
+    "static-site"
+  ],
+  "author": "ChipGames <chipwebgames@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

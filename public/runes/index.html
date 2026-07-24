@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>룬 · ChipGames 디아블로 2 레저렉션 정보</title>
+  <meta name="description" content="디아블로 2 레저렉션 룬 33종의 한국어·영문명, 요구 레벨, 무기·방어구·방패 장착 효과." />
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://chipgames.github.io/GameInfo-Diablo2/runes/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:title" content="룬 · ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:description" content="디아블로 2 레저렉션 룬 33종의 한국어·영문명, 요구 레벨, 무기·방어구·방패 장착 효과." />
+<meta property="og:url" content="https://chipgames.github.io/GameInfo-Diablo2/runes/" />
+<meta property="og:image" content="https://chipgames.github.io/GameInfo-Diablo2/images/og-default.png" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="theme-color" content="#f5f5f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
+
+<link rel="icon" href="/GameInfo-Diablo2/images/ChipGames_favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/GameInfo-Diablo2/images/ChipGames_favicon-32x32.png" />
+<link rel="apple-touch-icon" href="/GameInfo-Diablo2/images/ChipGames_favicon-180x180.png" />
+<link rel="manifest" href="/GameInfo-Diablo2/manifest.webmanifest" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/GameInfo-Diablo2/assets/css/main.css" />
+
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/GameInfo-Diablo2/">
+      <img src="/GameInfo-Diablo2/images/ChipGames_Logo.webp" alt="ChipGames" width="36" height="36" />
+      <span class="brand-text">
+        <span class="brand-mark">ChipGames</span>
+        <span class="brand-name">디아블로 2: 레저렉션</span>
+      </span>
+    </a>
+
+    <button
+      id="nav-toggle"
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="메뉴 열기"
+    >
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="/GameInfo-Diablo2/runes/">룬</a>
+      <a href="/GameInfo-Diablo2/runewords/">룬워드</a>
+      <a href="/GameInfo-Diablo2/recipes/">조합법</a>
+      <a href="/GameInfo-Diablo2/items/">아이템</a>
+      <a href="/GameInfo-Diablo2/guides/">가이드</a>
+      <a href="/GameInfo-Diablo2/videos/">영상</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환" aria-pressed="false">
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span class="theme-toggle-label">테마</span>
+    </button>
+  </div>
+</header>
+
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>룬</h1>
+      <p class="page-lead">
+        디아블로 2: 레저렉션 룬 목록입니다. 무기·방어구/투구·방패에 꽂았을 때의 효과를 비교할 수 있습니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        현재 항목은 <strong>초안</strong>입니다. 수치·명칭은 검수 중이며, 게임 내 표기와 공식 안내를 함께 확인하세요.
+        한국어 명칭 참고:
+        <a href="https://news.blizzard.com/ko-kr/article/23721822/ii-hell" target="_blank" rel="noopener noreferrer">블리자드 출시 번역 변경 안내</a>
+      </p>
+    </aside>
+
+    <section class="filter-bar" aria-label="룬 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="rune-search"
+          type="search"
+          placeholder="이름, 영문명, 효과…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">티어</span>
+        <select id="rune-tier">
+          <option value="all">전체</option>
+          <option value="low">하위 (1–11)</option>
+          <option value="mid">중위 (12–22)</option>
+          <option value="high">상위 (23–33)</option>
+        </select>
+      </label>
+      <p id="rune-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="rune-list" class="rune-list">
+      <article class="rune-card" id="rune-el" data-tier="low" data-search="엘(el)elel+50공격정확도(ar),+1광원반경+15방어력,+1광원반경+15방어력,+1광원반경" data-number="1">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#1</p>
+      <h2 class="rune-name">엘 (El)</h2>
+      <p class="rune-meta">El · 요구 레벨 11 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+50 공격 정확도(AR), +1 광원 반경</dd></div>
+    <div><dt>방어구/투구</dt><dd>+15 방어력, +1 광원 반경</dd></div>
+    <div><dt>방패</dt><dd>+15 방어력, +1 광원 반경</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-eld" data-tier="low" data-search="엘드(eld)eldeld언데드에게+75%피해,언데드상대+50ar체력(스태미나)소모15%감소+7%블록확률" data-number="2">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#2</p>
+      <h2 class="rune-name">엘드 (Eld)</h2>
+      <p class="rune-meta">Eld · 요구 레벨 11 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>언데드에게 +75% 피해, 언데드 상대 +50 AR</dd></div>
+    <div><dt>방어구/투구</dt><dd>체력(스태미나) 소모 15% 감소</dd></div>
+    <div><dt>방패</dt><dd>+7% 블록 확률</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-tir" data-tier="low" data-search="티르(tir)tirtir처치시+2마나처치시+2마나처치시+2마나" data-number="3">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#3</p>
+      <h2 class="rune-name">티르 (Tir)</h2>
+      <p class="rune-meta">Tir · 요구 레벨 13 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>처치 시 +2 마나</dd></div>
+    <div><dt>방어구/투구</dt><dd>처치 시 +2 마나</dd></div>
+    <div><dt>방패</dt><dd>처치 시 +2 마나</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-nef" data-tier="low" data-search="네프(nef)nefnef넉백원거리공격에대한+30방어력원거리공격에대한+30방어력" data-number="4">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#4</p>
+      <h2 class="rune-name">네프 (Nef)</h2>
+      <p class="rune-meta">Nef · 요구 레벨 13 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>넉백</dd></div>
+    <div><dt>방어구/투구</dt><dd>원거리 공격에 대한 +30 방어력</dd></div>
+    <div><dt>방패</dt><dd>원거리 공격에 대한 +30 방어력</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-eth" data-tier="low" data-search="에드(eth)etheth대상방어력-25%마나재생15%마나재생15%" data-number="5">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#5</p>
+      <h2 class="rune-name">에드 (Eth)</h2>
+      <p class="rune-meta">Eth · 요구 레벨 15 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>대상 방어력 -25%</dd></div>
+    <div><dt>방어구/투구</dt><dd>마나 재생 15%</dd></div>
+    <div><dt>방패</dt><dd>마나 재생 15%</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ith" data-tier="low" data-search="아이드(ith)ithith+9최대피해받는피해의15%를마나로전환받는피해의15%를마나로전환" data-number="6">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#6</p>
+      <h2 class="rune-name">아이드 (Ith)</h2>
+      <p class="rune-meta">Ith · 요구 레벨 15 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+9 최대 피해</dd></div>
+    <div><dt>방어구/투구</dt><dd>받는 피해의 15%를 마나로 전환</dd></div>
+    <div><dt>방패</dt><dd>받는 피해의 15%를 마나로 전환</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-tal" data-tier="low" data-search="탈(tal)taltal5초간+75독피해+30%독저항+35%독저항" data-number="7">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#7</p>
+      <h2 class="rune-name">탈 (Tal)</h2>
+      <p class="rune-meta">Tal · 요구 레벨 17 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>5초간 +75 독 피해</dd></div>
+    <div><dt>방어구/투구</dt><dd>+30% 독 저항</dd></div>
+    <div><dt>방패</dt><dd>+35% 독 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ral" data-tier="low" data-search="랄(ral)ralral+5-30화염피해+30%화염저항+35%화염저항" data-number="8">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#8</p>
+      <h2 class="rune-name">랄 (Ral)</h2>
+      <p class="rune-meta">Ral · 요구 레벨 19 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+5-30 화염 피해</dd></div>
+    <div><dt>방어구/투구</dt><dd>+30% 화염 저항</dd></div>
+    <div><dt>방패</dt><dd>+35% 화염 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ort" data-tier="low" data-search="오르트(ort)ortort+1-50번개피해+30%번개저항+35%번개저항" data-number="9">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#9</p>
+      <h2 class="rune-name">오르트 (Ort)</h2>
+      <p class="rune-meta">Ort · 요구 레벨 21 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+1-50 번개 피해</dd></div>
+    <div><dt>방어구/투구</dt><dd>+30% 번개 저항</dd></div>
+    <div><dt>방패</dt><dd>+35% 번개 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-thul" data-tier="low" data-search="주울(thul)thulthul+3-14냉기피해+30%냉기저항+35%냉기저항" data-number="10">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#10</p>
+      <h2 class="rune-name">주울 (Thul)</h2>
+      <p class="rune-meta">Thul · 요구 레벨 23 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+3-14 냉기 피해</dd></div>
+    <div><dt>방어구/투구</dt><dd>+30% 냉기 저항</dd></div>
+    <div><dt>방패</dt><dd>+35% 냉기 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-amn" data-tier="low" data-search="앰(amn)amnamn타격시생명력흡수7%공격자에게14피해공격자에게14피해" data-number="11">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#11</p>
+      <h2 class="rune-name">앰 (Amn)</h2>
+      <p class="rune-meta">Amn · 요구 레벨 25 · 하위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>타격 시 생명력 흡수 7%</dd></div>
+    <div><dt>방어구/투구</dt><dd>공격자에게 14 피해</dd></div>
+    <div><dt>방패</dt><dd>공격자에게 14 피해</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-sol" data-tier="mid" data-search="솔(sol)solsol+9최소피해받는피해7감소받는피해7감소" data-number="12">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#12</p>
+      <h2 class="rune-name">솔 (Sol)</h2>
+      <p class="rune-meta">Sol · 요구 레벨 27 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+9 최소 피해</dd></div>
+    <div><dt>방어구/투구</dt><dd>받는 피해 7 감소</dd></div>
+    <div><dt>방패</dt><dd>받는 피해 7 감소</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-shael" data-tier="mid" data-search="샤엘(shael)shaelshael+20%공격속도(ias)+20%피격회복속도(fhr)+20%블록속도(fbr)" data-number="13">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#13</p>
+      <h2 class="rune-name">샤엘 (Shael)</h2>
+      <p class="rune-meta">Shael · 요구 레벨 29 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+20% 공격 속도(IAS)</dd></div>
+    <div><dt>방어구/투구</dt><dd>+20% 피격 회복 속도(FHR)</dd></div>
+    <div><dt>방패</dt><dd>+20% 블록 속도(FBR)</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-dol" data-tier="mid" data-search="돌(dol)doldol타격시25%확률로적도주생명력재생+7생명력재생+7" data-number="14">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#14</p>
+      <h2 class="rune-name">돌 (Dol)</h2>
+      <p class="rune-meta">Dol · 요구 레벨 31 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>타격 시 25% 확률로 적 도주</dd></div>
+    <div><dt>방어구/투구</dt><dd>생명력 재생 +7</dd></div>
+    <div><dt>방패</dt><dd>생명력 재생 +7</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-hel" data-tier="mid" data-search="헬(hel)helhel요구조건-20%요구조건-15%요구조건-15%" data-number="15">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#15</p>
+      <h2 class="rune-name">헬 (Hel)</h2>
+      <p class="rune-meta">Hel · 요구 레벨 - · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>요구 조건 -20%</dd></div>
+    <div><dt>방어구/투구</dt><dd>요구 조건 -15%</dd></div>
+    <div><dt>방패</dt><dd>요구 조건 -15%</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-io" data-tier="mid" data-search="이오(io)ioio+10활력+10활력+10활력" data-number="16">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#16</p>
+      <h2 class="rune-name">이오 (Io)</h2>
+      <p class="rune-meta">Io · 요구 레벨 35 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+10 활력</dd></div>
+    <div><dt>방어구/투구</dt><dd>+10 활력</dd></div>
+    <div><dt>방패</dt><dd>+10 활력</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-lum" data-tier="mid" data-search="룸(lum)lumlum+10에너지+10에너지+10에너지" data-number="17">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#17</p>
+      <h2 class="rune-name">룸 (Lum)</h2>
+      <p class="rune-meta">Lum · 요구 레벨 37 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+10 에너지</dd></div>
+    <div><dt>방어구/투구</dt><dd>+10 에너지</dd></div>
+    <div><dt>방패</dt><dd>+10 에너지</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ko" data-tier="mid" data-search="코(ko)koko+10민첩성+10민첩성+10민첩성" data-number="18">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#18</p>
+      <h2 class="rune-name">코 (Ko)</h2>
+      <p class="rune-meta">Ko · 요구 레벨 39 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+10 민첩성</dd></div>
+    <div><dt>방어구/투구</dt><dd>+10 민첩성</dd></div>
+    <div><dt>방패</dt><dd>+10 민첩성</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-fal" data-tier="mid" data-search="팔(fal)falfal+10힘+10힘+10힘" data-number="19">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#19</p>
+      <h2 class="rune-name">팔 (Fal)</h2>
+      <p class="rune-meta">Fal · 요구 레벨 41 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+10 힘</dd></div>
+    <div><dt>방어구/투구</dt><dd>+10 힘</dd></div>
+    <div><dt>방패</dt><dd>+10 힘</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-lem" data-tier="mid" data-search="렘(lem)lemlem몬스터골드획득+75%몬스터골드획득+50%몬스터골드획득+50%" data-number="20">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#20</p>
+      <h2 class="rune-name">렘 (Lem)</h2>
+      <p class="rune-meta">Lem · 요구 레벨 43 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>몬스터 골드 획득 +75%</dd></div>
+    <div><dt>방어구/투구</dt><dd>몬스터 골드 획득 +50%</dd></div>
+    <div><dt>방패</dt><dd>몬스터 골드 획득 +50%</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-pul" data-tier="mid" data-search="풀(pul)pulpul악마에게+75%피해,악마상대+100ar+30%방어력증가+30%방어력증가" data-number="21">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#21</p>
+      <h2 class="rune-name">풀 (Pul)</h2>
+      <p class="rune-meta">Pul · 요구 레벨 45 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>악마에게 +75% 피해, 악마 상대 +100 AR</dd></div>
+    <div><dt>방어구/투구</dt><dd>+30% 방어력 증가</dd></div>
+    <div><dt>방패</dt><dd>+30% 방어력 증가</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-um" data-tier="mid" data-search="우움(um)umum25%확률로상처벌리기(openwounds)+15%모든저항+22%모든저항" data-number="22">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#22</p>
+      <h2 class="rune-name">우움 (Um)</h2>
+      <p class="rune-meta">Um · 요구 레벨 47 · 중위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>25% 확률로 상처 벌리기(Open Wounds)</dd></div>
+    <div><dt>방어구/투구</dt><dd>+15% 모든 저항</dd></div>
+    <div><dt>방패</dt><dd>+22% 모든 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-mal" data-tier="high" data-search="말(mal)malmal몬스터회복차단마법피해7감소마법피해7감소" data-number="23">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#23</p>
+      <h2 class="rune-name">말 (Mal)</h2>
+      <p class="rune-meta">Mal · 요구 레벨 49 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>몬스터 회복 차단</dd></div>
+    <div><dt>방어구/투구</dt><dd>마법 피해 7 감소</dd></div>
+    <div><dt>방패</dt><dd>마법 피해 7 감소</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ist" data-tier="high" data-search="이스트(ist)istist매직아이템획득확률+30%매직아이템획득확률+25%매직아이템획득확률+25%" data-number="24">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#24</p>
+      <h2 class="rune-name">이스트 (Ist)</h2>
+      <p class="rune-meta">Ist · 요구 레벨 51 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>매직 아이템 획득 확률 +30%</dd></div>
+    <div><dt>방어구/투구</dt><dd>매직 아이템 획득 확률 +25%</dd></div>
+    <div><dt>방패</dt><dd>매직 아이템 획득 확률 +25%</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-gul" data-tier="high" data-search="굴(gul)gulgul공격정확도+20%+5%최대독저항+5%최대독저항" data-number="25">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#25</p>
+      <h2 class="rune-name">굴 (Gul)</h2>
+      <p class="rune-meta">Gul · 요구 레벨 53 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>공격 정확도 +20%</dd></div>
+    <div><dt>방어구/투구</dt><dd>+5% 최대 독 저항</dd></div>
+    <div><dt>방패</dt><dd>+5% 최대 독 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-vex" data-tier="high" data-search="벡스(vex)vexvex타격시마나흡수7%+5%최대화염저항+5%최대화염저항" data-number="26">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#26</p>
+      <h2 class="rune-name">벡스 (Vex)</h2>
+      <p class="rune-meta">Vex · 요구 레벨 55 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>타격 시 마나 흡수 7%</dd></div>
+    <div><dt>방어구/투구</dt><dd>+5% 최대 화염 저항</dd></div>
+    <div><dt>방패</dt><dd>+5% 최대 화염 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ohm" data-tier="high" data-search="오움(ohm)ohmohm+50%피해증가+5%최대냉기저항+5%최대냉기저항" data-number="27">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#27</p>
+      <h2 class="rune-name">오움 (Ohm)</h2>
+      <p class="rune-meta">Ohm · 요구 레벨 57 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>+50% 피해 증가</dd></div>
+    <div><dt>방어구/투구</dt><dd>+5% 최대 냉기 저항</dd></div>
+    <div><dt>방패</dt><dd>+5% 최대 냉기 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-lo" data-tier="high" data-search="로(lo)lolo20%치명타(deadlystrike)+5%최대번개저항+5%최대번개저항" data-number="28">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#28</p>
+      <h2 class="rune-name">로 (Lo)</h2>
+      <p class="rune-meta">Lo · 요구 레벨 59 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>20% 치명타(Deadly Strike)</dd></div>
+    <div><dt>방어구/투구</dt><dd>+5% 최대 번개 저항</dd></div>
+    <div><dt>방패</dt><dd>+5% 최대 번개 저항</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-sur" data-tier="high" data-search="수르(sur)sursur타격시대상실명최대마나5%증가+50마나" data-number="29">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#29</p>
+      <h2 class="rune-name">수르 (Sur)</h2>
+      <p class="rune-meta">Sur · 요구 레벨 61 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>타격 시 대상 실명</dd></div>
+    <div><dt>방어구/투구</dt><dd>최대 마나 5% 증가</dd></div>
+    <div><dt>방패</dt><dd>+50 마나</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-ber" data-tier="high" data-search="베르(ber)berber20%확률로강타(crushingblow)받는피해8%감소받는피해8%감소" data-number="30">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#30</p>
+      <h2 class="rune-name">베르 (Ber)</h2>
+      <p class="rune-meta">Ber · 요구 레벨 63 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>20% 확률로 강타(Crushing Blow)</dd></div>
+    <div><dt>방어구/투구</dt><dd>받는 피해 8% 감소</dd></div>
+    <div><dt>방패</dt><dd>받는 피해 8% 감소</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-jah" data-tier="high" data-search="자(jah)jahjah대상방어력무시최대생명력5%증가+50생명력" data-number="31">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#31</p>
+      <h2 class="rune-name">자 (Jah)</h2>
+      <p class="rune-meta">Jah · 요구 레벨 65 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>대상 방어력 무시</dd></div>
+    <div><dt>방어구/투구</dt><dd>최대 생명력 5% 증가</dd></div>
+    <div><dt>방패</dt><dd>+50 생명력</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-cham" data-tier="high" data-search="참(cham)chamcham대상빙결+3빙결되지않음빙결되지않음" data-number="32">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#32</p>
+      <h2 class="rune-name">참 (Cham)</h2>
+      <p class="rune-meta">Cham · 요구 레벨 67 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>대상 빙결 +3</dd></div>
+    <div><dt>방어구/투구</dt><dd>빙결되지 않음</dd></div>
+    <div><dt>방패</dt><dd>빙결되지 않음</dd></div>
+  </dl>
+</article>
+<article class="rune-card" id="rune-zod" data-tier="high" data-search="조드(zod)zodzod파괴되지않음(indestructible)파괴되지않음(indestructible)파괴되지않음(indestructible)" data-number="33">
+  <header class="rune-card-head">
+    <div>
+      <p class="rune-number">#33</p>
+      <h2 class="rune-name">조드 (Zod)</h2>
+      <p class="rune-meta">Zod · 요구 레벨 69 · 상위</p>
+    </div>
+    <span class="badge badge-draft">초안</span>
+  </header>
+  <dl class="rune-effects">
+    <div><dt>무기</dt><dd>파괴되지 않음(Indestructible)</dd></div>
+    <div><dt>방어구/투구</dt><dd>파괴되지 않음(Indestructible)</dd></div>
+    <div><dt>방패</dt><dd>파괴되지 않음(Indestructible)</dd></div>
+  </dl>
+</article>
+    </div>
+
+    <p id="rune-empty" class="empty-state" hidden>조건에 맞는 룬이 없습니다.</p>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="/GameInfo-Diablo2/about/">사이트 소개</a>
+        <a href="/GameInfo-Diablo2/sources/">출처·편집 원칙</a>
+        <a href="/GameInfo-Diablo2/privacy/">개인정보처리방침</a>
+        <a href="/GameInfo-Diablo2/terms/">이용약관</a>
+        <a href="/GameInfo-Diablo2/copyright/">저작권·삭제 요청</a>
+        <a href="/GameInfo-Diablo2/contact/">문의</a>
+      </nav>
+
+      <section class="related-services" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="related-title">ChipGames 서비스</h2>
+        <ul>
+          <li>
+            <a href="https://chipgames.github.io/" target="_blank" rel="noopener noreferrer">
+              게임 쉼터 <small>(무료 웹게임)</small>
+            </a>
+          </li>
+          <li>
+            <a href="https://lotto-generato.web.app/" target="_blank" rel="noopener noreferrer">
+              대박 나기 <small>(로또 번호 생성기 · 참고용, 당첨 보장 아님)</small>
+            </a>
+          </li>
+        </ul>
+        <p class="related-note">위 링크는 광고가 아니라 ChipGames의 자체·연계 서비스입니다.</p>
+      </section>
+    </div>
+
+    <p class="copyright">
+      &copy; <span id="year">2026</span> ChipGames ·
+      디아블로 II 및 관련 자산의 저작권은 Blizzard Entertainment, Inc.에 있으며 본 사이트와 제휴 관계가 없습니다.
+    </p>
+  </div>
+</footer>
+
+<script src="/GameInfo-Diablo2/assets/js/theme.js"></script>
+<script src="/GameInfo-Diablo2/assets/js/nav.js"></script>
+
+  <script type="module" src="/GameInfo-Diablo2/assets/js/runes.js"></script>
+</body>
+</html>

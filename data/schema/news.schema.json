@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "news.schema.json",
+  "title": "News dataset",
+  "type": "object",
+  "required": ["schemaVersion", "gameId", "type", "generatedAt", "items"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "gameId": { "const": "diablo-2-resurrected" },
+    "type": { "const": "news" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "url", "publishedAt", "source"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "gameId": { "const": "diablo-2-resurrected" },
+          "type": { "type": "string" },
+          "category": { "type": "string" },
+          "title": { "type": "string", "minLength": 1 },
+          "publishedAt": { "type": "string", "format": "date-time" },
+          "updatedAt": { "type": ["string", "null"], "format": "date-time" },
+          "url": { "type": "string", "format": "uri" },
+          "thumbnail": { "type": ["string", "null"] },
+          "source": {
+            "type": "object",
+            "required": ["name", "url"],
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "url": { "type": "string", "format": "uri" }
+            }
+          },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "featured": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

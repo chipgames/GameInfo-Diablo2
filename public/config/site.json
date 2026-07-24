@@ -1,0 +1,51 @@
+{
+  "siteName": "ChipGames 디아블로 2 레저렉션 정보",
+  "shortName": "ChipGames D2R",
+  "tagline": "TBD",
+  "description": "디아블로 2: 레저렉션 공식 소식과 직접 검수한 룬·룬워드·조합법·아이템·가이드 정보 사이트.",
+  "locale": "ko-KR",
+  "url": "https://chipgames.github.io/GameInfo-Diablo2/",
+  "basePath": "/GameInfo-Diablo2/",
+  "origin": "https://chipgames.github.io",
+  "contactEmail": "chipwebgames@gmail.com",
+  "layout": {
+    "contentMaxWidthPx": 1280,
+    "centered": true
+  },
+  "theme": {
+    "default": "system",
+    "light": {
+      "themeColor": "#f5f5f4"
+    },
+    "dark": {
+      "themeColor": "#1c1917"
+    }
+  },
+  "og": {
+    "defaultImage": "images/og-default.png",
+    "defaultThumbnail": "images/default-thumbnail.png"
+  },
+  "branding": {
+    "logo": "images/ChipGames_Logo.png",
+    "logoWebp": "images/ChipGames_Logo.webp",
+    "favicon": "images/ChipGames_favicon.ico"
+  },
+  "verification": {
+    "googleVerification": "TBD",
+    "naverVerification": "TBD"
+  },
+  "relatedServices": [
+    {
+      "label": "게임 쉼터",
+      "description": "무료 웹게임",
+      "url": "https://chipgames.github.io/",
+      "external": true
+    },
+    {
+      "label": "대박 나기",
+      "description": "로또 번호 생성기 · 참고용 (당첨 보장 아님)",
+      "url": "https://lotto-generato.web.app/",
+      "external": true
+    }
+  ]
+}

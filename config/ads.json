@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "provider": "google-adsense",
+  "publisherId": "ca-pub-2533613198240039",
+  "note": "AdSense 승인 및 검증 전에는 enabled=false로 두고 광고 스크립트를 실행하지 않는다. 자리(placeholder)만 예약해 CLS를 방지한다.",
+  "slots": {
+    "afterFirstSection": { "slotId": "TBD" },
+    "inListMiddle": { "slotId": "TBD" },
+    "beforeFooter": { "slotId": "TBD" }
+  },
+  "maxSlotsPerPage": 3
+}
