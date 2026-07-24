@@ -436,6 +436,103 @@ async function buildGuidesStatic(basePath) {
   }
 }
 
+function youtubeIdFromItem(item) {
+  if (item.youtubeId) return String(item.youtubeId);
+  const m = String(item.url || '').match(/[?&]v=([a-zA-Z0-9_-]{6,})/);
+  return m ? m[1] : '';
+}
+
+function renderVideoCard(item, basePath) {
+  const channelType = item.channelType || 'creator';
+  const typeLabel = channelType === 'official' ? '공식' : '크리에이터';
+  const displayTitle = item.titleKo || item.title;
+  const ytId = youtubeIdFromItem(item);
+  const search = normalizeSearch(
+    [displayTitle, item.title, item.channelName, typeLabel, item.note, ...(item.tags || [])].join(' ')
+  );
+  const badge = item.verified
+    ? ''
+    : '<span class="badge badge-draft">초안</span>';
+  const typeBadge =
+    channelType === 'official'
+      ? '<span class="badge badge-official">공식</span>'
+      : '<span class="badge badge-creator">크리에이터</span>';
+
+  let mediaHtml = '';
+  if (item.displayMode === 'embed' && channelType === 'official' && ytId) {
+    mediaHtml = [
+      '  <div class="video-embed">',
+      `    <iframe`,
+      `      src="https://www.youtube-nocookie.com/embed/${escapeHtml(ytId)}"`,
+      `      title="${escapeHtml(displayTitle)}"`,
+      '      loading="lazy"',
+      '      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"',
+      '      allowfullscreen',
+      '      referrerpolicy="strict-origin-when-cross-origin"',
+      '    ></iframe>',
+      '  </div>'
+    ].join('\n');
+  } else {
+    const thumb =
+      item.youtubeThumbnailUrl ||
+      (ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : `${basePath}images/default-thumbnail.png`);
+    mediaHtml = [
+      '  <a class="video-link-card" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">',
+      `    <img src="${escapeHtml(thumb)}" alt="" width="480" height="270" loading="lazy" />`,
+      '    <span class="video-link-label">YouTube에서 보기</span>',
+      '  </a>'
+    ].join('\n');
+  }
+
+  const noteHtml = item.note
+    ? `  <p class="video-note">${escapeHtml(item.note)}</p>`
+    : '';
+  const tagsHtml = (item.tags || []).length
+    ? `  <p class="item-tags">${(item.tags || []).map((t) => `<span class="item-tag">${escapeHtml(t)}</span>`).join('')}</p>`
+    : '';
+  const external = `  <p class="video-external"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">원문 링크 · ${escapeHtml(item.channelName)}</a></p>`;
+
+  return [
+    `<article class="video-card" id="${escapeHtml(item.id)}" data-channel-type="${escapeHtml(channelType)}" data-search="${escapeHtml(search)}">`,
+    '  <header class="video-card-head">',
+    '    <div>',
+    `      <h2 class="video-title">${escapeHtml(displayTitle)}</h2>`,
+    item.titleKo && item.title && item.titleKo !== item.title
+      ? `      <p class="video-title-en">${escapeHtml(item.title)}</p>`
+      : '',
+    `      <p class="video-meta">${escapeHtml(item.channelName)} · ${typeLabel}</p>`,
+    '    </div>',
+    '    <div class="item-badges">',
+    `      ${typeBadge}`,
+    `      ${badge}`,
+    '    </div>',
+    '  </header>',
+    mediaHtml,
+    noteHtml,
+    tagsHtml,
+    external,
+    '</article>'
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+async function buildVideosStatic(basePath) {
+  try {
+    const data = await readJson(dataPath('videos.json'));
+    const items = (data.items || []).filter(
+      (v) => v.verified !== false && v.active !== false
+    );
+    if (items.length === 0) {
+      return '<p class="empty-state">등록된 영상이 없습니다.</p>';
+    }
+    return items.map((item) => renderVideoCard(item, basePath)).join('\n');
+  } catch (err) {
+    log.warn(`영상 정적 HTML 생성 실패: ${err.message}`);
+    return '<p class="empty-state">영상 데이터를 불러오지 못했습니다.</p>';
+  }
+}
+
 function buildTokens(site, ads, game) {
   const base = site.basePath ?? '/';
   return {
@@ -549,6 +646,7 @@ async function main() {
   const recipesStatic = await buildRecipesStatic();
   const itemsStatic = await buildItemsStatic();
   const guidesStatic = await buildGuidesStatic(tokens['{{BASE_PATH}}']);
+  const videosStatic = await buildVideosStatic(tokens['{{BASE_PATH}}']);
 
   const files = await walk(PUBLIC_DIR);
   let processed = 0;
@@ -573,7 +671,8 @@ async function main() {
       '{{RUNEWORDS_STATIC}}': runewordsStatic,
       '{{RECIPES_STATIC}}': recipesStatic,
       '{{ITEMS_STATIC}}': itemsStatic,
-      '{{GUIDES_STATIC}}': guidesStatic
+      '{{GUIDES_STATIC}}': guidesStatic,
+      '{{VIDEOS_STATIC}}': videosStatic
     };
 
     let out = applyIncludes(raw, partials);

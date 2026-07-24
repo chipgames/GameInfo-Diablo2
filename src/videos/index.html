@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <title>영상 · {{SITE_NAME}}</title>
-  <meta name="description" content="디아블로 2 레저렉션 공식·추천 영상 링크." />
+  <meta name="description" content="디아블로 2 레저렉션 공식 YouTube 영상 Embed와 검수한 크리에이터 링크." />
   {{INCLUDE:head}}
 </head>
 <body>
@@ -10,13 +10,47 @@
   <main id="main" class="container page-main">
     <header class="page-header">
       <h1>영상</h1>
-      <p class="page-lead">공식 Embed와 검수한 크리에이터 링크를 구분해서 제공합니다.</p>
+      <p class="page-lead">
+        {{GAME_NAME}} 공식 영상은 Embed로, 크리에이터 영상은 원문 링크로 구분해 제공합니다.
+      </p>
     </header>
-    <div class="coming-soon">
-      <p>영상 목록을 준비 중입니다.</p>
-      <a class="btn btn-primary" href="{{BASE_PATH}}">홈으로</a>
+
+    <aside class="notice" role="note">
+      <p>
+        공식 Embed 재생 시 YouTube가 쿠키·시청 정보를 수집할 수 있습니다.
+        자세한 내용은 <a href="{{BASE_PATH}}privacy/">개인정보처리방침</a>을 참고하세요.
+        크리에이터 영상은 자동 수집하지 않으며, 검수한 링크만 등록합니다.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-video" aria-label="영상 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="video-search"
+          type="search"
+          placeholder="제목, 채널, 태그…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">구분</span>
+        <select id="video-channel-type">
+          <option value="all">전체</option>
+          <option value="official">공식</option>
+          <option value="creator">크리에이터</option>
+        </select>
+      </label>
+      <p id="video-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="video-list" class="video-list">
+      {{VIDEOS_STATIC}}
     </div>
+
+    <p id="video-empty" class="empty-state" hidden>조건에 맞는 영상이 없습니다.</p>
   </main>
   {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/videos.js"></script>
 </body>
 </html>

@@ -22,8 +22,11 @@
           "channelType": { "enum": ["official", "creator"] },
           "url": { "type": "string", "format": "uri" },
           "displayMode": { "enum": ["embed", "link"] },
-          "youtubeThumbnailUrl": { "type": ["string", "null"] },
-          "note": { "type": ["string", "null"] },
+            "youtubeThumbnailUrl": { "type": ["string", "null"] },
+            "youtubeId": { "type": ["string", "null"] },
+            "titleKo": { "type": ["string", "null"] },
+            "tags": { "type": "array", "items": { "type": "string" } },
+            "note": { "type": ["string", "null"] },
           "reviewedAt": { "type": ["string", "null"], "format": "date-time" },
           "active": { "type": "boolean" },
           "verified": { "type": "boolean" }

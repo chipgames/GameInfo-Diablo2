@@ -12,7 +12,7 @@ const SOURCES = [
   { file: 'recipes.json', type: 'recipe', title: (i) => i.name },
   { file: 'items.json', type: 'item', title: (i) => i.name, includeUnverified: true },
   { file: 'guides.json', type: 'guide', title: (i) => i.title },
-  { file: 'videos.json', type: 'video', title: (i) => i.title }
+  { file: 'videos.json', type: 'video', title: (i) => i.titleKo || i.title }
 ];
 
 async function main() {

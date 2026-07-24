@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "gameId": "diablo-2-resurrected",
-  "generatedAt": "2026-07-24T06:51:05.623Z",
-  "count": 641,
+  "generatedAt": "2026-07-24T06:58:26.161Z",
+  "count": 647,
   "entries": [
     {
       "id": "rune-el",
@@ -7207,6 +7207,91 @@
       ],
       "url": "guides/#how-to-use-this-site",
       "slug": "how-to-use-this-site"
+    },
+    {
+      "id": "d2r-warlock-gameplay-trailer",
+      "type": "video",
+      "title": "악마술사(워락) 게임플레이 트레일러",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "워락",
+        "악마술사",
+        "공식",
+        "트레일러"
+      ],
+      "url": "https://www.youtube.com/watch?v=4vKwWWzC5iQ",
+      "slug": null
+    },
+    {
+      "id": "d2r-barbarian-trailer",
+      "type": "video",
+      "title": "야만용사 클래스 트레일러",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "야만용사",
+        "공식",
+        "클래스"
+      ],
+      "url": "https://www.youtube.com/watch?v=xerumTBw_Rw",
+      "slug": null
+    },
+    {
+      "id": "d2r-amazon-trailer",
+      "type": "video",
+      "title": "아마존 클래스 트레일러",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "아마존",
+        "공식",
+        "클래스"
+      ],
+      "url": "https://www.youtube.com/watch?v=bRRZhVbBEBI",
+      "slug": null
+    },
+    {
+      "id": "d2r-necromancer-trailer",
+      "type": "video",
+      "title": "강령술사 클래스 트레일러",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "강령술사",
+        "공식",
+        "클래스"
+      ],
+      "url": "https://www.youtube.com/watch?v=nHIzBZQKhMM",
+      "slug": null
+    },
+    {
+      "id": "d2r-assassin-trailer",
+      "type": "video",
+      "title": "암살자 클래스 트레일러",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "암살자",
+        "공식",
+        "클래스"
+      ],
+      "url": "https://www.youtube.com/watch?v=b4ks2Y9ks88",
+      "slug": null
+    },
+    {
+      "id": "d2r-druid-trailer",
+      "type": "video",
+      "title": "드루이드 클래스 트레일러",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "드루이드",
+        "공식",
+        "클래스"
+      ],
+      "url": "https://www.youtube.com/watch?v=qne1ZghfWQ4",
+      "slug": null
     }
   ]
 }

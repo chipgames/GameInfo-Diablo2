@@ -2,6 +2,132 @@
   "schemaVersion": "1.0.0",
   "gameId": "diablo-2-resurrected",
   "type": "videos",
-  "generatedAt": "2026-07-21T00:00:00.000Z",
-  "items": []
+  "generatedAt": "2026-07-24T00:00:00.000Z",
+  "source": {
+    "method": "manual",
+    "note": "공식 Diablo YouTube 채널 영상만 수동 선별. Embed는 공식 영상만 사용."
+  },
+  "items": [
+    {
+      "id": "d2r-warlock-gameplay-trailer",
+      "title": "Diablo II: Resurrected | Warlock Gameplay Trailer",
+      "titleKo": "악마술사(워락) 게임플레이 트레일러",
+      "channelName": "Diablo",
+      "channelType": "official",
+      "url": "https://www.youtube.com/watch?v=4vKwWWzC5iQ",
+      "youtubeId": "4vKwWWzC5iQ",
+      "displayMode": "embed",
+      "youtubeThumbnailUrl": "https://i.ytimg.com/vi/4vKwWWzC5iQ/hqdefault.jpg",
+      "note": "악마술사의 군림(Reign of the Warlock) 업데이트와 함께 공개된 공식 게임플레이 영상입니다.",
+      "tags": [
+        "워락",
+        "악마술사",
+        "공식",
+        "트레일러"
+      ],
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "active": true,
+      "verified": true
+    },
+    {
+      "id": "d2r-barbarian-trailer",
+      "title": "Diablo II: Resurrected | Barbarian Class Trailer",
+      "titleKo": "야만용사 클래스 트레일러",
+      "channelName": "Diablo",
+      "channelType": "official",
+      "url": "https://www.youtube.com/watch?v=xerumTBw_Rw",
+      "youtubeId": "xerumTBw_Rw",
+      "displayMode": "embed",
+      "youtubeThumbnailUrl": "https://i.ytimg.com/vi/xerumTBw_Rw/hqdefault.jpg",
+      "note": "야만용사(Barbarian) 클래스 소개 공식 트레일러입니다.",
+      "tags": [
+        "야만용사",
+        "공식",
+        "클래스"
+      ],
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "active": true,
+      "verified": true
+    },
+    {
+      "id": "d2r-amazon-trailer",
+      "title": "Diablo II: Resurrected | Amazon Class Trailer",
+      "titleKo": "아마존 클래스 트레일러",
+      "channelName": "Diablo",
+      "channelType": "official",
+      "url": "https://www.youtube.com/watch?v=bRRZhVbBEBI",
+      "youtubeId": "bRRZhVbBEBI",
+      "displayMode": "embed",
+      "youtubeThumbnailUrl": "https://i.ytimg.com/vi/bRRZhVbBEBI/hqdefault.jpg",
+      "note": "아마존(Amazon) 클래스 소개 공식 트레일러입니다.",
+      "tags": [
+        "아마존",
+        "공식",
+        "클래스"
+      ],
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "active": true,
+      "verified": true
+    },
+    {
+      "id": "d2r-necromancer-trailer",
+      "title": "Diablo II: Resurrected | Necromancer Class Trailer",
+      "titleKo": "강령술사 클래스 트레일러",
+      "channelName": "Diablo",
+      "channelType": "official",
+      "url": "https://www.youtube.com/watch?v=nHIzBZQKhMM",
+      "youtubeId": "nHIzBZQKhMM",
+      "displayMode": "embed",
+      "youtubeThumbnailUrl": "https://i.ytimg.com/vi/nHIzBZQKhMM/hqdefault.jpg",
+      "note": "강령술사(Necromancer) 클래스 소개 공식 트레일러입니다.",
+      "tags": [
+        "강령술사",
+        "공식",
+        "클래스"
+      ],
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "active": true,
+      "verified": true
+    },
+    {
+      "id": "d2r-assassin-trailer",
+      "title": "Diablo II: Resurrected | Assassin Class Trailer",
+      "titleKo": "암살자 클래스 트레일러",
+      "channelName": "Diablo",
+      "channelType": "official",
+      "url": "https://www.youtube.com/watch?v=b4ks2Y9ks88",
+      "youtubeId": "b4ks2Y9ks88",
+      "displayMode": "embed",
+      "youtubeThumbnailUrl": "https://i.ytimg.com/vi/b4ks2Y9ks88/hqdefault.jpg",
+      "note": "암살자(Assassin) 클래스 소개 공식 트레일러입니다.",
+      "tags": [
+        "암살자",
+        "공식",
+        "클래스"
+      ],
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "active": true,
+      "verified": true
+    },
+    {
+      "id": "d2r-druid-trailer",
+      "title": "Diablo II: Resurrected | Druid Class Trailer",
+      "titleKo": "드루이드 클래스 트레일러",
+      "channelName": "Diablo",
+      "channelType": "official",
+      "url": "https://www.youtube.com/watch?v=qne1ZghfWQ4",
+      "youtubeId": "qne1ZghfWQ4",
+      "displayMode": "embed",
+      "youtubeThumbnailUrl": "https://i.ytimg.com/vi/qne1ZghfWQ4/hqdefault.jpg",
+      "note": "드루이드(Druid) 클래스 소개 공식 트레일러입니다.",
+      "tags": [
+        "드루이드",
+        "공식",
+        "클래스"
+      ],
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "active": true,
+      "verified": true
+    }
+  ]
 }
