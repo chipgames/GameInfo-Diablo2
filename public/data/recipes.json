@@ -3,15 +3,22 @@
   "gameId": "diablo-2-resurrected",
   "type": "recipes",
   "generatedAt": "2026-07-24T00:00:00.000Z",
-  "gameVersion": "TBD",
+  "gameVersion": "2.7",
   "source": {
     "method": "manual",
-    "note": "초안 — 게임 내 표기와 교차 검수 필요"
+    "verifiedAgainst": [
+      "https://classic.battle.net/diablo2exp/items/cube.shtml",
+      "https://classic.battle.net/diablo2exp/items/crafted/blood.shtml",
+      "https://classic.battle.net/diablo2exp/items/crafted/caster.shtml",
+      "https://classic.battle.net/diablo2exp/items/crafted/hitpower.shtml",
+      "https://classic.battle.net/diablo2exp/items/crafted/safety.shtml"
+    ],
+    "note": "Arreat Summit 큐브·제작 레시피 기준. D2R에서도 동일하게 동작하는 항목만 수록."
   },
   "items": [
     {
       "id": "rune-upgrade-low",
-      "name": "하위 룬 승급",
+      "name": "하위 룬 승급 (엘~오르트)",
       "nameEn": "Upgrade Low Runes",
       "category": "rune",
       "ingredients": [
@@ -19,81 +26,77 @@
       ],
       "result": "다음 단계 룬 1개",
       "notes": "엘→엘드→티르→네프→에드→아이드→탈→랄→오르트. 보석 없이 3개만으로 승급됩니다.",
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "rune-upgrade-mid",
-      "name": "중위 룬 승급",
-      "nameEn": "Upgrade Mid Runes",
+      "id": "rune-upgrade-mid-chipped",
+      "name": "중위 룬 승급 (주울~이오)",
+      "nameEn": "Upgrade Mid Runes (Chipped)",
       "category": "rune",
       "ingredients": [
-        "동일 룬 3개 (주울~풀)",
-        "조각난 보석 1개"
+        "동일 룬 3개",
+        "지정된 조각난 보석 1개"
       ],
       "result": "다음 단계 룬 1개",
-      "notes": "주울→앰→솔→샤엘→돌→헬→이오→룸→코→팔→렘→풀. 조각난 보석의 종류는 무관합니다.",
-      "verified": false
+      "notes": "주울+조각난 토파즈→앰 / 앰+조각난 자수정→솔 / 솔+조각난 사파이어→샤엘 / 샤엘+조각난 루비→돌 / 돌+조각난 에메랄드→헬 / 헬+조각난 다이아몬드→이오. 보석 종류는 룬마다 다릅니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "rune-upgrade-high",
-      "name": "상위 룬 승급",
-      "nameEn": "Upgrade High Runes",
+      "id": "rune-upgrade-mid-flawed",
+      "name": "중위 룬 승급 (이오~풀)",
+      "nameEn": "Upgrade Mid Runes (Flawed)",
       "category": "rune",
       "ingredients": [
-        "동일 룬 2개 (우움~참)",
-        "흠없는 보석 1개"
+        "동일 룬 3개",
+        "지정된 흠집난 보석 1개"
       ],
       "result": "다음 단계 룬 1개",
-      "notes": "우움→말→이스트→굴→벡스→오움→로→수르→베르→자→참→조드. 흠없는(Flawless) 보석이 필요합니다.",
-      "verified": false
+      "notes": "이오+흠집난 토파즈→룸 / 룸+흠집난 자수정→코 / 코+흠집난 사파이어→팔 / 팔+흠집난 루비→렘 / 렘+흠집난 에메랄드→풀. 풀→우움은 풀 2개+흠집난 다이아몬드입니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "gem-chipped-to-flawed",
-      "name": "조각난 보석 → 흠집난 보석",
-      "nameEn": "3 Chipped Gems → Flawed Gem",
-      "category": "gem",
+      "id": "rune-upgrade-high-normal",
+      "name": "상위 룬 승급 (우움~로)",
+      "nameEn": "Upgrade High Runes (Normal Gem)",
+      "category": "rune",
       "ingredients": [
-        "동일 종류 조각난 보석 3개"
+        "동일 룬 2개",
+        "지정된 일반 보석 1개"
       ],
-      "result": "동일 종류 흠집난 보석 1개",
-      "notes": "루비·사파이어·에메랄드·자수정·다이아몬드·토파즈·해골 각각 적용.",
-      "verified": false
+      "result": "다음 단계 룬 1개",
+      "notes": "우움+토파즈→말 / 말+자수정→이스트 / 이스트+사파이어→굴 / 굴+루비→벡스 / 벡스+에메랄드→오움 / 오움+다이아몬드→로. 풀→우움은 풀 2개+흠집난 다이아몬드.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "gem-flawed-to-normal",
-      "name": "흠집난 보석 → 일반 보석",
-      "nameEn": "3 Flawed Gems → Normal Gem",
-      "category": "gem",
+      "id": "rune-upgrade-high-flawless",
+      "name": "상위 룬 승급 (로~조드)",
+      "nameEn": "Upgrade High Runes (Flawless Gem)",
+      "category": "rune",
       "ingredients": [
-        "동일 종류 흠집난 보석 3개"
+        "동일 룬 2개",
+        "지정된 흠없는 보석 1개"
       ],
-      "result": "동일 종류 일반 보석 1개",
-      "notes": null,
-      "verified": false
+      "result": "다음 단계 룬 1개",
+      "notes": "로+흠없는 토파즈→수르 / 수르+흠없는 자수정→베르 / 베르+흠없는 사파이어→자 / 자+흠없는 루비→참 / 참+흠없는 에메랄드→조드. 조드는 최고 룬이라 더 이상 승급되지 않습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "gem-normal-to-flawless",
-      "name": "일반 보석 → 흠없는 보석",
-      "nameEn": "3 Normal Gems → Flawless Gem",
+      "id": "gem-upgrade",
+      "name": "보석 품질 승급",
+      "nameEn": "Upgrade Gems",
       "category": "gem",
       "ingredients": [
-        "동일 종류 일반 보석 3개"
+        "동일 종류·동일 품질 보석 3개 (완벽 미만)"
       ],
-      "result": "동일 종류 흠없는 보석 1개",
-      "notes": null,
-      "verified": false
-    },
-    {
-      "id": "gem-flawless-to-perfect",
-      "name": "흠없는 보석 → 완벽한 보석",
-      "nameEn": "3 Flawless Gems → Perfect Gem",
-      "category": "gem",
-      "ingredients": [
-        "동일 종류 흠없는 보석 3개"
-      ],
-      "result": "동일 종류 완벽한 보석 1개",
-      "notes": "완벽한 보석은 조합·제작에 자주 쓰입니다.",
-      "verified": false
+      "result": "한 단계 높은 품질의 동일 종류 보석 1개",
+      "notes": "조각난→흠집난→일반→흠없는→완벽. 루비·사파이어·에메랄드·자수정·다이아몬드·토파즈·해골 각각 적용.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "repair-weapon",
@@ -102,12 +105,27 @@
       "category": "repair",
       "ingredients": [
         "손상된 무기 1개",
+        "오르트(Ort) 룬 1개"
+      ],
+      "result": "내구도가 회복된 동일 무기",
+      "notes": "에테리얼 무기는 수리할 수 없습니다. 충전까지 회복하려면 조각난 보석을 함께 넣습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "id": "repair-recharge-weapon",
+      "name": "무기 수리·재충전",
+      "nameEn": "Repair and Recharge Weapon",
+      "category": "repair",
+      "ingredients": [
+        "무기 1개",
         "오르트(Ort) 룬 1개",
         "조각난 보석 1개"
       ],
-      "result": "내구도가 회복된 동일 무기",
-      "notes": "충전형 고유 무기의 충전 횟수는 이 조합으로 회복되지 않습니다.",
-      "verified": false
+      "result": "내구도·충전이 회복된 동일 무기",
+      "notes": "에테리얼 무기는 수리할 수 없습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "repair-armor",
@@ -116,26 +134,27 @@
       "category": "repair",
       "ingredients": [
         "손상된 방어구 1개",
-        "랄(Ral) 룬 1개",
-        "조각난 보석 1개"
+        "랄(Ral) 룬 1개"
       ],
       "result": "내구도가 회복된 동일 방어구",
-      "notes": "갑옷·투구·방패·장갑·허리띠·신발 등에 적용됩니다.",
-      "verified": false
+      "notes": "갑옷·투구·방패·장갑·허리띠·신발 등. 에테리얼은 수리 불가. 충전까지 회복하려면 흠집난 보석을 함께 넣습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "recharge-item",
-      "name": "충전 아이템 재충전",
-      "nameEn": "Recharge Charged Item",
+      "id": "repair-recharge-armor",
+      "name": "방어구 수리·재충전",
+      "nameEn": "Repair and Recharge Armor",
       "category": "repair",
       "ingredients": [
-        "충전형 아이템 1개",
+        "방어구 1개",
         "랄(Ral) 룬 1개",
-        "완벽한 보석 1개"
+        "흠집난 보석 1개"
       ],
-      "result": "충전 횟수가 회복된 동일 아이템",
-      "notes": "레벨·옵션은 그대로이며 충전만 회복됩니다.",
-      "verified": false
+      "result": "내구도·충전이 회복된 동일 방어구",
+      "notes": "에테리얼 방어구는 수리할 수 없습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "unsocket",
@@ -149,7 +168,8 @@
       ],
       "result": "소켓이 비워진 동일 아이템",
       "notes": "소켓에 있던 룬·보석·주얼은 파괴됩니다. 아이템 자체는 남습니다.",
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "socket-normal-weapon",
@@ -163,8 +183,9 @@
         "완벽한 자수정"
       ],
       "result": "소켓이 추가된 동일 무기",
-      "notes": "소켓 수는 아이템 종류·등급에 따라 랜덤(최대치 이내).",
-      "verified": false
+      "notes": "저품질·우월 아이템은 불가. 소켓 수는 1~6 랜덤 후 해당 베이스 최대치로 제한됩니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "socket-normal-armor",
@@ -178,8 +199,9 @@
         "완벽한 토파즈"
       ],
       "result": "소켓이 추가된 동일 갑옷",
-      "notes": "소켓 수는 랜덤입니다.",
-      "verified": false
+      "notes": "저품질·우월 아이템은 불가. 소켓 수는 랜덤(최대치 이내).",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "socket-normal-helm",
@@ -193,8 +215,9 @@
         "완벽한 사파이어"
       ],
       "result": "소켓이 추가된 동일 투구",
-      "notes": "소켓 수는 랜덤입니다.",
-      "verified": false
+      "notes": "저품질·우월 아이템은 불가. 소켓 수는 랜덤(최대치 이내).",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "socket-normal-shield",
@@ -208,121 +231,181 @@
         "완벽한 루비"
       ],
       "result": "소켓이 추가된 동일 방패",
-      "notes": "소켓 수는 랜덤입니다.",
-      "verified": false
+      "notes": "저품질·우월 아이템은 불가. 소켓 수는 랜덤(최대치 이내).",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "low-quality-to-normal",
-      "name": "저품질 → 일반 아이템",
-      "nameEn": "Low Quality → Normal",
+      "id": "low-quality-weapon",
+      "name": "저품질 무기 → 일반",
+      "nameEn": "Low Quality Weapon → Normal",
       "category": "upgrade",
       "ingredients": [
-        "저품질(또는 금이 간) 무기/방어구 1개",
+        "저품질 무기 1개",
+        "엘드(Eld) 룬 1개",
+        "조각난 보석 1개"
+      ],
+      "result": "일반 품질의 동일 베이스 무기",
+      "notes": "아이템 레벨이 1로 재설정됩니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "id": "low-quality-armor",
+      "name": "저품질 방어구 → 일반",
+      "nameEn": "Low Quality Armor → Normal",
+      "category": "upgrade",
+      "ingredients": [
+        "저품질 방어구 1개",
         "엘(El) 룬 1개",
         "조각난 보석 1개"
       ],
-      "result": "일반 품질의 동일 베이스 아이템",
-      "notes": "품질만 일반으로 바뀌며, 이후 소켓 추가 등에 쓸 수 있습니다.",
-      "verified": false
+      "result": "일반 품질의 동일 베이스 방어구",
+      "notes": "아이템 레벨이 1로 재설정됩니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "upgrade-rare-weapon",
-      "name": "희귀 무기 승급",
-      "nameEn": "Upgrade Rare Weapon",
+      "id": "upgrade-rare-weapon-exc",
+      "name": "희귀 무기 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Rare Weapon to Exceptional",
       "category": "upgrade",
       "ingredients": [
-        "희귀(노란) 무기 1개",
+        "노멀 희귀 무기 1개",
         "오르트(Ort) 룬",
         "앰(Amn) 룬",
         "완벽한 사파이어"
       ],
-      "result": "다음 등급 베이스의 동일 희귀 무기",
-      "notes": "노멀→익셉셔널→엘리트. 요구 레벨·스탯이 올라갑니다.",
-      "verified": false
+      "result": "익셉셔널 베이스의 동일 희귀 무기",
+      "notes": "옵션은 유지되고 베이스·요구치만 상승합니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "upgrade-rare-armor",
-      "name": "희귀 방어구 승급",
-      "nameEn": "Upgrade Rare Armor",
+      "id": "upgrade-rare-weapon-elite",
+      "name": "희귀 무기 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Rare Weapon to Elite",
       "category": "upgrade",
       "ingredients": [
-        "희귀(노란) 방어구 1개",
+        "익셉셔널 희귀 무기 1개",
+        "팔(Fal) 룬",
+        "우움(Um) 룬",
+        "완벽한 사파이어"
+      ],
+      "result": "엘리트 베이스의 동일 희귀 무기",
+      "notes": null,
+      "verified": true,
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "id": "upgrade-rare-armor-exc",
+      "name": "희귀 방어구 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Rare Armor to Exceptional",
+      "category": "upgrade",
+      "ingredients": [
+        "노멀 희귀 방어구 1개",
         "랄(Ral) 룬",
         "주울(Thul) 룬",
         "완벽한 자수정"
       ],
-      "result": "다음 등급 베이스의 동일 희귀 방어구",
+      "result": "익셉셔널 베이스의 동일 희귀 방어구",
       "notes": "갑옷·투구·방패·장갑·허리띠·신발 등.",
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "upgrade-unique-weapon",
-      "name": "고유 무기 승급",
-      "nameEn": "Upgrade Unique Weapon",
+      "id": "upgrade-rare-armor-elite",
+      "name": "희귀 방어구 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Rare Armor to Elite",
       "category": "upgrade",
       "ingredients": [
-        "고유 무기 1개",
+        "익셉셔널 희귀 방어구 1개",
+        "코(Ko) 룬",
+        "풀(Pul) 룬",
+        "완벽한 자수정"
+      ],
+      "result": "엘리트 베이스의 동일 희귀 방어구",
+      "notes": null,
+      "verified": true,
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "id": "upgrade-unique-weapon-exc",
+      "name": "고유 무기 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Unique Weapon to Exceptional",
+      "category": "upgrade",
+      "ingredients": [
+        "노멀 고유 무기 1개",
         "랄(Ral) 룬",
-        "오르트(Ort) 룬",
+        "솔(Sol) 룬",
         "완벽한 에메랄드"
       ],
-      "result": "다음 등급 베이스의 동일 고유 무기",
-      "notes": "옵션은 유지되고 베이스·요구치만 상승합니다.",
-      "verified": false
+      "result": "익셉셔널 베이스의 동일 고유 무기",
+      "notes": "고유 옵션은 유지되고 베이스만 바뀝니다. 소켓 내용물도 유지됩니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "upgrade-unique-armor",
-      "name": "고유 방어구 승급",
-      "nameEn": "Upgrade Unique Armor",
+      "id": "upgrade-unique-weapon-elite",
+      "name": "고유 무기 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Unique Weapon to Elite",
       "category": "upgrade",
       "ingredients": [
-        "고유 방어구 1개",
+        "익셉셔널 고유 무기 1개",
+        "룸(Lum) 룬",
+        "풀(Pul) 룬",
+        "완벽한 에메랄드"
+      ],
+      "result": "엘리트 베이스의 동일 고유 무기",
+      "notes": null,
+      "verified": true,
+      "verifiedAt": "2026-07-24"
+    },
+    {
+      "id": "upgrade-unique-armor-exc",
+      "name": "고유 방어구 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Unique Armor to Exceptional",
+      "category": "upgrade",
+      "ingredients": [
+        "노멀 고유 방어구 1개",
         "탈(Tal) 룬",
         "샤엘(Shael) 룬",
         "완벽한 다이아몬드"
       ],
-      "result": "다음 등급 베이스의 동일 고유 방어구",
+      "result": "익셉셔널 베이스의 동일 고유 방어구",
       "notes": null,
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "rare-to-magic",
-      "name": "희귀 아이템 → 매직 아이템",
-      "nameEn": "Rare → Magic",
+      "id": "upgrade-unique-armor-elite",
+      "name": "고유 방어구 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Unique Armor to Elite",
       "category": "upgrade",
       "ingredients": [
-        "희귀 아이템 1개",
-        "완벽한 해골 6개"
+        "익셉셔널 고유 방어구 1개",
+        "코(Ko) 룬",
+        "렘(Lem) 룬",
+        "완벽한 다이아몬드"
       ],
-      "result": "동일 베이스의 매직(파란) 아이템",
-      "notes": "옵션이 새로 굴려집니다. 희귀 옵션은 사라집니다.",
-      "verified": false
+      "result": "엘리트 베이스의 동일 고유 방어구",
+      "notes": null,
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
-      "id": "reroll-magic-weapon",
-      "name": "매직 무기 옵션 재굴림",
-      "nameEn": "Reroll Magic Weapon",
+      "id": "reroll-magic",
+      "name": "매직 아이템 옵션 재굴림",
+      "nameEn": "Reroll Magic Item",
       "category": "upgrade",
       "ingredients": [
-        "매직(파란) 무기 1개",
+        "매직(파란) 아이템 1개",
         "완벽한 보석 3개"
       ],
-      "result": "동일 베이스의 새 매직 무기",
-      "notes": "아이템 레벨에 따라 접두·접미 풀이 달라집니다. 보석 종류는 무관합니다.",
-      "verified": false
-    },
-    {
-      "id": "reroll-magic-armor",
-      "name": "매직 방어구 옵션 재굴림",
-      "nameEn": "Reroll Magic Armor",
-      "category": "upgrade",
-      "ingredients": [
-        "매직(파란) 방어구 1개",
-        "완벽한 보석 3개"
-      ],
-      "result": "동일 베이스의 새 매직 방어구",
-      "notes": "보석 종류는 무관합니다.",
-      "verified": false
+      "result": "동일 베이스·동일 아이템 레벨의 새 매직 아이템",
+      "notes": "보석 종류는 무관합니다. 참·주얼에도 적용됩니다. 희귀 아이템에는 사용할 수 없습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-blood-gloves",
@@ -333,11 +416,12 @@
         "매직 장갑 1개",
         "네프(Nef) 룬",
         "완벽한 루비",
-        "보석함(Jewel) 1개"
+        "보석함 1개"
       ],
       "result": "제작(주황) 피의 장갑",
-      "notes": "생명력 훔치기 등 고정 옵션 + 랜덤 옵션. 아이템 레벨이 결과에 영향.",
-      "verified": false
+      "notes": "고정: 강타 5~10%, 생명력 훔치기 1~3%, 생명력 +10~20. 베이스는 헤비/상어피부/흡혈귀뼈 장갑 계열.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-blood-belt",
@@ -351,8 +435,9 @@
         "보석함 1개"
       ],
       "result": "제작 피의 허리띠",
-      "notes": null,
-      "verified": false
+      "notes": "고정: 상처 벌리기 5~10%, 생명력 훔치기 1~3%, 생명력 +10~20. 베이스는 벨트/메시/미스릴 코일 계열.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-blood-ring",
@@ -366,8 +451,9 @@
         "보석함 1개"
       ],
       "result": "제작 피의 반지",
-      "notes": null,
-      "verified": false
+      "notes": "고정: 힘 +1~5, 생명력 훔치기 1~3%, 생명력 +10~20.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-caster-amulet",
@@ -381,8 +467,9 @@
         "보석함 1개"
       ],
       "result": "제작 시전자 목걸이",
-      "notes": "주문 속도·마나 관련 고정 옵션. 인기 제작 아이템입니다.",
-      "verified": false
+      "notes": "고정: 시전 속도 5~10%, 마나 재생 4~10%, 마나 +10~20.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-caster-ring",
@@ -396,8 +483,9 @@
         "보석함 1개"
       ],
       "result": "제작 시전자 반지",
-      "notes": "마나·주문 관련 고정 옵션.",
-      "verified": false
+      "notes": "고정: 에너지 +1~5, 마나 재생 4~10%, 마나 +10~20.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-hitpower-gloves",
@@ -411,8 +499,9 @@
         "보석함 1개"
       ],
       "result": "제작 타격력 장갑",
-      "notes": "밀쳐내기(Knockback) 고정 옵션. 원거리 빌드에서 자주 쓰입니다.",
-      "verified": false
+      "notes": "고정: 밀쳐내기, 피격 시 4레벨 서리 회오리 5%, 공격자 피해 3~7. 베이스는 사슬/중형 팔보호구/완갑 계열.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-hitpower-amulet",
@@ -421,13 +510,14 @@
       "category": "craft",
       "ingredients": [
         "매직 목걸이 1개",
-        "티르(Tir) 룬",
+        "주울(Thul) 룬",
         "완벽한 사파이어",
         "보석함 1개"
       ],
       "result": "제작 타격력 목걸이",
-      "notes": null,
-      "verified": false
+      "notes": "고정: 타격 시 적 도주 3~11%, 피격 시 4레벨 서리 회오리 5%, 공격자 피해 3~10.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "craft-safety-shield",
@@ -441,8 +531,9 @@
         "보석함 1개"
       ],
       "result": "제작 안전 방패",
-      "notes": "저항·방어 관련 고정 옵션.",
-      "verified": false
+      "notes": "고정: 방어력 10~30% 증가, 마법 저항 5~10%, 마법 피해 1~2 감소, 피해 1~4 감소. 베이스는 카이트/드래곤/모나크 계열.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "token-of-absolution",
@@ -456,8 +547,9 @@
         "파괴의 곪은 정수 (Festering Essence of Destruction)"
       ],
       "result": "사면의 증표 1개",
-      "notes": "사용 시 스킬·스탯 포인트를 초기화합니다. 각 지옥 난이도 보스에게서 정수를 얻을 수 있습니다.",
-      "verified": false
+      "notes": "사용 시 스킬·스탯 포인트를 초기화합니다. 지옥 난이도 안다리엘/듀리엘·메피스토·디아블로·바알에게서 정수를 얻을 수 있습니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "uber-keys-portal",
@@ -470,8 +562,9 @@
         "파괴의 열쇠 1개"
       ],
       "result": "판데모니엄 이벤트용 붉은 차원문",
-      "notes": "지옥 난이도 하로가스에서 큐브로 조합합니다. 우버 트리스크램톤 관련 콘텐츠입니다.",
-      "verified": false
+      "notes": "지옥 난이도 하로가스에서 큐브로 조합합니다.",
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     }
   ]
 }

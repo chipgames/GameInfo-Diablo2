@@ -1,7 +1,7141 @@
 {
   "schemaVersion": "1.0.0",
   "gameId": "diablo-2-resurrected",
-  "generatedAt": "2026-07-24T04:13:42.707Z",
-  "count": 0,
-  "entries": []
+  "generatedAt": "2026-07-24T05:55:42.712Z",
+  "count": 636,
+  "entries": [
+    {
+      "id": "rune-el",
+      "type": "rune",
+      "title": "엘 (El)",
+      "nameEn": "El",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "el"
+    },
+    {
+      "id": "rune-eld",
+      "type": "rune",
+      "title": "엘드 (Eld)",
+      "nameEn": "Eld",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "eld"
+    },
+    {
+      "id": "rune-tir",
+      "type": "rune",
+      "title": "티르 (Tir)",
+      "nameEn": "Tir",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "tir"
+    },
+    {
+      "id": "rune-nef",
+      "type": "rune",
+      "title": "네프 (Nef)",
+      "nameEn": "Nef",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "nef"
+    },
+    {
+      "id": "rune-eth",
+      "type": "rune",
+      "title": "에드 (Eth)",
+      "nameEn": "Eth",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "eth"
+    },
+    {
+      "id": "rune-ith",
+      "type": "rune",
+      "title": "아이드 (Ith)",
+      "nameEn": "Ith",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ith"
+    },
+    {
+      "id": "rune-tal",
+      "type": "rune",
+      "title": "탈 (Tal)",
+      "nameEn": "Tal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "tal"
+    },
+    {
+      "id": "rune-ral",
+      "type": "rune",
+      "title": "랄 (Ral)",
+      "nameEn": "Ral",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ral"
+    },
+    {
+      "id": "rune-ort",
+      "type": "rune",
+      "title": "오르트 (Ort)",
+      "nameEn": "Ort",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ort"
+    },
+    {
+      "id": "rune-thul",
+      "type": "rune",
+      "title": "주울 (Thul)",
+      "nameEn": "Thul",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "thul"
+    },
+    {
+      "id": "rune-amn",
+      "type": "rune",
+      "title": "앰 (Amn)",
+      "nameEn": "Amn",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "amn"
+    },
+    {
+      "id": "rune-sol",
+      "type": "rune",
+      "title": "솔 (Sol)",
+      "nameEn": "Sol",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "sol"
+    },
+    {
+      "id": "rune-shael",
+      "type": "rune",
+      "title": "샤엘 (Shael)",
+      "nameEn": "Shael",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "shael"
+    },
+    {
+      "id": "rune-dol",
+      "type": "rune",
+      "title": "돌 (Dol)",
+      "nameEn": "Dol",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "dol"
+    },
+    {
+      "id": "rune-hel",
+      "type": "rune",
+      "title": "헬 (Hel)",
+      "nameEn": "Hel",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "hel"
+    },
+    {
+      "id": "rune-io",
+      "type": "rune",
+      "title": "이오 (Io)",
+      "nameEn": "Io",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "io"
+    },
+    {
+      "id": "rune-lum",
+      "type": "rune",
+      "title": "룸 (Lum)",
+      "nameEn": "Lum",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "lum"
+    },
+    {
+      "id": "rune-ko",
+      "type": "rune",
+      "title": "코 (Ko)",
+      "nameEn": "Ko",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ko"
+    },
+    {
+      "id": "rune-fal",
+      "type": "rune",
+      "title": "팔 (Fal)",
+      "nameEn": "Fal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "fal"
+    },
+    {
+      "id": "rune-lem",
+      "type": "rune",
+      "title": "렘 (Lem)",
+      "nameEn": "Lem",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "lem"
+    },
+    {
+      "id": "rune-pul",
+      "type": "rune",
+      "title": "풀 (Pul)",
+      "nameEn": "Pul",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "pul"
+    },
+    {
+      "id": "rune-um",
+      "type": "rune",
+      "title": "우움 (Um)",
+      "nameEn": "Um",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "um"
+    },
+    {
+      "id": "rune-mal",
+      "type": "rune",
+      "title": "말 (Mal)",
+      "nameEn": "Mal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "mal"
+    },
+    {
+      "id": "rune-ist",
+      "type": "rune",
+      "title": "이스트 (Ist)",
+      "nameEn": "Ist",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ist"
+    },
+    {
+      "id": "rune-gul",
+      "type": "rune",
+      "title": "굴 (Gul)",
+      "nameEn": "Gul",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "gul"
+    },
+    {
+      "id": "rune-vex",
+      "type": "rune",
+      "title": "벡스 (Vex)",
+      "nameEn": "Vex",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "vex"
+    },
+    {
+      "id": "rune-ohm",
+      "type": "rune",
+      "title": "오움 (Ohm)",
+      "nameEn": "Ohm",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ohm"
+    },
+    {
+      "id": "rune-lo",
+      "type": "rune",
+      "title": "로 (Lo)",
+      "nameEn": "Lo",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "lo"
+    },
+    {
+      "id": "rune-sur",
+      "type": "rune",
+      "title": "수르 (Sur)",
+      "nameEn": "Sur",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "sur"
+    },
+    {
+      "id": "rune-ber",
+      "type": "rune",
+      "title": "베르 (Ber)",
+      "nameEn": "Ber",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "ber"
+    },
+    {
+      "id": "rune-jah",
+      "type": "rune",
+      "title": "자 (Jah)",
+      "nameEn": "Jah",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "jah"
+    },
+    {
+      "id": "rune-cham",
+      "type": "rune",
+      "title": "참 (Cham)",
+      "nameEn": "Cham",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "cham"
+    },
+    {
+      "id": "rune-zod",
+      "type": "rune",
+      "title": "조드 (Zod)",
+      "nameEn": "Zod",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": "zod"
+    },
+    {
+      "id": "spirit",
+      "type": "runeword",
+      "title": "영혼 (Spirit)",
+      "nameEn": "Spirit",
+      "aliases": [
+        "스피릿",
+        "스피리트"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "insight",
+      "type": "runeword",
+      "title": "통찰 (Insight)",
+      "nameEn": "Insight",
+      "aliases": [
+        "통찰력",
+        "인사이트",
+        "인싸"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "enigma",
+      "type": "runeword",
+      "title": "수수께끼 (Enigma)",
+      "nameEn": "Enigma",
+      "aliases": [
+        "에니그마",
+        "에니"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "heart-of-the-oak",
+      "type": "runeword",
+      "title": "참나무의 심장 (Heart of the Oak)",
+      "nameEn": "Heart of the Oak",
+      "aliases": [
+        "호크",
+        "HOTO",
+        "오심",
+        "오크의 심장"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "call-to-arms",
+      "type": "runeword",
+      "title": "소집 (Call to Arms)",
+      "nameEn": "Call to Arms",
+      "aliases": [
+        "CTA",
+        "콜투",
+        "콜투암스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "fortitude",
+      "type": "runeword",
+      "title": "인내 (Fortitude)",
+      "nameEn": "Fortitude",
+      "aliases": [
+        "포티"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "grief",
+      "type": "runeword",
+      "title": "슬픔 (Grief)",
+      "nameEn": "Grief",
+      "aliases": [
+        "그리프",
+        "깊은 고뇌"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "infinity",
+      "type": "runeword",
+      "title": "무한 (Infinity)",
+      "nameEn": "Infinity",
+      "aliases": [
+        "인피",
+        "무한의 공간"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "faith",
+      "type": "runeword",
+      "title": "신념 (Faith)",
+      "nameEn": "Faith",
+      "aliases": [
+        "페이스",
+        "신뢰"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "breath-of-the-dying",
+      "type": "runeword",
+      "title": "죽어가는 자의 숨결 (Breath of the Dying)",
+      "nameEn": "Breath of the Dying",
+      "aliases": [
+        "봇디",
+        "BotD",
+        "죽숨",
+        "죽음의 숨결"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "chains-of-honor",
+      "type": "runeword",
+      "title": "명예의 굴레 (Chains of Honor)",
+      "nameEn": "Chains of Honor",
+      "aliases": [
+        "COH",
+        "명굴"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "duress",
+      "type": "runeword",
+      "title": "협박 (Duress)",
+      "nameEn": "Duress",
+      "aliases": [
+        "듀레스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "treachery",
+      "type": "runeword",
+      "title": "배신 (Treachery)",
+      "nameEn": "Treachery",
+      "aliases": [
+        "트레처리"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stealth",
+      "type": "runeword",
+      "title": "잠행 (Stealth)",
+      "nameEn": "Stealth",
+      "aliases": [
+        "스텔스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "smoke",
+      "type": "runeword",
+      "title": "연기 (Smoke)",
+      "nameEn": "Smoke",
+      "aliases": [
+        "스모크"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lore",
+      "type": "runeword",
+      "title": "전승 (Lore)",
+      "nameEn": "Lore",
+      "aliases": [
+        "학식",
+        "로어"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rhyme",
+      "type": "runeword",
+      "title": "각운 (Rhyme)",
+      "nameEn": "Rhyme",
+      "aliases": [
+        "제왕운시",
+        "라임"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ancients-pledge",
+      "type": "runeword",
+      "title": "고대인의 서약 (Ancient's Pledge)",
+      "nameEn": "Ancient's Pledge",
+      "aliases": [
+        "ANC",
+        "고대인의서약"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "leaf",
+      "type": "runeword",
+      "title": "잎새 (Leaf)",
+      "nameEn": "Leaf",
+      "aliases": [
+        "꽃잎",
+        "리프"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "zephyr",
+      "type": "runeword",
+      "title": "서풍 (Zephyr)",
+      "nameEn": "Zephyr",
+      "aliases": [
+        "제퍼",
+        "제피르"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "strength",
+      "type": "runeword",
+      "title": "강함 (Strength)",
+      "nameEn": "Strength",
+      "aliases": [
+        "스트렝스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "honor",
+      "type": "runeword",
+      "title": "명예 (Honor)",
+      "nameEn": "Honor",
+      "aliases": [
+        "아너"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "obedience",
+      "type": "runeword",
+      "title": "순종 (Obedience)",
+      "nameEn": "Obedience",
+      "aliases": [
+        "오비"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crescent-moon",
+      "type": "runeword",
+      "title": "초승달 (Crescent Moon)",
+      "nameEn": "Crescent Moon",
+      "aliases": [
+        "크레센트"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "oath",
+      "type": "runeword",
+      "title": "서약 (Oath)",
+      "nameEn": "Oath",
+      "aliases": [
+        "오스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "death",
+      "type": "runeword",
+      "title": "죽음 (Death)",
+      "nameEn": "Death",
+      "aliases": [
+        "데스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "phoenix",
+      "type": "runeword",
+      "title": "불사조 (Phoenix)",
+      "nameEn": "Phoenix",
+      "aliases": [
+        "피닉스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "last-wish",
+      "type": "runeword",
+      "title": "마지막 소원 (Last Wish)",
+      "nameEn": "Last Wish",
+      "aliases": [
+        "라위",
+        "LW",
+        "마소",
+        "마지막 소망"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "exile",
+      "type": "runeword",
+      "title": "추방 (Exile)",
+      "nameEn": "Exile",
+      "aliases": [
+        "엑자일",
+        "망명"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wealth",
+      "type": "runeword",
+      "title": "부 (Wealth)",
+      "nameEn": "Wealth",
+      "aliases": [
+        "웰스",
+        "웰쓰",
+        "돈갑옷"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "peace",
+      "type": "runeword",
+      "title": "평화 (Peace)",
+      "nameEn": "Peace",
+      "aliases": [
+        "피스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "myth",
+      "type": "runeword",
+      "title": "신화 (Myth)",
+      "nameEn": "Myth",
+      "aliases": [
+        "미스"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bone",
+      "type": "runeword",
+      "title": "뼈 (Bone)",
+      "nameEn": "Bone",
+      "aliases": [
+        "본"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "principle",
+      "type": "runeword",
+      "title": "원칙 (Principle)",
+      "nameEn": "Principle",
+      "aliases": [
+        "프린시플"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rain",
+      "type": "runeword",
+      "title": "비 (Rain)",
+      "nameEn": "Rain",
+      "aliases": [
+        "레인"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "edge",
+      "type": "runeword",
+      "title": "모서리 (Edge)",
+      "nameEn": "Edge",
+      "aliases": [
+        "엣지"
+      ],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rune-upgrade-low",
+      "type": "recipe",
+      "title": "하위 룬 승급 (엘~오르트)",
+      "nameEn": "Upgrade Low Runes",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rune-upgrade-mid-chipped",
+      "type": "recipe",
+      "title": "중위 룬 승급 (주울~이오)",
+      "nameEn": "Upgrade Mid Runes (Chipped)",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rune-upgrade-mid-flawed",
+      "type": "recipe",
+      "title": "중위 룬 승급 (이오~풀)",
+      "nameEn": "Upgrade Mid Runes (Flawed)",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rune-upgrade-high-normal",
+      "type": "recipe",
+      "title": "상위 룬 승급 (우움~로)",
+      "nameEn": "Upgrade High Runes (Normal Gem)",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rune-upgrade-high-flawless",
+      "type": "recipe",
+      "title": "상위 룬 승급 (로~조드)",
+      "nameEn": "Upgrade High Runes (Flawless Gem)",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gem-upgrade",
+      "type": "recipe",
+      "title": "보석 품질 승급",
+      "nameEn": "Upgrade Gems",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "repair-weapon",
+      "type": "recipe",
+      "title": "무기 수리",
+      "nameEn": "Repair Weapon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "repair-recharge-weapon",
+      "type": "recipe",
+      "title": "무기 수리·재충전",
+      "nameEn": "Repair and Recharge Weapon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "repair-armor",
+      "type": "recipe",
+      "title": "방어구 수리",
+      "nameEn": "Repair Armor",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "repair-recharge-armor",
+      "type": "recipe",
+      "title": "방어구 수리·재충전",
+      "nameEn": "Repair and Recharge Armor",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "unsocket",
+      "type": "recipe",
+      "title": "소켓 비우기",
+      "nameEn": "Unsocket Item",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "socket-normal-weapon",
+      "type": "recipe",
+      "title": "일반 무기에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Weapon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "socket-normal-armor",
+      "type": "recipe",
+      "title": "일반 갑옷에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Armor",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "socket-normal-helm",
+      "type": "recipe",
+      "title": "일반 투구에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Helm",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "socket-normal-shield",
+      "type": "recipe",
+      "title": "일반 방패에 소켓 추가",
+      "nameEn": "Add Sockets to Normal Shield",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "low-quality-weapon",
+      "type": "recipe",
+      "title": "저품질 무기 → 일반",
+      "nameEn": "Low Quality Weapon → Normal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "low-quality-armor",
+      "type": "recipe",
+      "title": "저품질 방어구 → 일반",
+      "nameEn": "Low Quality Armor → Normal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-rare-weapon-exc",
+      "type": "recipe",
+      "title": "희귀 무기 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Rare Weapon to Exceptional",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-rare-weapon-elite",
+      "type": "recipe",
+      "title": "희귀 무기 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Rare Weapon to Elite",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-rare-armor-exc",
+      "type": "recipe",
+      "title": "희귀 방어구 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Rare Armor to Exceptional",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-rare-armor-elite",
+      "type": "recipe",
+      "title": "희귀 방어구 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Rare Armor to Elite",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-unique-weapon-exc",
+      "type": "recipe",
+      "title": "고유 무기 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Unique Weapon to Exceptional",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-unique-weapon-elite",
+      "type": "recipe",
+      "title": "고유 무기 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Unique Weapon to Elite",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-unique-armor-exc",
+      "type": "recipe",
+      "title": "고유 방어구 승급 (노멀→익셉셔널)",
+      "nameEn": "Upgrade Unique Armor to Exceptional",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "upgrade-unique-armor-elite",
+      "type": "recipe",
+      "title": "고유 방어구 승급 (익셉셔널→엘리트)",
+      "nameEn": "Upgrade Unique Armor to Elite",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "reroll-magic",
+      "type": "recipe",
+      "title": "매직 아이템 옵션 재굴림",
+      "nameEn": "Reroll Magic Item",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-blood-gloves",
+      "type": "recipe",
+      "title": "제작 · 피의 장갑",
+      "nameEn": "Craft Blood Gloves",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-blood-belt",
+      "type": "recipe",
+      "title": "제작 · 피의 허리띠",
+      "nameEn": "Craft Blood Belt",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-blood-ring",
+      "type": "recipe",
+      "title": "제작 · 피의 반지",
+      "nameEn": "Craft Blood Ring",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-caster-amulet",
+      "type": "recipe",
+      "title": "제작 · 시전자 목걸이",
+      "nameEn": "Craft Caster Amulet",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-caster-ring",
+      "type": "recipe",
+      "title": "제작 · 시전자 반지",
+      "nameEn": "Craft Caster Ring",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-hitpower-gloves",
+      "type": "recipe",
+      "title": "제작 · 타격력 장갑",
+      "nameEn": "Craft Hit Power Gloves",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-hitpower-amulet",
+      "type": "recipe",
+      "title": "제작 · 타격력 목걸이",
+      "nameEn": "Craft Hit Power Amulet",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "craft-safety-shield",
+      "type": "recipe",
+      "title": "제작 · 안전 방패",
+      "nameEn": "Craft Safety Shield",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "token-of-absolution",
+      "type": "recipe",
+      "title": "사면의 증표",
+      "nameEn": "Token of Absolution",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "uber-keys-portal",
+      "type": "recipe",
+      "title": "판데모니엄 열쇠 차원문",
+      "nameEn": "Pandemonium Key Portal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "andariels-visage",
+      "type": "item",
+      "title": "안다리엘의 두개골 (Andariel's Visage)",
+      "nameEn": "Andariel's Visage",
+      "aliases": [
+        "안다뚜껑",
+        "안다헬"
+      ],
+      "tags": [
+        "밀리",
+        "소켓",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arreats-face",
+      "type": "item",
+      "title": "아리앗의 얼굴 (Arreat's Face)",
+      "nameEn": "Arreat's Face",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crown-of-ages",
+      "type": "item",
+      "title": "시대의 왕관 (Crown of Ages)",
+      "nameEn": "Crown of Ages",
+      "aliases": [
+        "코아",
+        "CoA"
+      ],
+      "tags": [
+        "탱킹",
+        "소켓",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "griffons-eye",
+      "type": "item",
+      "title": "그리폰의 눈 (Griffon's Eye)",
+      "nameEn": "Griffon's Eye",
+      "aliases": [
+        "그리폰",
+        "Griffon"
+      ],
+      "tags": [
+        "번개",
+        "원소술사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "griswolds-valor",
+      "type": "item",
+      "title": "그리스월드의 용맹 (Griswold's Valor)",
+      "nameEn": "Griswold's Valor",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "guillaumes-face",
+      "type": "item",
+      "title": "기욤의 얼굴 (Guillaume's Face)",
+      "nameEn": "Guillaume's Face",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "harlequin-crest",
+      "type": "item",
+      "title": "할리퀸 관모 (Harlequin Crest)",
+      "nameEn": "Harlequin Crest",
+      "aliases": [
+        "샤코",
+        "할리퀸 크레스트",
+        "Shako"
+      ],
+      "tags": [
+        "국민템",
+        "MF",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "immortal-kings-will",
+      "type": "item",
+      "title": "불멸왕의 의지 (Immortal King's Will)",
+      "nameEn": "Immortal King's Will",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "jalals-mane",
+      "type": "item",
+      "title": "잘랄의 갈기 (Jalal's Mane)",
+      "nameEn": "Jalal's Mane",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "natalyas-totem",
+      "type": "item",
+      "title": "나탈랴의 토템 (Natalya's Totem)",
+      "nameEn": "Natalya's Totem",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "nightwings-veil",
+      "type": "item",
+      "title": "밤날개의 너울 (Nightwing's Veil)",
+      "nameEn": "Nightwing's Veil",
+      "aliases": [
+        "나잇윙",
+        "나이트윙"
+      ],
+      "tags": [
+        "냉기",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tal-rashas-horadric-crest",
+      "type": "item",
+      "title": "탈 라샤의 호라드림 관모 (Tal Rasha's Horadric Crest)",
+      "nameEn": "Tal Rasha's Horadric Crest",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "trang-ouls-guise",
+      "type": "item",
+      "title": "트래그울의 허울 (Trang-Oul's Guise)",
+      "nameEn": "Trang-Oul's Guise",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "duriels-shell",
+      "type": "item",
+      "title": "두리엘의 껍질 (Duriel's Shell)",
+      "nameEn": "Duriel's Shell",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "griswolds-heart",
+      "type": "item",
+      "title": "그리스월드의 심장 (Griswold's Heart)",
+      "nameEn": "Griswold's Heart",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "guardian-angel",
+      "type": "item",
+      "title": "수호 천사 (Guardian Angel)",
+      "nameEn": "Guardian Angel",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "immortal-kings-soul-cage",
+      "type": "item",
+      "title": "불멸왕의 영혼집 (Immortal King's Soul Cage)",
+      "nameEn": "Immortal King's Soul Cage",
+      "aliases": [
+        "IK 갑옷",
+        "불멸왕 갑옷"
+      ],
+      "tags": [
+        "세트",
+        "야만용사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "natalyas-shadow",
+      "type": "item",
+      "title": "나탈랴의 그림자 (Natalya's Shadow)",
+      "nameEn": "Natalya's Shadow",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ormus-robes",
+      "type": "item",
+      "title": "오르무스의 장포 (Ormus' Robes)",
+      "nameEn": "Ormus' Robes",
+      "aliases": [
+        "오르무스"
+      ],
+      "tags": [
+        "원소술사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "shaftstop",
+      "type": "item",
+      "title": "장대막이 (Shaftstop)",
+      "nameEn": "Shaftstop",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "skin-of-the-vipermagi",
+      "type": "item",
+      "title": "독사마술사의 가죽 (Skin of the Vipermagi)",
+      "nameEn": "Skin of the Vipermagi",
+      "aliases": [
+        "바이퍼",
+        "Vipermagi"
+      ],
+      "tags": [
+        "시전",
+        "국민템",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "skullders-ire",
+      "type": "item",
+      "title": "스쿨더의 분노 (Skullder's Ire)",
+      "nameEn": "Skullder's Ire",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "trang-ouls-scales",
+      "type": "item",
+      "title": "트래그울의 비늘 (Trang-Oul's Scales)",
+      "nameEn": "Trang-Oul's Scales",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tyraels-might",
+      "type": "item",
+      "title": "티리엘의 권능 (Tyrael's Might)",
+      "nameEn": "Tyrael's Might",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodfist",
+      "type": "item",
+      "title": "피주먹 (Bloodfist)",
+      "nameEn": "Bloodfist",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "chance-guards",
+      "type": "item",
+      "title": "행운의 장갑 (Chance Guards)",
+      "nameEn": "Chance Guards",
+      "aliases": [
+        "챈스가드",
+        "MF장갑"
+      ],
+      "tags": [
+        "MF",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "draculs-grasp",
+      "type": "item",
+      "title": "드라쿨의 손아귀 (Dracul's Grasp)",
+      "nameEn": "Dracul's Grasp",
+      "aliases": [
+        "드라큘"
+      ],
+      "tags": [
+        "밀리",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "frostburn",
+      "type": "item",
+      "title": "서리불꽃 (Frostburn)",
+      "nameEn": "Frostburn",
+      "aliases": [
+        "프로스트번"
+      ],
+      "tags": [
+        "마나",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "immortal-kings-forge",
+      "type": "item",
+      "title": "불멸왕의 용광로 (Immortal King's Forge)",
+      "nameEn": "Immortal King's Forge",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "laying-of-hands",
+      "type": "item",
+      "title": "안수 (Laying of Hands)",
+      "nameEn": "Laying of Hands",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "magefist",
+      "type": "item",
+      "title": "마수 (Magefist)",
+      "nameEn": "Magefist",
+      "aliases": [
+        "메이지피스트"
+      ],
+      "tags": [
+        "시전",
+        "초중반",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steelrend",
+      "type": "item",
+      "title": "강철찢개 (Steelrend)",
+      "nameEn": "Steelrend",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "trang-ouls-claws",
+      "type": "item",
+      "title": "트래그울의 발톱 (Trang-Oul's Claws)",
+      "nameEn": "Trang-Oul's Claws",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "immortal-kings-pillar",
+      "type": "item",
+      "title": "불멸왕의 기둥 (Immortal King's Pillar)",
+      "nameEn": "Immortal King's Pillar",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "natalyas-soul",
+      "type": "item",
+      "title": "나탈랴의 영혼 (Natalya's Soul)",
+      "nameEn": "Natalya's Soul",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sandstorm-trek",
+      "type": "item",
+      "title": "모래폭풍 여로 (Sandstorm Trek)",
+      "nameEn": "Sandstorm Trek",
+      "aliases": [
+        "샌드스톰",
+        "트렉"
+      ],
+      "tags": [
+        "밀리",
+        "저항",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "silkweave",
+      "type": "item",
+      "title": "비단매듭 (Silkweave)",
+      "nameEn": "Silkweave",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "waterwalk",
+      "type": "item",
+      "title": "물나그네 (Waterwalk)",
+      "nameEn": "Waterwalk",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arachnid-mesh",
+      "type": "item",
+      "title": "거미 그물띠 (Arachnid Mesh)",
+      "nameEn": "Arachnid Mesh",
+      "aliases": [
+        "아라크",
+        "거미벨트"
+      ],
+      "tags": [
+        "시전",
+        "국민템",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "goldwrap",
+      "type": "item",
+      "title": "금박 허리띠 (Goldwrap)",
+      "nameEn": "Goldwrap",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "immortal-kings-detail",
+      "type": "item",
+      "title": "불멸왕의 장식띠 (Immortal King's Detail)",
+      "nameEn": "Immortal King's Detail",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "nosferatus-coil",
+      "type": "item",
+      "title": "노스페라투의 고리 (Nosferatu's Coil)",
+      "nameEn": "Nosferatu's Coil",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "razortail",
+      "type": "item",
+      "title": "서슬꼬리 (Razortail)",
+      "nameEn": "Razortail",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "string-of-ears",
+      "type": "item",
+      "title": "귀 꿰미 (String of Ears)",
+      "nameEn": "String of Ears",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "trang-ouls-girth",
+      "type": "item",
+      "title": "트래그울의 끈 (Trang-Oul's Girth)",
+      "nameEn": "Trang-Oul's Girth",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "griswolds-honor",
+      "type": "item",
+      "title": "그리스월드의 명예 (Griswold's Honor)",
+      "nameEn": "Griswold's Honor",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "herald-of-zakarum",
+      "type": "item",
+      "title": "자카룸의 전령 (Herald of Zakarum)",
+      "nameEn": "Herald of Zakarum",
+      "aliases": [
+        "호즈",
+        "HoZ"
+      ],
+      "tags": [
+        "성기사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "homunculus",
+      "type": "item",
+      "title": "호문쿨루스 (Homunculus)",
+      "nameEn": "Homunculus",
+      "aliases": [
+        "호문"
+      ],
+      "tags": [
+        "강령술사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lidless-wall",
+      "type": "item",
+      "title": "각성의 벽 (Lidless Wall)",
+      "nameEn": "Lidless Wall",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormshield",
+      "type": "item",
+      "title": "폭풍막이 (Stormshield)",
+      "nameEn": "Stormshield",
+      "aliases": [
+        "스톰쉴드",
+        "모나크 방패"
+      ],
+      "tags": [
+        "탱킹",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "trang-ouls-wing",
+      "type": "item",
+      "title": "트래그울의 날개 (Trang-Oul's Wing)",
+      "nameEn": "Trang-Oul's Wing",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "highlords-wrath",
+      "type": "item",
+      "title": "대군주의 진노 (Highlord's Wrath)",
+      "nameEn": "Highlord's Wrath",
+      "aliases": [
+        "하이로드",
+        "HLW"
+      ],
+      "tags": [
+        "밀리",
+        "IAS",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "maras-kaleidoscope",
+      "type": "item",
+      "title": "마라의 만화경 (Mara's Kaleidoscope)",
+      "nameEn": "Mara's Kaleidoscope",
+      "aliases": [
+        "마라",
+        "마라스"
+      ],
+      "tags": [
+        "국민템",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "metalgrid",
+      "type": "item",
+      "title": "금속 격자 (Metalgrid)",
+      "nameEn": "Metalgrid",
+      "aliases": [],
+      "tags": [
+        "용병",
+        "골렘",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tal-rashas-adjudication",
+      "type": "item",
+      "title": "탈 라샤의 선고 (Tal Rasha's Adjudication)",
+      "nameEn": "Tal Rasha's Adjudication",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "dwarf-star",
+      "type": "item",
+      "title": "왜성 (Dwarf Star)",
+      "nameEn": "Dwarf Star",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "nagelring",
+      "type": "item",
+      "title": "나겔링 반지 (Nagelring)",
+      "nameEn": "Nagelring",
+      "aliases": [
+        "나겔"
+      ],
+      "tags": [
+        "MF",
+        "초반",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "natures-peace",
+      "type": "item",
+      "title": "자연의 평화 (Nature's Peace)",
+      "nameEn": "Nature's Peace",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "raven-frost",
+      "type": "item",
+      "title": "칠흑 서리 (Raven Frost)",
+      "nameEn": "Raven Frost",
+      "aliases": [
+        "레이븐",
+        "동결방지"
+      ],
+      "tags": [
+        "밀리",
+        "동결방지",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "azurewrath",
+      "type": "item",
+      "title": "푸른 서슬 (Azurewrath)",
+      "nameEn": "Azurewrath",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "boneshade",
+      "type": "item",
+      "title": "뼈그늘 (Boneshade)",
+      "nameEn": "Boneshade",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "buriza-do-kyanon",
+      "type": "item",
+      "title": "눈보라 포 (Buriza-Do Kyanon)",
+      "nameEn": "Buriza-Do Kyanon",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "immortal-kings-stone-crusher",
+      "type": "item",
+      "title": "불멸왕의 파석추 (Immortal King's Stone Crusher)",
+      "nameEn": "Immortal King's Stone Crusher",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lightsabre",
+      "type": "item",
+      "title": "라이트세이버 (Lightsabre)",
+      "nameEn": "Lightsabre",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "natalyas-mark",
+      "type": "item",
+      "title": "나탈랴의 표식 (Natalya's Mark)",
+      "nameEn": "Natalya's Mark",
+      "aliases": [],
+      "tags": [
+        "세트",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ribcracker",
+      "type": "item",
+      "title": "늑골분쇄기 (Ribcracker)",
+      "nameEn": "Ribcracker",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tal-rashas-lidless-eye",
+      "type": "item",
+      "title": "탈 라샤의 잠들지 않는 눈 (Tal Rasha's Lidless Eye)",
+      "nameEn": "Tal Rasha's Lidless Eye",
+      "aliases": [
+        "탈라샤 오브",
+        "탈셋 오브"
+      ],
+      "tags": [
+        "세트",
+        "원소술사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-oculus",
+      "type": "item",
+      "title": "망울 (The Oculus)",
+      "nameEn": "The Oculus",
+      "aliases": [
+        "오큘",
+        "오브"
+      ],
+      "tags": [
+        "원소술사",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-reapers-toll",
+      "type": "item",
+      "title": "사신의 종소리 (The Reaper's Toll)",
+      "nameEn": "The Reaper's Toll",
+      "aliases": [
+        "리퍼",
+        "사신의종"
+      ],
+      "tags": [
+        "용병",
+        "폴암",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "thunderstroke",
+      "type": "item",
+      "title": "천둥일격 (Thunderstroke)",
+      "nameEn": "Thunderstroke",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "titans-revenge",
+      "type": "item",
+      "title": "거인의 복수 (Titan's Revenge)",
+      "nameEn": "Titan's Revenge",
+      "aliases": [
+        "타이탄"
+      ],
+      "tags": [
+        "아마존",
+        "자벨린",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "windforce",
+      "type": "item",
+      "title": "바람살 (Windforce)",
+      "nameEn": "Windforce",
+      "aliases": [
+        "윈드포스",
+        "WF"
+      ],
+      "tags": [
+        "활",
+        "아마존",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wizardspike",
+      "type": "item",
+      "title": "마법사의 쐐기검 (Wizardspike)",
+      "nameEn": "Wizardspike",
+      "aliases": [
+        "위즈스파이크"
+      ],
+      "tags": [
+        "시전",
+        "저항",
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "annihilus",
+      "type": "item",
+      "title": "어나이얼러스 (Annihilus)",
+      "nameEn": "Annihilus",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gheeds-fortune",
+      "type": "item",
+      "title": "기드의 행운 (Gheed's Fortune)",
+      "nameEn": "Gheed's Fortune",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellfire-torch",
+      "type": "item",
+      "title": "지옥불 횃불 (Hellfire Torch)",
+      "nameEn": "Hellfire Torch",
+      "aliases": [],
+      "tags": [
+        "인기",
+        "인기"
+      ],
+      "popular": true,
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "aldurs-stony-gaze",
+      "type": "item",
+      "title": "알두르의 냉랭한 눈길 (Aldur's Stony Gaze)",
+      "nameEn": "Aldur's Stony Gaze",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arcannas-head",
+      "type": "item",
+      "title": "아르카나의 머리 (Arcanna's Head)",
+      "nameEn": "Arcanna's Head",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "berserkers-headgear",
+      "type": "item",
+      "title": "광전사의 머리 방어구 (Berserker's Headgear)",
+      "nameEn": "Berserker's Headgear",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blackhorns-face",
+      "type": "item",
+      "title": "블랙혼의 얼굴 (Blackhorn's Face)",
+      "nameEn": "Blackhorn's Face",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cathans-visage",
+      "type": "item",
+      "title": "카탄의 얼굴 (Cathan's Visage)",
+      "nameEn": "Cathan's Visage",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cerebus",
+      "type": "item",
+      "title": "세레부스의 이빨 (Cerebus' Bite)",
+      "nameEn": "Cerebus",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "coif-of-glory",
+      "type": "item",
+      "title": "영예의 두건모 (Coif of Glory)",
+      "nameEn": "Coif of Glory",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cow-kings-horns",
+      "type": "item",
+      "title": "젖소 왕의 뿔 (Cow King's Horns)",
+      "nameEn": "Cow King's Horns",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crown-of-thieves",
+      "type": "item",
+      "title": "도둑의 왕관 (Crown of Thieves)",
+      "nameEn": "Crown of Thieves",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "darksight-helm",
+      "type": "item",
+      "title": "어둑눈 투구 (Darksight Helm)",
+      "nameEn": "Darksight Helm",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "demonhorns-edge",
+      "type": "item",
+      "title": "악마뿔의 날 (Demonhorn's Edge)",
+      "nameEn": "Demonhorn's Edge",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "duskdeep",
+      "type": "item",
+      "title": "황혼심연 (Duskdeep)",
+      "nameEn": "Duskdeep",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "giantskull",
+      "type": "item",
+      "title": "거인 두개골 (Giant Skull)",
+      "nameEn": "Giantskull",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "halaberds-reign",
+      "type": "item",
+      "title": "할라버드의 통치 (Halaberd's Reign)",
+      "nameEn": "Halaberd's Reign",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horazons-countenance",
+      "type": "item",
+      "title": "호라존의 표정 (Horazon's Countenance)",
+      "nameEn": "Horazon's Countenance",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "howltusk",
+      "type": "item",
+      "title": "울부짖는 엄니 (Howltusk)",
+      "nameEn": "Howltusk",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hwanins-splendor",
+      "type": "item",
+      "title": "환인의 광채 (Hwanin's Splendor)",
+      "nameEn": "Hwanin's Splendor",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "infernal-cranium",
+      "type": "item",
+      "title": "지옥불 두개골 (Infernal Cranium)",
+      "nameEn": "Infernal Cranium",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "irathas-coil",
+      "type": "item",
+      "title": "이라타의 고리 (Iratha's Coil)",
+      "nameEn": "Iratha's Coil",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "isenharts-horns",
+      "type": "item",
+      "title": "아이젠하트의 뿔 (Isenhart's Horns)",
+      "nameEn": "Isenhart's Horns",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "kiras-guardian",
+      "type": "item",
+      "title": "키라의 수호자 (Kira's Guardian)",
+      "nameEn": "Kira's Guardian",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mavinas-true-sight",
+      "type": "item",
+      "title": "마비나의 진실의 눈 (M'avina's True Sight)",
+      "nameEn": "M'avina's True Sight",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mcauleys-paragon",
+      "type": "item",
+      "title": "샌더의 귀감 (Sander's Paragon)",
+      "nameEn": "McAuley's Paragon",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "milabregas-diadem",
+      "type": "item",
+      "title": "밀라브레가의 머리관 (Milabrega's Diadem)",
+      "nameEn": "Milabrega's Diadem",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "najs-circlet",
+      "type": "item",
+      "title": "나즈의 띠관 (Naj's Circlet)",
+      "nameEn": "Naj's Circlet",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ondals-almighty",
+      "type": "item",
+      "title": "온달의 사랑 (Ondal's Almighty)",
+      "nameEn": "Ondal's Almighty",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "peasent-crown",
+      "type": "item",
+      "title": "평민의 왕관 (Peasant Crown)",
+      "nameEn": "Peasent Crown",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ravenlore",
+      "type": "item",
+      "title": "까마귀전승 (Ravenlore)",
+      "nameEn": "Ravenlore",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rockstopper",
+      "type": "item",
+      "title": "바위막이 (Rockstopper)",
+      "nameEn": "Rockstopper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sazabis-mental-sheath",
+      "type": "item",
+      "title": "사자비의 정신 보호구 (Sazabi's Mental Sheath)",
+      "nameEn": "Sazabi's Mental Sheath",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sigons-visor",
+      "type": "item",
+      "title": "시곤의 챙 (Sigon's Visor)",
+      "nameEn": "Sigon's Visor",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spiritkeeper",
+      "type": "item",
+      "title": "영혼 수호자 (Spirit Keeper)",
+      "nameEn": "Spiritkeeper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stealskull",
+      "type": "item",
+      "title": "두개골 도둑 (Stealskull)",
+      "nameEn": "Stealskull",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steelshade",
+      "type": "item",
+      "title": "강철 그늘 (Steel Shade)",
+      "nameEn": "Steelshade",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tancreds-skull",
+      "type": "item",
+      "title": "탄크레드의 두개골 (Tancred's Skull)",
+      "nameEn": "Tancred's Skull",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tarnhelm",
+      "type": "item",
+      "title": "타른헬름 (Tarnhelm)",
+      "nameEn": "Tarnhelm",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-face-of-horror",
+      "type": "item",
+      "title": "섬뜩한 얼굴 (The Face of Horror)",
+      "nameEn": "The Face of Horror",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "undead-crown",
+      "type": "item",
+      "title": "언데드 왕관 (Undead Crown)",
+      "nameEn": "Undead Crown",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "unique-warlock-helm",
+      "type": "item",
+      "title": "어둑눈 투구 (Darksight Helm)",
+      "nameEn": "Unique Warlock Helm",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "valkiry-wing",
+      "type": "item",
+      "title": "발키리 날개 (Valkyrie Wing)",
+      "nameEn": "Valkiry Wing",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "vampiregaze",
+      "type": "item",
+      "title": "흡혈귀의 눈길 (Vampire Gaze)",
+      "nameEn": "Vampiregaze",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "veil-of-steel",
+      "type": "item",
+      "title": "강철의 베일 (Veil of Steel)",
+      "nameEn": "Veil of Steel",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "war-bonnet",
+      "type": "item",
+      "title": "비긴의 모자 (Biggin's Bonnet)",
+      "nameEn": "War Bonnet",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wolfhowl",
+      "type": "item",
+      "title": "울부짖는 늑대 (Wolfhowl)",
+      "nameEn": "Wolfhowl",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wormskull",
+      "type": "item",
+      "title": "벌레두개골 (Wormskull)",
+      "nameEn": "Wormskull",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "aldurs-deception",
+      "type": "item",
+      "title": "알두르의 기만 (Aldur's Deception)",
+      "nameEn": "Aldur's Deception",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "angelic-mantle",
+      "type": "item",
+      "title": "천사의 어깨걸이 (Angelic Mantle)",
+      "nameEn": "Angelic Mantle",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arcannas-flesh",
+      "type": "item",
+      "title": "아르카나의 살점 (Arcanna's Flesh)",
+      "nameEn": "Arcanna's Flesh",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arctic-furs",
+      "type": "item",
+      "title": "극지 모피 (Arctic Furs)",
+      "nameEn": "Arctic Furs",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arkaines-valor",
+      "type": "item",
+      "title": "아르케인의 용맹 (Arkaine's Valor)",
+      "nameEn": "Arkaine's Valor",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "atmas-wail",
+      "type": "item",
+      "title": "아트마의 통곡 (Atma's Wail)",
+      "nameEn": "Atma's Wail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "banes-wraithskin",
+      "type": "item",
+      "title": "재앙의 망령껍질 (Bane's Wraithskin)",
+      "nameEn": "Bane's Wraithskin",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "berserkers-hauberk",
+      "type": "item",
+      "title": "광전사의 흉갑 (Berserker's Hauberk)",
+      "nameEn": "Berserker's Hauberk",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "black-hades",
+      "type": "item",
+      "title": "검은 하데스 (Black Hades)",
+      "nameEn": "Black Hades",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blinkbats-form",
+      "type": "item",
+      "title": "점멸박쥐의 형상 (Blinkbat's Form)",
+      "nameEn": "Blinkbats Form",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "boneflesh",
+      "type": "item",
+      "title": "뼈살점 (Boneflesh)",
+      "nameEn": "Boneflesh",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cathans-mesh",
+      "type": "item",
+      "title": "카탄의 그물망 (Cathan's Mesh)",
+      "nameEn": "Cathan's Mesh",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "corpsemourn",
+      "type": "item",
+      "title": "망자의 애도 (Corpsemourn)",
+      "nameEn": "Corpsemourn",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cow-kings-hide",
+      "type": "item",
+      "title": "젖소 왕의 날가죽 (Cow King's Hide)",
+      "nameEn": "Cow King's Hide",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crow-caw",
+      "type": "item",
+      "title": "까마귀 울음 (Crow Caw)",
+      "nameEn": "Crow Caw",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "darkglow",
+      "type": "item",
+      "title": "어둠빛 (Darkglow)",
+      "nameEn": "Darkglow",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "goldskin",
+      "type": "item",
+      "title": "황금 가죽 (Goldskin)",
+      "nameEn": "Goldskin",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "greyform",
+      "type": "item",
+      "title": "회색 형체 (Greyform)",
+      "nameEn": "Greyform",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "haemosus-adament",
+      "type": "item",
+      "title": "해모수의 견고 (Haemosu's Adamant)",
+      "nameEn": "Haemosu's Adament",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hawkmail",
+      "type": "item",
+      "title": "매 사슬갑옷 (Hawkmail)",
+      "nameEn": "Hawkmail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "heavenly-garb",
+      "type": "item",
+      "title": "천상의 의복 (Heavenly Garb)",
+      "nameEn": "Heavenly Garb",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horazons-dominion",
+      "type": "item",
+      "title": "호라존의 지배 (Horazon's Dominion)",
+      "nameEn": "Horazon's Dominion",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hwanins-refuge",
+      "type": "item",
+      "title": "환인의 피난처 (Hwanin's Refuge)",
+      "nameEn": "Hwanin's Refuge",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "iceblink",
+      "type": "item",
+      "title": "얼음빛 (Iceblink)",
+      "nameEn": "Iceblink",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ironpelt",
+      "type": "item",
+      "title": "무쇠 털가죽 (Iron Pelt)",
+      "nameEn": "Ironpelt",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "isenharts-case",
+      "type": "item",
+      "title": "아이젠하트의 통 (Isenhart's Case)",
+      "nameEn": "Isenhart's Case",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "leviathan",
+      "type": "item",
+      "title": "거대괴수 (Leviathan)",
+      "nameEn": "Leviathan",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mavinas-embrace",
+      "type": "item",
+      "title": "마비나의 포옹 (M'avina's Embrace)",
+      "nameEn": "M'avina's Embrace",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "milabregas-robe",
+      "type": "item",
+      "title": "밀라브레가의 장포 (Milabrega's Robe)",
+      "nameEn": "Milabrega's Robe",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "najs-light-plate",
+      "type": "item",
+      "title": "나즈의 경판갑 (Naj's Light Plate)",
+      "nameEn": "Naj's Light Plate",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "que-hegans-wisdon",
+      "type": "item",
+      "title": "쿠에 히간의 지혜 (Que-Hegan's Wisdom)",
+      "nameEn": "Que-Hegan's Wisdon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rattlecage",
+      "type": "item",
+      "title": "성가신 철창 (Rattlecage)",
+      "nameEn": "Rattlecage",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rockfleece",
+      "type": "item",
+      "title": "바위털가죽 (Rockfleece)",
+      "nameEn": "Rockfleece",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sazabis-ghost-liberator",
+      "type": "item",
+      "title": "사자비의 유령 해방자 (Sazabi's Ghost Liberator)",
+      "nameEn": "Sazabi's Ghost Liberator",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sigons-shelter",
+      "type": "item",
+      "title": "시곤의 안식처 (Sigon's Shelter)",
+      "nameEn": "Sigon's Shelter",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "skin-of-the-flayerd-one",
+      "type": "item",
+      "title": "벗겨진 자의 가죽 (Skin of the Flayed One)",
+      "nameEn": "Skin of the Flayerd One",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sparking-mail",
+      "type": "item",
+      "title": "불꽃 튀는 사슬 갑옷 (Sparking Mail)",
+      "nameEn": "Sparking Mail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spiritforge",
+      "type": "item",
+      "title": "영혼의 용광로 (Spirit Forge)",
+      "nameEn": "Spiritforge",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spiritual-custodian",
+      "type": "item",
+      "title": "어둠의 추종자 (Dark Adherent)",
+      "nameEn": "Spiritual Custodian",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steel-carapice",
+      "type": "item",
+      "title": "강철 갑피 (Steel Carapace)",
+      "nameEn": "Steel Carapice",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tal-rashas-howling-wind",
+      "type": "item",
+      "title": "탈 라샤의 보호 (Tal Rasha's Guardianship)",
+      "nameEn": "Tal Rasha's Howling Wind",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tancreds-spine",
+      "type": "item",
+      "title": "탄크레드의 가시 (Tancred's Spine)",
+      "nameEn": "Tancred's Spine",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "templars-might",
+      "type": "item",
+      "title": "기사단의 위세 (Templar's Might)",
+      "nameEn": "Templar's Might",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-centurion",
+      "type": "item",
+      "title": "백인대장 (The Centurion)",
+      "nameEn": "The Centurion",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-gladiators-bane",
+      "type": "item",
+      "title": "검투사의 재앙 (The Gladiator's Bane)",
+      "nameEn": "The Gladiator's Bane",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-spirit-shroud",
+      "type": "item",
+      "title": "혼령 장막 (The Spirit Shroud)",
+      "nameEn": "The Spirit Shroud",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "toothrow",
+      "type": "item",
+      "title": "강철니 (Toothrow)",
+      "nameEn": "Toothrow",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "twitchthroe",
+      "type": "item",
+      "title": "뒤틀린 단말마 (Twitchthroe)",
+      "nameEn": "Twitchthroe",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "venomsward",
+      "type": "item",
+      "title": "맹독 호신부 (Venom Ward)",
+      "nameEn": "Venomsward",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "victors-silk",
+      "type": "item",
+      "title": "승자의 비단 (Silks of the Victor)",
+      "nameEn": "Victors Silk",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "vidalas-ambush",
+      "type": "item",
+      "title": "비달라의 매복 (Vidala's Ambush)",
+      "nameEn": "Vidala's Ambush",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arctic-mitts",
+      "type": "item",
+      "title": "극지 장갑 (Arctic Mitts)",
+      "nameEn": "Arctic Mitts",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cleglaws-pincers",
+      "type": "item",
+      "title": "클리글로의 집게 (Cleglaw's Pincers)",
+      "nameEn": "Cleglaw's Pincers",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deaths-hand",
+      "type": "item",
+      "title": "죽음의 손 (Death's Hand)",
+      "nameEn": "Death's Hand",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ghoulhide",
+      "type": "item",
+      "title": "구울 가죽 (Ghoulhide)",
+      "nameEn": "Ghoulhide",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gravepalm",
+      "type": "item",
+      "title": "무덤손바닥 (Gravepalm)",
+      "nameEn": "Gravepalm",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellmouth",
+      "type": "item",
+      "title": "지옥어귀 (Hellmouth)",
+      "nameEn": "Hellmouth",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horazons-hold",
+      "type": "item",
+      "title": "호라존의 장악 (Horazon's Hold)",
+      "nameEn": "Horazon's Hold",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "irathas-cuff",
+      "type": "item",
+      "title": "이라타의 소매 장식 (Iratha's Cuff)",
+      "nameEn": "Iratha's Cuff",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lavagout",
+      "type": "item",
+      "title": "용암 불똥 (Lava Gout)",
+      "nameEn": "Lavagout",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mavinas-icy-clutch",
+      "type": "item",
+      "title": "마비나의 얼음 같은 손길 (M'avina's Icy Clutch)",
+      "nameEn": "M'avina's Icy Clutch",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "magnus-skin",
+      "type": "item",
+      "title": "마그누스의 가죽 (Magnus' Skin)",
+      "nameEn": "Magnus' Skin",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mcauleys-taboo",
+      "type": "item",
+      "title": "매컬리의 금기 (McAuley's Taboo)",
+      "nameEn": "McAuley's Taboo",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sigons-gage",
+      "type": "item",
+      "title": "시곤의 전투 장갑 (Sigon's Gage)",
+      "nameEn": "Sigon's Gage",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "souldrain",
+      "type": "item",
+      "title": "영혼 흡수자 (Soul Drainer)",
+      "nameEn": "Souldrain",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-hand-of-broc",
+      "type": "item",
+      "title": "브록의 손 (The Hand of Broc)",
+      "nameEn": "The Hand of Broc",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "venom-grip",
+      "type": "item",
+      "title": "맹독 손아귀 (Venom Grip)",
+      "nameEn": "Venom Grip",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "aldurs-advance",
+      "type": "item",
+      "title": "알두르의 진보 (Aldur's Advance)",
+      "nameEn": "Aldur's Advance",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cow-kings-hoofs",
+      "type": "item",
+      "title": "젖소 왕의 발굽 (Cow King's Hooves)",
+      "nameEn": "Cow King's Hoofs",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "goblin-toe",
+      "type": "item",
+      "title": "고블린 발가락 (Goblin Toe)",
+      "nameEn": "Goblin Toe",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gorefoot",
+      "type": "item",
+      "title": "핏덩이발 (Gorefoot)",
+      "nameEn": "Gorefoot",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gorerider",
+      "type": "item",
+      "title": "선혈 기수 (Gore Rider)",
+      "nameEn": "Gorerider",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horazons-legacy",
+      "type": "item",
+      "title": "호라존의 유산 (Horazon's Legacy)",
+      "nameEn": "Horazon's Legacy",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hotspur",
+      "type": "item",
+      "title": "다혈질 (Hotspur)",
+      "nameEn": "Hotspur",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hsarus-iron-heel",
+      "type": "item",
+      "title": "흐사루스의 무쇠 발꿈치 (Hsarus' Iron Heel)",
+      "nameEn": "Hsarus' Iron Heel",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "infernostride",
+      "type": "item",
+      "title": "지옥불걸음 (Infernostride)",
+      "nameEn": "Infernostride",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "marrowwalk",
+      "type": "item",
+      "title": "골수걸음 (Marrowwalk)",
+      "nameEn": "Marrowwalk",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mcauleys-riprap",
+      "type": "item",
+      "title": "매컬리의 기반 (McAuley's Basis)",
+      "nameEn": "McAuley's Riprap",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rite-of-passage",
+      "type": "item",
+      "title": "통과의례 (Rite of Passage)",
+      "nameEn": "Rite of Passage",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "shadowdancer",
+      "type": "item",
+      "title": "그림자 춤꾼 (Shadow Dancer)",
+      "nameEn": "Shadowdancer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sigons-sabot",
+      "type": "item",
+      "title": "시곤의 나막신 (Sigon's Sabot)",
+      "nameEn": "Sigon's Sabot",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tancreds-hobnails",
+      "type": "item",
+      "title": "탄크레드의 구두징 (Tancred's Hobnails)",
+      "nameEn": "Tancred's Hobnails",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tearhaunch",
+      "type": "item",
+      "title": "둔부찢개 (Tearhaunch)",
+      "nameEn": "Tearhaunch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "treads-of-cthon",
+      "type": "item",
+      "title": "크톤의 발 보호대 (Treads of Cthon)",
+      "nameEn": "Treads of Cthon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "vidalas-fetlock",
+      "type": "item",
+      "title": "비달라의 구절 (Vidala's Fetlock)",
+      "nameEn": "Vidala's Fetlock",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wartraveler",
+      "type": "item",
+      "title": "전쟁 여행자 (War Traveler)",
+      "nameEn": "Wartraveler",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wraithstep",
+      "type": "item",
+      "title": "망령걸음 (Wraithstep)",
+      "nameEn": "Wraithstep",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arctic-binding",
+      "type": "item",
+      "title": "극지 허리띠 (Arctic Binding)",
+      "nameEn": "Arctic Binding",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "banes-authority",
+      "type": "item",
+      "title": "재앙의 권위 (Bane's Authority)",
+      "nameEn": "Bane's Authority",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bladebuckle",
+      "type": "item",
+      "title": "칼날 죔쇠 (Bladebuckle)",
+      "nameEn": "Bladebuckle",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "credendum",
+      "type": "item",
+      "title": "신조 (Credendum)",
+      "nameEn": "Credendum",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deaths-guard",
+      "type": "item",
+      "title": "죽음의 경비 (Death's Guard)",
+      "nameEn": "Death's Guard",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gheeds-wager",
+      "type": "item",
+      "title": "기드의 행운 (Gheed's Fortune)",
+      "nameEn": "Gheed's Wager",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gloomstrap",
+      "type": "item",
+      "title": "어스름의 덫 (Gloom's Trap)",
+      "nameEn": "Gloomstrap",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hsarus-iron-stay",
+      "type": "item",
+      "title": "흐사루스의 무쇠 고정대 (Hsarus' Iron Stay)",
+      "nameEn": "Hsarus' Iron Stay",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hwanins-seal",
+      "type": "item",
+      "title": "환인의 축복 (Hwanin's Blessing)",
+      "nameEn": "Hwanin's Seal",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "infernal-sign",
+      "type": "item",
+      "title": "지옥불 징조 (Infernal Sign)",
+      "nameEn": "Infernal Sign",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "irathas-cord",
+      "type": "item",
+      "title": "이라타의 노끈 (Iratha's Cord)",
+      "nameEn": "Iratha's Cord",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lenyms-cord",
+      "type": "item",
+      "title": "레니모 (Lenymo)",
+      "nameEn": "Lenyms Cord",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mavinas-tenet",
+      "type": "item",
+      "title": "마비나의 신조 (M'avina's Tenet)",
+      "nameEn": "M'avina's Tenet",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "nightsmoke",
+      "type": "item",
+      "title": "밤연기 (Nightsmoke)",
+      "nameEn": "Nightsmoke",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sigons-wrap",
+      "type": "item",
+      "title": "시곤의 싸개 (Sigon's Wrap)",
+      "nameEn": "Sigon's Wrap",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "snakecord",
+      "type": "item",
+      "title": "뱀노끈 (Snakecord)",
+      "nameEn": "Snakecord",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "snowclash",
+      "type": "item",
+      "title": "눈싸움 (Snowclash)",
+      "nameEn": "Snowclash",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tal-rashas-fire-spun-cloth",
+      "type": "item",
+      "title": "탈 라샤의 고운 띠 (Tal Rasha's Fine-Spun Cloth)",
+      "nameEn": "Tal Rasha's Fire-Spun Cloth",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "thudergods-vigor",
+      "type": "item",
+      "title": "천둥신의 박력 (Thundergod's Vigor)",
+      "nameEn": "Thudergod's Vigor",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "verdugos-hearty-cord",
+      "type": "item",
+      "title": "베르둔고의 튼튼한 노끈 (Verdungo's Hearty Cord)",
+      "nameEn": "Verdugo's Hearty Cord",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wilhelms-pride",
+      "type": "item",
+      "title": "빌헬름의 자부심 (Wilhelm's Pride)",
+      "nameEn": "Wilhelm's Pride",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "alma-negra",
+      "type": "item",
+      "title": "알마 네그라 (Alma Negra)",
+      "nameEn": "Alma Negra",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blackoak-shield",
+      "type": "item",
+      "title": "검은참나무 방패 (Blackoak Shield)",
+      "nameEn": "Blackoak Shield",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "boneflame",
+      "type": "item",
+      "title": "뼈불길 (Boneflame)",
+      "nameEn": "Boneflame",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bverrit-keep",
+      "type": "item",
+      "title": "브베리트 성채 (Bverrit Keep)",
+      "nameEn": "Bverrit Keep",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "civerbs-ward",
+      "type": "item",
+      "title": "시버브의 수호물 (Civerb's Ward)",
+      "nameEn": "Civerb's Ward",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cleglaws-claw",
+      "type": "item",
+      "title": "클리글로의 발톱 (Cleglaw's Claw)",
+      "nameEn": "Cleglaw's Claw",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "darkforge-spawn",
+      "type": "item",
+      "title": "어둠의 종자 (Darkforce Spawn)",
+      "nameEn": "Darkforge Spawn",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "dragonscale",
+      "type": "item",
+      "title": "용비늘 (Dragonscale)",
+      "nameEn": "Dragonscale",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "headhunters-glory",
+      "type": "item",
+      "title": "머리 사냥꾼의 영예 (Head Hunter's Glory)",
+      "nameEn": "Headhunter's Glory",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "heavens-taebaek",
+      "type": "item",
+      "title": "태백의 영예 (Taebaek's Glory)",
+      "nameEn": "Heaven's Taebaek",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hsarus-iron-fist",
+      "type": "item",
+      "title": "흐사루스의 무쇠 주먹 (Hsarus' Iron Fist)",
+      "nameEn": "Hsarus' Iron Fist",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "isenharts-parry",
+      "type": "item",
+      "title": "아이젠하트의 회피 (Isenhart's Parry)",
+      "nameEn": "Isenhart's Parry",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "kerkes-sanctuary",
+      "type": "item",
+      "title": "게르케의 성역 (Gerke's Sanctuary)",
+      "nameEn": "Kerke's Sanctuary",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lance-guard",
+      "type": "item",
+      "title": "기병창 보호구 (Lance Guard)",
+      "nameEn": "Lance Guard",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "medusas-gaze",
+      "type": "item",
+      "title": "메두사의 눈길 (Medusa's Gaze)",
+      "nameEn": "Medusa's Gaze",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "milabregas-orb",
+      "type": "item",
+      "title": "밀라브레가의 보주 (Milabrega's Orb)",
+      "nameEn": "Milabrega's Orb",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mosers-blessed-circle",
+      "type": "item",
+      "title": "모저의 축복받은 고리 (Moser's Blessed Circle)",
+      "nameEn": "Mosers Blessed Circle",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "pelta-lunata",
+      "type": "item",
+      "title": "펠타 루나타 (Pelta Lunata)",
+      "nameEn": "Pelta Lunata",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "radimants-sphere",
+      "type": "item",
+      "title": "라다먼트의 명주 (Radament's Sphere)",
+      "nameEn": "Radimant's Sphere",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sigons-guard",
+      "type": "item",
+      "title": "시곤의 보호구 (Sigon's Guard)",
+      "nameEn": "Sigon's Guard",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spike-thorn",
+      "type": "item",
+      "title": "쐐기 가시 (Spike Thorn)",
+      "nameEn": "Spike Thorn",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spirit-ward",
+      "type": "item",
+      "title": "혼령 호신부 (Spirit Ward)",
+      "nameEn": "Spirit Ward",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steelclash",
+      "type": "item",
+      "title": "강철격돌 (Steelclash)",
+      "nameEn": "Steelclash",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormchaser",
+      "type": "item",
+      "title": "폭풍추격자 (Stormchaser)",
+      "nameEn": "Stormchaser",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormguild",
+      "type": "item",
+      "title": "폭풍길드 (Stormguild)",
+      "nameEn": "Stormguild",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "swordback-hold",
+      "type": "item",
+      "title": "검등 잡이 (Swordback Hold)",
+      "nameEn": "Swordback Hold",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-ward",
+      "type": "item",
+      "title": "호신부 (The Ward)",
+      "nameEn": "The Ward",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tiamats-rebuke",
+      "type": "item",
+      "title": "티아마트의 질책 (Tiamat's Rebuke)",
+      "nameEn": "Tiamat's Rebuke",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "umbral-disk",
+      "type": "item",
+      "title": "그림자 원반 (Umbral Disk)",
+      "nameEn": "Umbral Disk",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "visceratuant",
+      "type": "item",
+      "title": "적출자 (Visceratuant)",
+      "nameEn": "Visceratuant",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wall-of-the-eyeless",
+      "type": "item",
+      "title": "눈 없는 자의 벽 (Wall of the Eyeless)",
+      "nameEn": "Wall of the Eyeless",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wihtstans-guard",
+      "type": "item",
+      "title": "위트스탄의 보호구 (Whitstan's Guard)",
+      "nameEn": "Wihtstan's Guard",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "amulet-of-the-viper",
+      "type": "item",
+      "title": "독사의 목걸이 (Amulet of the Viper)",
+      "nameEn": "Amulet of the Viper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "angelic-wings",
+      "type": "item",
+      "title": "천사의 날개 (Angelic Wings)",
+      "nameEn": "Angelic Wings",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arcannas-sign",
+      "type": "item",
+      "title": "아르카나의 징조 (Arcanna's Sign)",
+      "nameEn": "Arcanna's Sign",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "atmas-scarab",
+      "type": "item",
+      "title": "아트마의 스카라베 (Atma's Scarab)",
+      "nameEn": "Atma's Scarab",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cathans-sigil",
+      "type": "item",
+      "title": "카탄의 인장 (Cathan's Sigil)",
+      "nameEn": "Cathan's Sigil",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "civerbs-icon",
+      "type": "item",
+      "title": "시버브의 우상 (Civerb's Icon)",
+      "nameEn": "Civerb's Icon",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crescent-moon",
+      "type": "item",
+      "title": "초승달 (Crescent Moon)",
+      "nameEn": "Crescent Moon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "entropy-locket",
+      "type": "item",
+      "title": "엔트로피 로켓 (Entropy Locket)",
+      "nameEn": "Entropy Locket",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "irathas-collar",
+      "type": "item",
+      "title": "이라타의 목깃 (Iratha's Collar)",
+      "nameEn": "Iratha's Collar",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "nokozan-relic",
+      "type": "item",
+      "title": "노코잔 유물 (Nokozan Relic)",
+      "nameEn": "Nokozan Relic",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "saracens-chance",
+      "type": "item",
+      "title": "사라센의 기회 (Saracen's Chance)",
+      "nameEn": "Saracen's Chance",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "seraphs-hymn",
+      "type": "item",
+      "title": "천사의 찬송가 (Seraph's Hymn)",
+      "nameEn": "Seraph's Hymn",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tancreds-weird",
+      "type": "item",
+      "title": "탄크레드의 기묘 (Tancred's Weird)",
+      "nameEn": "Tancred's Weird",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "telling-of-beads",
+      "type": "item",
+      "title": "구슬 묵주 (Telling of Beads)",
+      "nameEn": "Telling of Beads",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-cats-eye",
+      "type": "item",
+      "title": "고양이 눈 (The Cat's Eye)",
+      "nameEn": "The Cat's Eye",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-eye-of-etlich",
+      "type": "item",
+      "title": "에틀리크의 눈 (The Eye of Etlich)",
+      "nameEn": "The Eye of Etlich",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-mahim-oak-curio",
+      "type": "item",
+      "title": "마힘오크 수집품 (The Mahim-Oak Curio)",
+      "nameEn": "The Mahim-Oak Curio",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-rising-sun",
+      "type": "item",
+      "title": "떠오르는 태양 (The Rising Sun)",
+      "nameEn": "The Rising Sun",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "vidalas-snare",
+      "type": "item",
+      "title": "비달라의 덫 (Vidala's Snare)",
+      "nameEn": "Vidala's Snare",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "angelic-halo",
+      "type": "item",
+      "title": "천사의 후광 (Angelic Halo)",
+      "nameEn": "Angelic Halo",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bul-kathos-wedding-band",
+      "type": "item",
+      "title": "불카토스의 결혼반지 (Bul-Kathos' Wedding Band)",
+      "nameEn": "Bul Katho's Wedding Band",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "carrion-wind",
+      "type": "item",
+      "title": "부패의 바람 (Carrion Wind)",
+      "nameEn": "Carrion Wind",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cathans-seal",
+      "type": "item",
+      "title": "카탄의 문장 (Cathan's Seal)",
+      "nameEn": "Cathan's Seal",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "manald-heal",
+      "type": "item",
+      "title": "마날드 치유 반지 (Manald Heal)",
+      "nameEn": "Manald Heal",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "opalvein",
+      "type": "item",
+      "title": "오팔맥 (Opalvein)",
+      "nameEn": "Opalvein",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sling",
+      "type": "item",
+      "title": "새총 (Sling)",
+      "nameEn": "Sling",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-stone-of-jordan",
+      "type": "item",
+      "title": "요르단의 반지 (The Stone of Jordan)",
+      "nameEn": "The Stone of Jordan",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wisp",
+      "type": "item",
+      "title": "위습 투사기 (Wisp Projector)",
+      "nameEn": "Wisp",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "aldurs-gauntlet",
+      "type": "item",
+      "title": "알두르의 건틀릿 (Aldur's Gauntlet)",
+      "nameEn": "Aldur's Gauntlet",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "angelic-sickle",
+      "type": "item",
+      "title": "천사의 낫 (Angelic Sickle)",
+      "nameEn": "Angelic Sickle",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arcannas-deathwand",
+      "type": "item",
+      "title": "아르카나의 죽음마법봉 (Arcanna's Deathwand)",
+      "nameEn": "Arcanna's Deathwand",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arctic-horn",
+      "type": "item",
+      "title": "극지 뿔 (Arctic Horn)",
+      "nameEn": "Arctic Horn",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ariocs-needle",
+      "type": "item",
+      "title": "아리옥의 바늘 (Arioc's Needle)",
+      "nameEn": "Arioc's Needle",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "arm-of-king-leoric",
+      "type": "item",
+      "title": "레오릭 왕의 팔 (Arm of King Leoric)",
+      "nameEn": "Arm of King Leoric",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ars-aldiablolos",
+      "type": "item",
+      "title": "아르스 알디아볼로스 (Ars Al'Diabolos)",
+      "nameEn": "Ars Al'Diablolos",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ars-dulmephistos",
+      "type": "item",
+      "title": "아르스 둘메피스토스 (Ars Dul'Mephistos)",
+      "nameEn": "Ars Dul'Mephistos",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ars-torbaalos",
+      "type": "item",
+      "title": "아르스 토르바알로스 (Ars Tor'Baalos)",
+      "nameEn": "Ars Tor'Baalos",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "athenas-wrath",
+      "type": "item",
+      "title": "아테나의 진노 (Athena's Wrath)",
+      "nameEn": "Athena's Wrath",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "baezils-vortex",
+      "type": "item",
+      "title": "배질의 소용돌이 (Baezil's Vortex)",
+      "nameEn": "Baezil's Vortex",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bane-ash",
+      "type": "item",
+      "title": "재앙의 재 (Bane Ash)",
+      "nameEn": "Bane Ash",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "banes-oathmaker",
+      "type": "item",
+      "title": "재앙의 맹약자 (Bane's Oathmaker)",
+      "nameEn": "Bane's Oathmaker",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "baranars-star",
+      "type": "item",
+      "title": "바라나르의 별 (Baranar's Star)",
+      "nameEn": "Baranar's Star",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "berserkers-hatchet",
+      "type": "item",
+      "title": "광전사의 해칫 (Berserker's Hatchet)",
+      "nameEn": "Berserker's Hatchet",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bing-sz-wang",
+      "type": "item",
+      "title": "얼음의 왕 (Bing Sz Wang)",
+      "nameEn": "Bing Sz Wang",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blackbogs-sharp",
+      "type": "item",
+      "title": "블랙보그의 날붙이 (Blackbog's Sharp)",
+      "nameEn": "Blackbog's Sharp",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blackhand-key",
+      "type": "item",
+      "title": "검은손 열쇠 (Blackhand Key)",
+      "nameEn": "Blackhand Key",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blackleach-blade",
+      "type": "item",
+      "title": "검은거머리 칼날 (Blackleach Blade)",
+      "nameEn": "Blackleach Blade",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blacktongue",
+      "type": "item",
+      "title": "검은혀 (Blacktongue)",
+      "nameEn": "Blacktongue",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blade-of-ali-baba",
+      "type": "item",
+      "title": "알리바바의 칼날 (Blade of Ali Baba)",
+      "nameEn": "Blade of Ali Baba",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bladebone",
+      "type": "item",
+      "title": "칼날뼈 (Bladebone)",
+      "nameEn": "Bladebone",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blastbark",
+      "type": "item",
+      "title": "폭발껍질 (Blastbark)",
+      "nameEn": "Blastbark",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "blood-crescent",
+      "type": "item",
+      "title": "피의 초승달 (Blood Crescent)",
+      "nameEn": "Blood Crescent",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodletter",
+      "type": "item",
+      "title": "유혈자 (Bloodletter)",
+      "nameEn": "Bloodletter",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodmoon",
+      "type": "item",
+      "title": "핏빛 달 (Bloodmoon)",
+      "nameEn": "Bloodmoon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodpact-shard",
+      "type": "item",
+      "title": "피의 맹약 파편 (Bloodpact Shard)",
+      "nameEn": "Bloodpact Shard",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodravens-charge",
+      "type": "item",
+      "title": "핏빛 큰까마귀의 돌진 (Blood Raven's Charge)",
+      "nameEn": "Bloodraven's Charge",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodrise",
+      "type": "item",
+      "title": "피오름 (Bloodrise)",
+      "nameEn": "Bloodrise",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodthief",
+      "type": "item",
+      "title": "피도둑 (Bloodthief)",
+      "nameEn": "Bloodthief",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bloodtree-stump",
+      "type": "item",
+      "title": "피나무 그루터기 (Bloodtree Stump)",
+      "nameEn": "Bloodtree Stump",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bonehew",
+      "type": "item",
+      "title": "뼈자르개 (Bonehew)",
+      "nameEn": "Bonehew",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "boneslayer-blade",
+      "type": "item",
+      "title": "뼈학살자 칼날 (Boneslayer Blade)",
+      "nameEn": "Boneslayer Blade",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bonesob",
+      "type": "item",
+      "title": "뼈절단기 (Bonesnap)",
+      "nameEn": "Bonesob",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "brainhew",
+      "type": "item",
+      "title": "뇌절단기 (Brainhew)",
+      "nameEn": "Brainhew",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bul-kathos-sacred-charge",
+      "type": "item",
+      "title": "불카토스의 신성한 임무 (Bul-Kathos' Sacred Charge)",
+      "nameEn": "Bul-Kathos' Sacred Charge",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "bul-kathos-tribal-guardian",
+      "type": "item",
+      "title": "불카토스의 부족 수호자 (Bul-Kathos' Tribal Guardian)",
+      "nameEn": "Bul-Kathos' Tribal Guardian",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "butchers-pupil",
+      "type": "item",
+      "title": "도살자의 제자 (Butcher's Pupil)",
+      "nameEn": "Butcher's Pupil",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "carin-shard",
+      "type": "item",
+      "title": "카린 파편 (Carin Shard)",
+      "nameEn": "Carin Shard",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cathans-rule",
+      "type": "item",
+      "title": "카탄의 지배 (Cathan's Rule)",
+      "nameEn": "Cathan's Rule",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "chromatic-ire",
+      "type": "item",
+      "title": "찬란한 분노 (Chromatic Ire)",
+      "nameEn": "Chromatic Ire",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "civerbs-cudgel",
+      "type": "item",
+      "title": "시버브의 곤봉 (Civerb's Cudgel)",
+      "nameEn": "Civerb's Cudgel",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cleglaws-tooth",
+      "type": "item",
+      "title": "클리글로의 이빨 (Cleglaw's Tooth)",
+      "nameEn": "Cleglaw's Tooth",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cliffkiller",
+      "type": "item",
+      "title": "벼랑몰이 (Cliffkiller)",
+      "nameEn": "Cliffkiller",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cloudcrack",
+      "type": "item",
+      "title": "구름가르개 (Cloudcrack)",
+      "nameEn": "Cloudcrack",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "coldkill",
+      "type": "item",
+      "title": "차가운 죽음 (Coldkill)",
+      "nameEn": "Coldkill",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "coldsteel-eye",
+      "type": "item",
+      "title": "얼음강철 눈 (Coldsteel Eye)",
+      "nameEn": "Coldsteel Eye",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crainte-vomir",
+      "type": "item",
+      "title": "공포 구토자 (Crainte Vomir)",
+      "nameEn": "Crainte Vomir",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cranebeak",
+      "type": "item",
+      "title": "학부리 (Cranebeak)",
+      "nameEn": "Cranebeak",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "crushflange",
+      "type": "item",
+      "title": "분쇄테 (Crushflange)",
+      "nameEn": "Crushflange",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "culwens-point",
+      "type": "item",
+      "title": "컬웬의 날붙이 (Culwen's Point)",
+      "nameEn": "Culwens Point",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "cutthroat1",
+      "type": "item",
+      "title": "바르툭의 목 따개 (Bartuc's Cut-Throat)",
+      "nameEn": "Cutthroat1",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "dangoons-teaching",
+      "type": "item",
+      "title": "단군의 가르침 (Dangoon's Teaching)",
+      "nameEn": "Dangoon's Teaching",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "dark-clan-crusher",
+      "type": "item",
+      "title": "어둠의 일족 분쇄자 (Dark Clan Crusher)",
+      "nameEn": "Dark Clan Crusher",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deaths-touch",
+      "type": "item",
+      "title": "죽음의 손길 (Death's Touch)",
+      "nameEn": "Death's Touch",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deathbit",
+      "type": "item",
+      "title": "죽음조각 (Deathbit)",
+      "nameEn": "Deathbit",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deathcleaver",
+      "type": "item",
+      "title": "죽음 가르개 (Death Cleaver)",
+      "nameEn": "Deathcleaver",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deathss-web",
+      "type": "item",
+      "title": "죽음의 거미줄 (Death's Web)",
+      "nameEn": "Deaths's Web",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "deathspade",
+      "type": "item",
+      "title": "죽음의 날 (Deathspade)",
+      "nameEn": "Deathspade",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "demon-machine",
+      "type": "item",
+      "title": "악마의 기계 (Demon Machine)",
+      "nameEn": "Demon Machine",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "demons-arch",
+      "type": "item",
+      "title": "악마의 호 (Demon's Arch)",
+      "nameEn": "Demon's Arch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "demonlimb",
+      "type": "item",
+      "title": "악마의 사지 (Demon Limb)",
+      "nameEn": "Demonlimb",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "dimoaks-hew",
+      "type": "item",
+      "title": "디모악의 절단 (Dimoak's Hew)",
+      "nameEn": "Dimoaks Hew",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "djinnslayer",
+      "type": "item",
+      "title": "신령 학살자 (Djinn Slayer)",
+      "nameEn": "Djinnslayer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "doombringer",
+      "type": "item",
+      "title": "궤멸자 (Doombringer)",
+      "nameEn": "Doombringer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "doomspittle",
+      "type": "item",
+      "title": "멸궁 (Doomslinger)",
+      "nameEn": "Doomspittle",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "dreadfang",
+      "type": "item",
+      "title": "공포송곳니 (Dreadfang)",
+      "nameEn": "Dreadfang",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "eaglehorn",
+      "type": "item",
+      "title": "수리뿔 (Eaglehorn)",
+      "nameEn": "Eaglehorn",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "earthshaker",
+      "type": "item",
+      "title": "대지진의 망치 (Earthshaker)",
+      "nameEn": "Earthshaker",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "earthshifter",
+      "type": "item",
+      "title": "대지 변형자 (Earth Shifter)",
+      "nameEn": "Earthshifter",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "endlesshail",
+      "type": "item",
+      "title": "끝없는 우박 (Endlesshail)",
+      "nameEn": "Endlesshail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "eschutas-temper",
+      "type": "item",
+      "title": "에슈타의 성미 (Eschuta's Temper)",
+      "nameEn": "Eschuta's temper",
+      "aliases": [
+        "에슈타",
+        "엘드리치"
+      ],
+      "tags": [
+        "원소술사"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ethereal-edge",
+      "type": "item",
+      "title": "무형의 날붙이 (Ethereal Edge)",
+      "nameEn": "Ethereal Edge",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "executioners-justice",
+      "type": "item",
+      "title": "집행자의 정의 (Executioner's Justice)",
+      "nameEn": "Executioner's Justice",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "fathom",
+      "type": "item",
+      "title": "죽음의 깊이 (Death's Fathom)",
+      "nameEn": "Fathom",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "fechmars-axe",
+      "type": "item",
+      "title": "페크마르의 도끼 (Axe of Fechmar)",
+      "nameEn": "Fechmars Axe",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "felloak",
+      "type": "item",
+      "title": "쓰러진 참나무 (Felloak)",
+      "nameEn": "Felloak",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "firelizards-talons",
+      "type": "item",
+      "title": "불도마뱀의 발톱 (Firelizard's Talons)",
+      "nameEn": "Firelizard's Talons",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "flamebellow",
+      "type": "item",
+      "title": "기염검 (Flamebellow)",
+      "nameEn": "Flamebellow",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "fleshrender",
+      "type": "item",
+      "title": "살점 분쇄봉 (Fleshrender)",
+      "nameEn": "Fleshrender",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "fleshripper",
+      "type": "item",
+      "title": "살점갈퀴 (Fleshripper)",
+      "nameEn": "Fleshripper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "frostwind",
+      "type": "item",
+      "title": "서리바람 (Frostwind)",
+      "nameEn": "Frostwind",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gargoyles-bite",
+      "type": "item",
+      "title": "가고일의 이빨 (Gargoyle's Bite)",
+      "nameEn": "Gargoyle's Bite",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ghostflame",
+      "type": "item",
+      "title": "유령불꽃 (Ghostflame)",
+      "nameEn": "Ghostflame",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gimmershred",
+      "type": "item",
+      "title": "아른날 (Gimmershred)",
+      "nameEn": "Gimmershred",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ginthers-rift",
+      "type": "item",
+      "title": "긴터의 균열 (Ginther's Rift)",
+      "nameEn": "Ginther's Rift",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gleamscythe",
+      "type": "item",
+      "title": "서광칼낫 (Gleamscythe)",
+      "nameEn": "Gleamscythe",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "godstrike-arch",
+      "type": "item",
+      "title": "과부제조기 (Widowmaker)",
+      "nameEn": "Godstrike Arch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "goreshovel",
+      "type": "item",
+      "title": "피투성이삽 (Goreshovel)",
+      "nameEn": "Goreshovel",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gravenspine",
+      "type": "item",
+      "title": "새김등뼈 (Gravenspine)",
+      "nameEn": "Gravenspine",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "grims-burning-dead",
+      "type": "item",
+      "title": "사신의 불타는 망자 (Grim's Burning Dead)",
+      "nameEn": "Grim's Burning Dead",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "griswolds-edge",
+      "type": "item",
+      "title": "그리스월드의 날 (Griswold's Edge)",
+      "nameEn": "Griswolds Edge",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "griswoldss-redemption",
+      "type": "item",
+      "title": "그리스월드의 구원 (Griswold's Redemption)",
+      "nameEn": "Griswolds's Redemption",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "guardian-naga",
+      "type": "item",
+      "title": "수호자 나가 (Guardian Naga)",
+      "nameEn": "Guardian Naga",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gull",
+      "type": "item",
+      "title": "속임수 (Gull)",
+      "nameEn": "Gull",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "gutsiphon",
+      "type": "item",
+      "title": "내장 흡수 (Gut Siphon)",
+      "nameEn": "Gutsiphon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hand-of-blessed-light",
+      "type": "item",
+      "title": "축복받은 빛의 손 (Hand of Blessed Light)",
+      "nameEn": "Hand of Blessed Light",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "headstriker",
+      "type": "item",
+      "title": "머리분쇄기 (Headstriker)",
+      "nameEn": "Headstriker",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "heart-carver",
+      "type": "item",
+      "title": "심장 도리개 (Heart Carver)",
+      "nameEn": "Heart Carver",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "heavens-light",
+      "type": "item",
+      "title": "천상의 빛 (Heaven's Light)",
+      "nameEn": "Heaven's Light",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hell-forge-hammer",
+      "type": "item",
+      "title": "지옥의 대장간 망치 (Hell Forge Hammer)",
+      "nameEn": "Hell Forge Hammer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellcast",
+      "type": "item",
+      "title": "지옥발사기 (Hellcast)",
+      "nameEn": "Hellcast",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellclap",
+      "type": "item",
+      "title": "지옥맞이 (Hellclap)",
+      "nameEn": "Hellclap",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellplague",
+      "type": "item",
+      "title": "지옥역병 (Hellplague)",
+      "nameEn": "Hellplague",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellrack",
+      "type": "item",
+      "title": "지옥포 (Hellrack)",
+      "nameEn": "Hellrack",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hellslayer",
+      "type": "item",
+      "title": "지옥학살자 (Hellslayer)",
+      "nameEn": "Hellslayer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hexfire",
+      "type": "item",
+      "title": "사술불길 (Hexfire)",
+      "nameEn": "Hexfire",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hone-sundan",
+      "type": "item",
+      "title": "골 토막 (Hone Sundan)",
+      "nameEn": "Hone Sundan",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horadric-staff",
+      "type": "item",
+      "title": "호라드림 지팡이 (Horadric Staff)",
+      "nameEn": "Horadric Staff",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horazons-secrets",
+      "type": "item",
+      "title": "호라존의 비밀 (Horazon's Secrets)",
+      "nameEn": "Horazon's Secrets",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "horizons-tornado",
+      "type": "item",
+      "title": "지평선의 회오리 (Horizon's Tornado)",
+      "nameEn": "Horizon's Tornado",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "husoldal-evo",
+      "type": "item",
+      "title": "후솔달 에보 (Husoldal Evo)",
+      "nameEn": "Husoldal Evo",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "hwanins-justice",
+      "type": "item",
+      "title": "환인의 정의 (Hwanin's Justice)",
+      "nameEn": "Hwanin's Justice",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ichorsting",
+      "type": "item",
+      "title": "신혈쐐기 (Ichorsting)",
+      "nameEn": "Ichorsting",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "infernal-torch",
+      "type": "item",
+      "title": "지옥불 횃불 (Infernal Torch)",
+      "nameEn": "Infernal Torch",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "irices-shard",
+      "type": "item",
+      "title": "혼령 파편 (Spectral Shard)",
+      "nameEn": "Irices Shard",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ironstone",
+      "type": "item",
+      "title": "무쇠돌 (Ironstone)",
+      "nameEn": "Ironstone",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ironward",
+      "type": "item",
+      "title": "아스트레온의 무쇠 호신부 (Astreon's Iron Ward)",
+      "nameEn": "Ironward",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "iros-torch",
+      "type": "item",
+      "title": "이로의 횃불 (Torch of Iro)",
+      "nameEn": "Iros Torch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "isenharts-lightbrand",
+      "type": "item",
+      "title": "아이젠하트의 빛 낙인 (Isenhart's Lightbrand)",
+      "nameEn": "Isenhart's Lightbrand",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "islestrike",
+      "type": "item",
+      "title": "섬습격자 (Islestrike)",
+      "nameEn": "Islestrike",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "jadetalon",
+      "type": "item",
+      "title": "비취 발톱 (Jade Talon)",
+      "nameEn": "Jadetalon",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "kelpie-snare",
+      "type": "item",
+      "title": "켈피 올가미 (Kelpie Snare)",
+      "nameEn": "Kelpie Snare",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "khalimflail",
+      "type": "item",
+      "title": "칼림의 도리깨 (Khalim's Flail)",
+      "nameEn": "KhalimFlail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "kinemils-awl",
+      "type": "item",
+      "title": "키네밀의 송곳 (Kinemil's Awl)",
+      "nameEn": "Kinemils Awl",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "knell-striker",
+      "type": "item",
+      "title": "종을 울리는 자 (Knell Striker)",
+      "nameEn": "Knell Striker",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "krintizs-skewer",
+      "type": "item",
+      "title": "크린티즈의 꼬챙이 (Skewer of Krintiz)",
+      "nameEn": "Krintizs Skewer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "kuko-shakaku",
+      "type": "item",
+      "title": "쿠코 샤카쿠 (Kuko Shakaku)",
+      "nameEn": "Kuko Shakaku",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lacerator",
+      "type": "item",
+      "title": "난도질 도끼 (Lacerator)",
+      "nameEn": "Lacerator",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lance-of-yaggai",
+      "type": "item",
+      "title": "야가이의 기병창 (Lance of Yaggai)",
+      "nameEn": "Lance of Yaggai",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "langer-briser",
+      "type": "item",
+      "title": "랑거 브리저 (Langer Briser)",
+      "nameEn": "Langer Briser",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lazarus-spire",
+      "type": "item",
+      "title": "라자루스의 첨탑 (Spire of Lazarus)",
+      "nameEn": "Lazarus Spire",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "leadcrow",
+      "type": "item",
+      "title": "납까마귀 (Leadcrow)",
+      "nameEn": "Leadcrow",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lycanders-aim",
+      "type": "item",
+      "title": "라이칸더의 조준 (Lycander's Aim)",
+      "nameEn": "Lycander's Aim",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "lycanders-flank",
+      "type": "item",
+      "title": "라이칸더의 측방 (Lycander's Flank)",
+      "nameEn": "Lycander's Flank",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mavinas-caster",
+      "type": "item",
+      "title": "마비나의 활 (M'avina's Caster)",
+      "nameEn": "M'avina's Caster",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "maelstromwrath",
+      "type": "item",
+      "title": "소용돌이 (Maelstrom)",
+      "nameEn": "Maelstromwrath",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "magewrath",
+      "type": "item",
+      "title": "마술사의 진노 (Magewrath)",
+      "nameEn": "Magewrath",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mang-songs-lesson",
+      "type": "item",
+      "title": "망 송의 가르침 (Mang Song's Lesson)",
+      "nameEn": "Mang Song's Lesson",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mcauleys-superstition",
+      "type": "item",
+      "title": "매컬리의 미신 (McAuley's Superstition)",
+      "nameEn": "McAuley's Superstition",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "measured-wrath",
+      "type": "item",
+      "title": "신중한 진노 (Measured Wrath)",
+      "nameEn": "Measured Wrath",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "messerschmidts-reaver",
+      "type": "item",
+      "title": "메서슈미트의 도끼 (Messerschmidt's Reaver)",
+      "nameEn": "Messerschmidt's Reaver",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "milabregas-rod",
+      "type": "item",
+      "title": "밀라브레가의 막대 (Milabrega's Rod)",
+      "nameEn": "Milabrega's Rod",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "mindrend",
+      "type": "item",
+      "title": "뇌절단기 (Brainhew)",
+      "nameEn": "Mindrend",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "moonfall",
+      "type": "item",
+      "title": "달내림 (Moonfall)",
+      "nameEn": "Moonfall",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "najs-puzzler",
+      "type": "item",
+      "title": "나즈의 수수께끼 (Naj's Puzzler)",
+      "nameEn": "Naj's Puzzler",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "nords-tenderizer",
+      "type": "item",
+      "title": "노르드의 고기 방망이 (Nord's Tenderizer)",
+      "nameEn": "Nord's Tenderizer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ondals-wisdom",
+      "type": "item",
+      "title": "온달의 지혜 (Ondal's Wisdom)",
+      "nameEn": "Ondal's Wisdom",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "piercerib",
+      "type": "item",
+      "title": "하늘일격 (Skystrike)",
+      "nameEn": "Piercerib",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "pierre-tombale-couant",
+      "type": "item",
+      "title": "피에르 통발 쿠앙 (Pierre Tombale Couant)",
+      "nameEn": "Pierre Tombale Couant",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "plague-bearer",
+      "type": "item",
+      "title": "역병 유발자 (Plague Bearer)",
+      "nameEn": "Plague Bearer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "pluckeye",
+      "type": "item",
+      "title": "눈살 (Pluckeye)",
+      "nameEn": "Pluckeye",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "pompes-wrath",
+      "type": "item",
+      "title": "폼페이의 진노 (Pompeii's Wrath)",
+      "nameEn": "Pompe's Wrath",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "pullspite",
+      "type": "item",
+      "title": "지옥발사기 (Hellcast)",
+      "nameEn": "Pullspite",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "pus-spiter",
+      "type": "item",
+      "title": "고름 쏘개 (Pus Spitter)",
+      "nameEn": "Pus Spiter",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rainbow-facet",
+      "type": "item",
+      "title": "무지개 자락 (Rainbow Facet)",
+      "nameEn": "Rainbow Facet",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rakescar",
+      "type": "item",
+      "title": "갈퀴흉터 (Rakescar)",
+      "nameEn": "Rakescar",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "razoredge",
+      "type": "item",
+      "title": "서슬푸른 날붙이 (Razor's Edge)",
+      "nameEn": "Razoredge",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "razorswitch",
+      "type": "item",
+      "title": "서슬돌기 (Razorswitch)",
+      "nameEn": "Razorswitch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "razortine",
+      "type": "item",
+      "title": "서슬가지 (Razortine)",
+      "nameEn": "Razortine",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rimeraven",
+      "type": "item",
+      "title": "서리큰까마귀 (Rimeraven)",
+      "nameEn": "Rimeraven",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "riphook",
+      "type": "item",
+      "title": "파열갈고리 (Riphook)",
+      "nameEn": "Riphook",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "ripsaw",
+      "type": "item",
+      "title": "톱날검 (Ripsaw)",
+      "nameEn": "Ripsaw",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rixots-keen",
+      "type": "item",
+      "title": "릭소트의 날카로움 (Rixot's Keen)",
+      "nameEn": "Rixots Keen",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "runemaster",
+      "type": "item",
+      "title": "룬 지배자 (Rune Master)",
+      "nameEn": "Runemaster",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "rusthandle",
+      "type": "item",
+      "title": "녹슨손잡이 (Rusthandle)",
+      "nameEn": "Rusthandle",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sazabis-cobalt-redeemer",
+      "type": "item",
+      "title": "사자비의 코발트 구원자 (Sazabi's Cobalt Redeemer)",
+      "nameEn": "Sazabi's Cobalt Redeemer",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "schaefers-hammer",
+      "type": "item",
+      "title": "섀퍼의 망치 (Schaefer's Hammer)",
+      "nameEn": "Schaefer's Hammer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "serpent-lord",
+      "type": "item",
+      "title": "구렁이 군주 (Serpent Lord)",
+      "nameEn": "Serpent Lord",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "shadowfang",
+      "type": "item",
+      "title": "그림자송곳니 (Shadowfang)",
+      "nameEn": "Shadowfang",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "shadowkiller",
+      "type": "item",
+      "title": "죽음의 그림자 (Shadow Killer)",
+      "nameEn": "Shadowkiller",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "skullcollector",
+      "type": "item",
+      "title": "두개골 수집가 (Skull Collector)",
+      "nameEn": "Skullcollector",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "skystrike",
+      "type": "item",
+      "title": "하늘일격 (Skystrike)",
+      "nameEn": "Skystrike",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "soul-harvest",
+      "type": "item",
+      "title": "혼령 수확자 (Soul Harvest)",
+      "nameEn": "Soul Harvest",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "soulfeast-tine",
+      "type": "item",
+      "title": "영혼포식 뿔 (Soulfeast Tine)",
+      "nameEn": "Soulfeast Tine",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "soulflay",
+      "type": "item",
+      "title": "영혼난도 (Soulflay)",
+      "nameEn": "Soulflay",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spellsteel",
+      "type": "item",
+      "title": "주문 강철 (Spellsteel)",
+      "nameEn": "Spellsteel",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spineripper",
+      "type": "item",
+      "title": "척추적출자 (Spineripper)",
+      "nameEn": "Spineripper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "spire-of-honor",
+      "type": "item",
+      "title": "명예의 첨탑 (Spire of Honor)",
+      "nameEn": "Spire of Honor",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "staff-of-kings",
+      "type": "item",
+      "title": "왕들의 지팡이 (Staff of Kings)",
+      "nameEn": "Staff of Kings",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steeldriver",
+      "type": "item",
+      "title": "강철박이 (Steeldriver)",
+      "nameEn": "Steeldriver",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steelgoad",
+      "type": "item",
+      "title": "강철 몰이막대 (Steelgoad)",
+      "nameEn": "Steelgoad",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "steelpillar",
+      "type": "item",
+      "title": "강철 기둥 (Steel Pillar)",
+      "nameEn": "Steelpillar",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stone-crusher",
+      "type": "item",
+      "title": "돌 분쇄자 (Stone Crusher)",
+      "nameEn": "Stone Crusher",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stoneraven",
+      "type": "item",
+      "title": "돌까마귀 (Stoneraven)",
+      "nameEn": "Stoneraven",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormeye",
+      "type": "item",
+      "title": "폭풍눈 (Stormeye)",
+      "nameEn": "Stormeye",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormlash",
+      "type": "item",
+      "title": "폭풍채찍 (Stormlash)",
+      "nameEn": "Stormlash",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormrider",
+      "type": "item",
+      "title": "폭풍 기수 (Stormrider)",
+      "nameEn": "Stormrider",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormspike",
+      "type": "item",
+      "title": "폭풍쐐기 (Stormspike)",
+      "nameEn": "Stormspike",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stormspire",
+      "type": "item",
+      "title": "폭풍첨탑 (Stormspire)",
+      "nameEn": "Stormspire",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "stoutnail",
+      "type": "item",
+      "title": "굵은못 (Stoutnail)",
+      "nameEn": "Stoutnail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "suicide-branch",
+      "type": "item",
+      "title": "자해의 가지 (Suicide Branch)",
+      "nameEn": "Suicide Branch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "superkhalimflail",
+      "type": "item",
+      "title": "칼림의 의지 (Khalim's Will)",
+      "nameEn": "SuperKhalimFlail",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "sureshrill-frost",
+      "type": "item",
+      "title": "외마디 서리 (Sureshrill Frost)",
+      "nameEn": "Sureshrill Frost",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "swordguard",
+      "type": "item",
+      "title": "검막이 (Swordguard)",
+      "nameEn": "Swordguard",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tancreds-crowbill",
+      "type": "item",
+      "title": "탄크레드의 크로우빌 (Tancred's Crowbill)",
+      "nameEn": "Tancred's Crowbill",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-atlantian",
+      "type": "item",
+      "title": "아틀란티안 (The Atlantean)",
+      "nameEn": "The Atlantian",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-battlebranch",
+      "type": "item",
+      "title": "전투가지 (The Battlebranch)",
+      "nameEn": "The Battlebranch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-chieftan",
+      "type": "item",
+      "title": "족장 (The Chieftain)",
+      "nameEn": "The Chieftan",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-cranium-basher",
+      "type": "item",
+      "title": "두개골 분쇄망치 (The Cranium Basher)",
+      "nameEn": "The Cranium Basher",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-diggler",
+      "type": "item",
+      "title": "디글러 (The Diggler)",
+      "nameEn": "The Diggler",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-dragon-chang",
+      "type": "item",
+      "title": "용창 (The Dragon Chang)",
+      "nameEn": "The Dragon Chang",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-fetid-sprinkler",
+      "type": "item",
+      "title": "썩은 뿌리개 (The Fetid Sprinkler)",
+      "nameEn": "The Fetid Sprinkler",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-gavel-of-pain",
+      "type": "item",
+      "title": "고통의 망치 (The Gavel of Pain)",
+      "nameEn": "The Gavel of Pain",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-generals-tan-do-li-ga",
+      "type": "item",
+      "title": "장군의 단도리깨 (The General's Tan Do Li Ga)",
+      "nameEn": "The Generals Tan Do Li Ga",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-gnasher",
+      "type": "item",
+      "title": "갉아먹는 자 (The Gnasher)",
+      "nameEn": "The Gnasher",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-grandfather",
+      "type": "item",
+      "title": "한아비 (The Grandfather)",
+      "nameEn": "The Grandfather",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-grim-reaper",
+      "type": "item",
+      "title": "사신의 낫 (The Grim Reaper)",
+      "nameEn": "The Grim Reaper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-humongous",
+      "type": "item",
+      "title": "무지막지 (Humongous)",
+      "nameEn": "The Humongous",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-impaler",
+      "type": "item",
+      "title": "꿰뚫는 자 (The Impaler)",
+      "nameEn": "The Impaler",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-iron-jang-bong",
+      "type": "item",
+      "title": "무쇠 장봉 (The Iron Jang Bong)",
+      "nameEn": "The Iron Jang Bong",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-jade-tan-do",
+      "type": "item",
+      "title": "비취 단도 (The Jade Tan Do)",
+      "nameEn": "The Jade Tan Do",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-meat-scraper",
+      "type": "item",
+      "title": "고기 긁개 (The Meat Scraper)",
+      "nameEn": "The Meat Scraper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-minataur",
+      "type": "item",
+      "title": "미노타우루스 (The Minotaur)",
+      "nameEn": "The Minataur",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-patriarch",
+      "type": "item",
+      "title": "장로 (The Patriarch)",
+      "nameEn": "The Patriarch",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-reedeemer",
+      "type": "item",
+      "title": "구원자 (The Redeemer)",
+      "nameEn": "The Reedeemer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-salamander",
+      "type": "item",
+      "title": "불도마뱀 (The Salamander)",
+      "nameEn": "The Salamander",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-scalper",
+      "type": "item",
+      "title": "무두도끼 (The Scalper)",
+      "nameEn": "The Scalper",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-tannr-gorerod",
+      "type": "item",
+      "title": "탄르 고어로드 (The Tannr Gorerod)",
+      "nameEn": "The Tannr Gorerod",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "the-vile-husk",
+      "type": "item",
+      "title": "지독한 껍질 (The Vile Husk)",
+      "nameEn": "The Vile Husk",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "todesfaelle-flamme",
+      "type": "item",
+      "title": "죽음나락 불길 (Todesfaelle Flamme)",
+      "nameEn": "Todesfaelle Flamme",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "tomb-reaver",
+      "type": "item",
+      "title": "무덤 강탈자 (Tomb Reaver)",
+      "nameEn": "Tomb Reaver",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "umes-lament",
+      "type": "item",
+      "title": "우메의 탄식 (Ume's Lament)",
+      "nameEn": "Umes Lament",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "vidalas-barb",
+      "type": "item",
+      "title": "비달라의 미늘 (Vidala's Barb)",
+      "nameEn": "Vidala's Barb",
+      "aliases": [],
+      "tags": [
+        "세트"
+      ],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "viperfork",
+      "type": "item",
+      "title": "맹독갈퀴 (Viperfork)",
+      "nameEn": "Viperfork",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "warlords-trust",
+      "type": "item",
+      "title": "군장의 신뢰 (Warlord's Trust)",
+      "nameEn": "Warlord's Trust",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "warpspear",
+      "type": "item",
+      "title": "왜곡창 (Warpspear)",
+      "nameEn": "Warpspear",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "warshrike",
+      "type": "item",
+      "title": "전쟁표창 (Warshrike)",
+      "nameEn": "Warshrike",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "whichwild-string",
+      "type": "item",
+      "title": "마녀림의 시위 (Witchwild String)",
+      "nameEn": "Whichwild String",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "widowmaker",
+      "type": "item",
+      "title": "과부제조기 (Widowmaker)",
+      "nameEn": "Widowmaker",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "windhammer",
+      "type": "item",
+      "title": "바람망치 (Windhammer)",
+      "nameEn": "Windhammer",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "witherstring",
+      "type": "item",
+      "title": "마른시위 (Witherstring)",
+      "nameEn": "Witherstring",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wizendraw",
+      "type": "item",
+      "title": "슬기매김 (Wizendraw)",
+      "nameEn": "Wizendraw",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "woestave",
+      "type": "item",
+      "title": "재앙의 지팡이 (Woestave)",
+      "nameEn": "Woestave",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "wraithflight",
+      "type": "item",
+      "title": "망령의 비행 (Wraith Flight)",
+      "nameEn": "Wraithflight",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "zakarums-hand",
+      "type": "item",
+      "title": "자카룸의 손 (Zakarum's Hand)",
+      "nameEn": "Zakarum's Hand",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "precrafted-black-cleft",
+      "type": "item",
+      "title": "칠흑의 천공 (Black Cleft)",
+      "nameEn": "PreCrafted Black Cleft",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "precrafted-bone-break",
+      "type": "item",
+      "title": "뼈의 분쇄 (Bone Break)",
+      "nameEn": "PreCrafted Bone Break",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "precrafted-cold-rupture",
+      "type": "item",
+      "title": "추위의 파열 (Cold Rupture)",
+      "nameEn": "PreCrafted Cold Rupture",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "precrafted-crack-of-the-heavens",
+      "type": "item",
+      "title": "천상의 틈 (Crack of the Heavens)",
+      "nameEn": "PreCrafted Crack of the Heavens",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "precrafted-flame-rift",
+      "type": "item",
+      "title": "불길의 균열 (Flame Rift)",
+      "nameEn": "PreCrafted Flame Rift",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    },
+    {
+      "id": "precrafted-rotting-fissure",
+      "type": "item",
+      "title": "부패의 분열 (Rotting Fissure)",
+      "nameEn": "PreCrafted Rotting Fissure",
+      "aliases": [],
+      "tags": [],
+      "url": null,
+      "slug": null
+    }
+  ]
 }

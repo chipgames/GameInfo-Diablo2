@@ -12,6 +12,8 @@
     "normalize": "node scripts/normalize.js",
     "validate": "node scripts/validate.js",
     "dedupe": "node scripts/deduplicate.js",
+    "build:items": "node scripts/build-items-from-raw.js",
+    "locale:items": "node scripts/apply-item-names-ko.js",
     "build:data": "node scripts/build-data.js",
     "build:search": "node scripts/build-search-index.js",
     "build:pages": "node scripts/build-pages.js",

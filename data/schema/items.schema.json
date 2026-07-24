@@ -28,6 +28,8 @@
           "requirements": { "type": ["object", "null"] },
           "options": { "type": ["array", "null"], "items": { "type": "string" } },
           "tags": { "type": "array", "items": { "type": "string" } },
+          "popular": { "type": "boolean" },
+          "setName": { "type": ["string", "null"] },
           "verified": { "type": "boolean" }
         }
       }

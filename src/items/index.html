@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <title>아이템 · {{SITE_NAME}}</title>
-  <meta name="description" content="디아블로 2 레저렉션 아이템 정보." />
+  <meta name="description" content="디아블로 2 레저렉션 고유·세트 아이템 전체 목록. 인기 아이템 배지, 부위·등급·검색." />
   {{INCLUDE:head}}
 </head>
 <body>
@@ -10,13 +10,70 @@
   <main id="main" class="container page-main">
     <header class="page-header">
       <h1>아이템</h1>
-      <p class="page-lead">세트·유니크 등 아이템 정보를 검수 후 공개합니다.</p>
+      <p class="page-lead">
+        {{GAME_NAME}} 고유·세트 아이템 목록입니다. 인기 배지·등급·부위·검색으로 구분할 수 있습니다.
+      </p>
     </header>
-    <div class="coming-soon">
-      <p>상세 목록 페이지를 준비 중입니다.</p>
-      <a class="btn btn-primary" href="{{BASE_PATH}}">홈으로</a>
+
+    <aside class="notice" role="note">
+      <p>
+        <strong>인기</strong> 배지는 거래·세팅에서 자주 찾는 항목입니다.
+        옵션은 가능하면 <strong>한글 (영어)</strong>로 표기하며, 자동 생성된 항목은 영문 툴팁이 포함됩니다.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-item" aria-label="아이템 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="item-search"
+          type="search"
+          placeholder="이름, 별칭, 옵션, 인기…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">구분</span>
+        <select id="item-popular">
+          <option value="all">전체</option>
+          <option value="popular">인기만</option>
+          <option value="other">인기 제외</option>
+        </select>
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">등급</span>
+        <select id="item-rarity">
+          <option value="all">전체</option>
+          <option value="unique">고유</option>
+          <option value="set">세트</option>
+        </select>
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">부위</span>
+        <select id="item-type">
+          <option value="all">전체</option>
+          <option value="helm">투구</option>
+          <option value="armor">갑옷</option>
+          <option value="gloves">장갑</option>
+          <option value="boots">신발</option>
+          <option value="belt">허리띠</option>
+          <option value="shield">방패</option>
+          <option value="amulet">목걸이</option>
+          <option value="ring">반지</option>
+          <option value="weapon">무기</option>
+          <option value="charm">참</option>
+        </select>
+      </label>
+      <p id="item-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <div id="item-list" class="item-list">
+      {{ITEMS_STATIC}}
     </div>
+
+    <p id="item-empty" class="empty-state" hidden>조건에 맞는 아이템이 없습니다.</p>
   </main>
   {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/items.js"></script>
 </body>
 </html>

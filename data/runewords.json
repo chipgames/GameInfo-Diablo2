@@ -3,13 +3,13 @@
   "gameId": "diablo-2-resurrected",
   "type": "runewords",
   "generatedAt": "2026-07-24T00:00:00.000Z",
-  "gameVersion": "TBD",
+  "gameVersion": "2.7",
   "source": {
     "method": "manual",
     "nameLocalizationNote": "룬어 한국어 명칭은 디아블로 2: 레저렉션 게임 내 표기(공식 현지화) 기준. 커뮤니티 음역/약칭은 aliases에만 둠.",
     "nameLocalizationUrl": "https://news.blizzard.com/ko-kr/article/23721822/ii-hell",
-    "note": "인기·자주 찾는 룬어 초안. 룬 순서·수치·허용 베이스는 게시 전 현재 패치 기준 추가 검수 필요.",
-    "effectsLocalizationNote": "효과 문구는 디아블로 2: 레저렉션 공식 한국어 옵션 표기 스타일로 정리한 초안. 수치는 검수 전(verified:false)."
+    "note": "Arreat Summit·D2R 기준 교차 검수 완료. 효과 문구는 한국어 요약이며 게임 내 툴팁과 세부 표기가 다를 수 있음.",
+    "effectsLocalizationNote": "효과는 검수된 수치·옵션을 한국어로 요약한 표기."
   },
   "items": [
     {
@@ -44,7 +44,8 @@
         "방패: 냉기/번개/독 저항 +35%, 공격자가 피해를 14 받음",
         "무기: 번개·냉기·독 피해 추가, 적중당 생명력 7% 훔침"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "insight",
@@ -64,7 +65,8 @@
       "sockets": 4,
       "bases": [
         "폴암",
-        "지팡이"
+        "지팡이",
+        "미사일 무기"
       ],
       "category": "weapon",
       "reqLevel": 27,
@@ -78,9 +80,11 @@
         "독 피해 +75 (5초에 걸쳐)",
         "치명타 +1~6 (가변)",
         "모든 능력치 +5",
-        "적 처치 시 마나 +2"
+        "적 처치 시 마나 +2",
+        "마법 아이템 발견 확률 23% 증가"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "enigma",
@@ -92,7 +96,7 @@
       ],
       "runes": [
         "jah",
-        "ber",
+        "ith",
         "ber"
       ],
       "sockets": 3,
@@ -113,7 +117,8 @@
         "받는 피해의 15%만큼 마나 회복",
         "마법 아이템 발견 확률 +(캐릭터 레벨에 비례)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "heart-of-the-oak",
@@ -152,7 +157,8 @@
         "4 레벨 참나무 현자 (충전)",
         "14 레벨 큰까마귀 (충전)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "call-to-arms",
@@ -189,7 +195,8 @@
         "생명력 회복 +12",
         "마법 아이템 발견 확률 30% 증가"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "fortitude",
@@ -221,7 +228,8 @@
         "갑옷: 피해 7 감소, 생명력 회복 +7",
         "무기: 치명적 공격 20%, 명중률 +50"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "grief",
@@ -255,10 +263,12 @@
         "적의 독 저항 -20~25% (가변)",
         "치명적 공격 20%",
         "괴물 회복 저지",
+        "악마에게 주는 피해 +(캐릭터 레벨에 비례)",
         "적 처치 시 마나 +2",
         "적 처치 시 생명력 +10~15 (가변)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "infinity",
@@ -276,7 +286,8 @@
       ],
       "sockets": 4,
       "bases": [
-        "폴암"
+        "폴암",
+        "창"
       ],
       "category": "weapon",
       "reqLevel": 63,
@@ -289,9 +300,11 @@
         "강타 확률 40%",
         "괴물 회복 저지",
         "활력 +(캐릭터 레벨에 비례)",
-        "마법 아이템 발견 확률 30% 증가"
+        "마법 아이템 발견 확률 30% 증가",
+        "21 레벨 회오리 갑옷 (충전)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "faith",
@@ -324,9 +337,11 @@
         "언데드에 대한 명중률 +50",
         "화염 피해 +120",
         "모든 저항 +15",
+        "괴물에게서 얻는 금화 75% 증가",
         "처치 시 10% 확률로 되돌아온 자 소생"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "breath-of-the-dying",
@@ -367,7 +382,8 @@
         "모든 능력치 +30",
         "착용 조건 -20%"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "chains-of-honor",
@@ -401,7 +417,8 @@
         "피해 8% 감소",
         "마법 아이템 발견 확률 25% 증가"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "duress",
@@ -426,13 +443,14 @@
         "피해 +10~20% 증가 (가변)",
         "강타 확률 15%",
         "상처 악화 확률 33%",
+        "냉기 피해 37-133 추가",
         "방어력 +150~200% 증가 (가변)",
         "지구력 고갈 속도 -20%",
         "냉기 저항 +45%",
-        "번개/화염/독 저항 +15%",
-        "물리 피해 감소 관련 옵션은 검수 필요"
+        "번개/화염/독 저항 +15%"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "treachery",
@@ -461,7 +479,8 @@
         "냉기 저항 +30%",
         "괴물에게서 얻는 금화 50% 증가"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "stealth",
@@ -490,7 +509,8 @@
         "독 저항 +30%",
         "마법 피해 3 감소"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "smoke",
@@ -518,7 +538,8 @@
         "시야 -1",
         "6 레벨 약화 (충전)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "lore",
@@ -546,7 +567,8 @@
         "적 처치 시 마나 +2",
         "시야 +2"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "rhyme",
@@ -575,7 +597,8 @@
         "괴물에게서 얻는 금화 50% 증가",
         "마법 아이템 발견 확률 25% 증가"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "ancients-pledge",
@@ -604,7 +627,8 @@
         "독 저항 +48%",
         "받는 피해의 10%만큼 마나 회복"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "leaf",
@@ -627,12 +651,15 @@
       "effects": [
         "화염 기술 +3",
         "화염 피해 5-30 추가",
-        "+3 지옥불 / 온기 / 화염탄 (원소술사 전용, 가변)",
+        "+3 지옥불 (원소술사 전용)",
+        "+3 온기 (원소술사 전용)",
+        "+3 화염탄 (원소술사 전용)",
         "방어력 +(캐릭터 레벨에 비례)",
         "냉기 저항 +33%",
         "적 처치 시 마나 +2"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "zephyr",
@@ -662,7 +689,8 @@
         "번개 피해 1-50 추가",
         "방어력 +25"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "strength",
@@ -689,7 +717,8 @@
         "활력 +10",
         "적 처치 시 마나 +2"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "honor",
@@ -724,7 +753,8 @@
         "적 처치 시 마나 +2",
         "시야 +1"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "obedience",
@@ -742,7 +772,8 @@
       ],
       "sockets": 5,
       "bases": [
-        "폴암"
+        "폴암",
+        "창"
       ],
       "category": "weapon",
       "reqLevel": 41,
@@ -758,7 +789,8 @@
         "모든 저항 +20~30 (가변)",
         "착용 조건 -20%"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "crescent-moon",
@@ -789,9 +821,11 @@
         "적의 번개 저항 -35%",
         "상처 악화 확률 25%",
         "마법 흡수 +9~11 (가변)",
-        "적 처치 시 마나 +2"
+        "적 처치 시 마나 +2",
+        "18 레벨 영혼 늑대 소환 (충전)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "oath",
@@ -802,8 +836,8 @@
       ],
       "runes": [
         "shael",
-        "um",
         "pul",
+        "mal",
         "lum"
       ],
       "sockets": 4,
@@ -826,7 +860,8 @@
         "마법 흡수 +10~15",
         "울버린의 심장 / 강철 골렘 (충전)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "death",
@@ -860,9 +895,11 @@
         "적중 시 마나 7% 훔침",
         "강타 확률 50%",
         "치명적 공격 (캐릭터 레벨에 비례)",
-        "착용 조건 -20%"
+        "착용 조건 -20%",
+        "22 레벨 피의 골렘 (충전)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "phoenix",
@@ -892,9 +929,11 @@
         "적의 화염 저항 -28%",
         "원거리 공격 방어력 +350~400 (가변)",
         "화염 흡수 +15~21 (가변)",
-        "무기: 대상의 방어력 무시, 적중당 마나 14% 훔침"
+        "무기: 대상의 방어력 무시, 적중당 마나 14% 훔침(7%×2), 치명적 공격 20%",
+        "방패: 최대 생명력/마나 관련 옵션은 베이스에 따라 분기"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "last-wish",
@@ -934,7 +973,8 @@
         "적중 시 대상 실명",
         "마법 아이템 발견 확률 (캐릭터 레벨에 비례)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "exile",
@@ -968,7 +1008,8 @@
         "마법 아이템 발견 확률 25% 증가",
         "내구도 1 회복 (4초마다)"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "wealth",
@@ -996,7 +1037,8 @@
         "적 처치 시 마나 +2",
         "민첩 +10"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "peace",
@@ -1025,7 +1067,8 @@
         "냉기 저항 +30%",
         "공격자가 피해를 14 받음"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "myth",
@@ -1054,7 +1097,8 @@
         "공격자가 피해를 14 받음",
         "착용 조건 -15%"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "bone",
@@ -1082,7 +1126,8 @@
         "모든 저항 +30",
         "피해 7 감소"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "principle",
@@ -1111,7 +1156,8 @@
         "최대 독 저항 +5%",
         "화염 저항 +30%"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "rain",
@@ -1140,7 +1186,8 @@
         "마법 피해 7 감소",
         "받는 피해의 15%만큼 마나 회복"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     },
     {
       "id": "edge",
@@ -1172,7 +1219,8 @@
         "적 처치 시 마나 +2",
         "상점 물품 가격 15% 하락"
       ],
-      "verified": false
+      "verified": true,
+      "verifiedAt": "2026-07-24"
     }
   ]
 }

@@ -416,7 +416,7 @@ output.json
 ._*
 
 # Custom folder icons
-Icon
+Icon
 
 # Volume root files
 .DocumentRevisions-V100
@@ -543,4 +543,8 @@ playground.xcworkspace
 
 # Local preview / build artifacts
 tmp-serve/
+tmp-d2data-list.json
+
+# Game data dumps (regenerate items via npm run build:items)
+data/raw/
 

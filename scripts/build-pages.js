@@ -227,6 +227,119 @@ async function buildRecipesStatic() {
   }
 }
 
+const ITEM_TYPE_LABEL = {
+  helm: '투구',
+  armor: '갑옷',
+  gloves: '장갑',
+  boots: '신발',
+  belt: '허리띠',
+  shield: '방패',
+  amulet: '목걸이',
+  ring: '반지',
+  weapon: '무기',
+  charm: '참',
+  misc: '기타'
+};
+
+const ITEM_RARITY_LABEL = {
+  unique: '고유',
+  set: '세트'
+};
+
+const ITEM_TYPE_ORDER = [
+  'helm', 'armor', 'gloves', 'boots', 'belt', 'shield', 'amulet', 'ring', 'weapon', 'charm', 'misc'
+];
+
+function formatRequirements(req) {
+  if (!req || typeof req !== 'object') return '';
+  const parts = [];
+  if (req.level != null) parts.push(`요구 레벨 ${req.level}`);
+  if (req.str != null) parts.push(`힘 ${req.str}`);
+  if (req.dex != null) parts.push(`민첩 ${req.dex}`);
+  return parts.join(' · ');
+}
+
+function renderItemCard(item) {
+  const type = item.itemType || '';
+  const rarity = item.rarity || '';
+  const popular = Boolean(item.popular);
+  const options = Array.isArray(item.options) ? item.options : [];
+  const aliases = Array.isArray(item.aliases) ? item.aliases : [];
+  const tags = Array.isArray(item.tags) ? item.tags : [];
+  const search = normalizeSearch([
+    item.name,
+    item.nameEn,
+    item.id,
+    item.base,
+    item.setName,
+    item.notes,
+    popular ? '인기 popular' : '',
+    ...aliases,
+    ...options,
+    ...tags
+  ].join(' '));
+  const badges = [];
+  if (popular) badges.push('<span class="badge badge-popular">인기</span>');
+  const req = formatRequirements(item.requirements);
+  const optionsHtml = options.length
+    ? `<ul class="item-options">${options.map((o) => `<li>${escapeHtml(o)}</li>`).join('')}</ul>`
+    : '<p class="item-empty-line">옵션 정보 없음</p>';
+  const tagsHtml = tags.length
+    ? `<p class="item-tags">${tags.map((t) => `<span class="item-tag">${escapeHtml(t)}</span>`).join('')}</p>`
+    : '';
+  const notesHtml = item.notes
+    ? `<p class="item-notes">${escapeHtml(item.notes)}</p>`
+    : '';
+  const setLine = item.setName
+    ? `<p class="item-set"><strong>세트</strong> ${escapeHtml(item.setName)}</p>`
+    : '';
+
+  return [
+    `<article class="item-card" id="item-${escapeHtml(item.id)}" data-type="${escapeHtml(type)}" data-rarity="${escapeHtml(rarity)}" data-popular="${popular ? '1' : '0'}" data-search="${escapeHtml(search)}">`,
+    '  <header class="item-card-head">',
+    '    <div>',
+    `      <p class="item-rarity">${ITEM_RARITY_LABEL[rarity] || escapeHtml(rarity) || '기타'} · ${ITEM_TYPE_LABEL[type] || escapeHtml(type) || '기타'}</p>`,
+    `      <h2 class="item-name">${escapeHtml(item.name)}</h2>`,
+    `      <p class="item-meta">${escapeHtml(item.nameEn || '')}${req ? ` · ${escapeHtml(req)}` : ''}</p>`,
+    `      <p class="item-base"><strong>베이스</strong> ${escapeHtml(item.base || '-')}</p>`,
+    `      ${setLine}`,
+    '    </div>',
+    `    <div class="item-badges">${badges.join('')}</div>`,
+    '  </header>',
+    `  ${optionsHtml}`,
+    `  ${tagsHtml}`,
+    `  ${notesHtml}`,
+    '</article>'
+  ].join('\n');
+}
+
+async function buildItemsStatic() {
+  try {
+    const data = await readJson(dataPath('items.json'));
+    const items = [...(data.items || [])]
+      .map((item, index) => ({ item, index }))
+      .sort((a, b) => {
+        if (Boolean(a.item.popular) !== Boolean(b.item.popular)) {
+          return a.item.popular ? -1 : 1;
+        }
+        const ai = ITEM_TYPE_ORDER.indexOf(a.item.itemType);
+        const bi = ITEM_TYPE_ORDER.indexOf(b.item.itemType);
+        const ao = ai === -1 ? 99 : ai;
+        const bo = bi === -1 ? 99 : bi;
+        if (ao !== bo) return ao - bo;
+        return a.index - b.index;
+      })
+      .map(({ item }) => item);
+    if (items.length === 0) {
+      return '<p class="empty-state">등록된 아이템이 없습니다.</p>';
+    }
+    return items.map(renderItemCard).join('\n');
+  } catch (err) {
+    log.warn(`아이템 정적 HTML 생성 실패: ${err.message}`);
+    return '<p class="empty-state">아이템 데이터를 불러오지 못했습니다.</p>';
+  }
+}
+
 function buildTokens(site, ads, game) {
   const base = site.basePath ?? '/';
   return {
@@ -328,6 +441,7 @@ async function main() {
   const runesStatic = await buildRunesStatic();
   const runewordsStatic = await buildRunewordsStatic(tokens['{{BASE_PATH}}']);
   const recipesStatic = await buildRecipesStatic();
+  const itemsStatic = await buildItemsStatic();
 
   const files = await walk(PUBLIC_DIR);
   let processed = 0;
@@ -350,7 +464,8 @@ async function main() {
       '{{PAGE_CANONICAL}}': pageMeta.canonical || tokens['{{SITE_URL}}'],
       '{{RUNES_STATIC}}': runesStatic,
       '{{RUNEWORDS_STATIC}}': runewordsStatic,
-      '{{RECIPES_STATIC}}': recipesStatic
+      '{{RECIPES_STATIC}}': recipesStatic,
+      '{{ITEMS_STATIC}}': itemsStatic
     };
 
     let out = applyIncludes(raw, partials);
