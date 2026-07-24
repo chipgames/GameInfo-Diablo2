@@ -15,7 +15,7 @@
 | basePath | `config/site.json` | `/GameInfo-Diablo2` |
 | contactEmail | `config/site.json` | `chipwebgames@gmail.com` |
 | adsPublisherId | `config/ads.json` | `ca-pub-2533613198240039` |
-| googleVerification | `config/site.json` | `TBD` (발급 후 기입 → 메타 출력) |
+| googleVerification | `config/site.json` | 설정됨 (HTML 메타) |
 | naverVerification | `config/site.json` | `TBD` (발급 후 기입 → 메타 출력) |
 
 SEO 소유 확인·사이트맵 제출 절차: [`docs/seo-registration.md`](seo-registration.md)
