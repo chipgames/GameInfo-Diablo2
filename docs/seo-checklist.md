@@ -50,9 +50,10 @@ GitHub Pages 프로젝트 사이트(` /GameInfo-Diablo2/ `)에서 Google·네이
 
 ## 7. 소유확인 (배포 후)
 
-- [ ] Google: `https://chipgames.github.io/GameInfo-Diablo2/` URL 접두어 + 메타태그 (`TBD`)
-- [ ] 네이버: 호스트 `chipgames.github.io`에서 사이트맵 제출 (`TBD`)
-- [ ] 확인 코드 없으면 메타 태그 미출력
+- [ ] Google: `https://chipgames.github.io/GameInfo-Diablo2/` URL 접두어 + 메타태그 (`config/site.json` → `verification.googleVerification`)
+- [ ] 네이버: 메타태그 인증 (`verification.naverVerification`) 후 사이트맵 제출
+- [ ] 확인 코드가 `"TBD"`이면 메타 태그 미출력
+- [ ] 절차 상세: [`docs/seo-registration.md`](seo-registration.md)
 
 ## 8. 배포 후 수동 검증
 

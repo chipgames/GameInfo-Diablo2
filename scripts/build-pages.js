@@ -360,13 +360,23 @@ function buildTokens(site, ads, game) {
     '{{GAME_NAME_EN}}': game.nameEn ?? '',
     '{{ADSENSE_PUBLISHER_ID}}': ads.publisherId ?? '',
     '{{ADSENSE_ENABLED}}': String(Boolean(ads.enabled)),
-    '{{GOOGLE_VERIFICATION}}': site.verification?.googleVerification === 'TBD'
-      ? ''
-      : (site.verification?.googleVerification ?? ''),
-    '{{NAVER_VERIFICATION}}': site.verification?.naverVerification === 'TBD'
-      ? ''
-      : (site.verification?.naverVerification ?? '')
+    '{{GOOGLE_VERIFICATION_META}}': verificationMeta(
+      'google-site-verification',
+      site.verification?.googleVerification
+    ),
+    '{{NAVER_VERIFICATION_META}}': verificationMeta(
+      'naver-site-verification',
+      site.verification?.naverVerification
+    )
   };
+}
+
+/** TBD/빈 값이면 빈 문자열 — 빈 content 메타 태그를 출력하지 않음 */
+function verificationMeta(name, value) {
+  const code = String(value ?? '').trim();
+  if (!code || code === 'TBD') return '';
+  const safe = code.replace(/"/g, '');
+  return `<meta name="${name}" content="${safe}" />\n`;
 }
 
 function applyTokens(text, tokens) {

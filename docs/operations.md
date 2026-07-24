@@ -15,8 +15,10 @@
 | basePath | `config/site.json` | `/GameInfo-Diablo2` |
 | contactEmail | `config/site.json` | `chipwebgames@gmail.com` |
 | adsPublisherId | `config/ads.json` | `ca-pub-2533613198240039` |
-| googleVerification | `config/site.json` | `TBD` |
-| naverVerification | `config/site.json` | `TBD` |
+| googleVerification | `config/site.json` | `TBD` (발급 후 기입 → 메타 출력) |
+| naverVerification | `config/site.json` | `TBD` (발급 후 기입 → 메타 출력) |
+
+SEO 소유 확인·사이트맵 제출 절차: [`docs/seo-registration.md`](seo-registration.md)
 
 비밀값이 필요한 경우에만 GitHub Actions Secrets를 사용한다. 현재 필수 비밀값은 없다.
 
