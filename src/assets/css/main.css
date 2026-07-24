@@ -439,8 +439,16 @@ a:hover { color: var(--accent-soft); }
 }
 
 .ad-slot {
-  min-height: 90px;
   margin-block: 1.75rem;
+}
+.ad-slot:not(.ad-slot-live):empty {
+  display: none;
+  margin: 0;
+  min-height: 0;
+}
+.ad-slot-live {
+  min-height: 90px;
+  display: block;
 }
 
 /* Footer */

@@ -1,8 +1,9 @@
 {
-  "enabled": false,
+  "enabled": true,
   "provider": "google-adsense",
   "publisherId": "ca-pub-2533613198240039",
-  "note": "AdSense 승인 및 검증 전에는 enabled=false로 두고 광고 스크립트를 실행하지 않는다. 자리(placeholder)만 예약해 CLS를 방지한다.",
+  "pageLevelAds": true,
+  "note": "루트 사이트와 동일 publisher. Auto/페이지 단위 광고. 개별 슬롯 ID는 AdSense에서 발급 후 slots에 기입.",
   "slots": {
     "afterFirstSection": {
       "slotId": "TBD"
