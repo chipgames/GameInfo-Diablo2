@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title>아이템 감정 · ChipGames 디아블로 2 레저렉션 정보</title>
+  <meta name="description" content="디아블로 2 레저렉션 미확인 아이템 감정 방법과, 이름·별칭·옵션으로 고유·세트 아이템을 찾아보는 검색." />
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://chipgames.github.io/GameInfo-Diablo2/identify/" />
+<meta name="google-site-verification" content="xhCWqvCeZno7jvms-kp5z7ABg7_lh_xocG4IpT9HY2c" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:title" content="아이템 감정 · ChipGames 디아블로 2 레저렉션 정보" />
+<meta property="og:description" content="디아블로 2 레저렉션 미확인 아이템 감정 방법과, 이름·별칭·옵션으로 고유·세트 아이템을 찾아보는 검색." />
+<meta property="og:url" content="https://chipgames.github.io/GameInfo-Diablo2/identify/" />
+<meta property="og:image" content="https://chipgames.github.io/GameInfo-Diablo2/images/og-default.png" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<meta name="theme-color" content="#f5f5f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1c1917" media="(prefers-color-scheme: dark)" />
+
+<link rel="icon" href="/GameInfo-Diablo2/images/ChipGames_favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/GameInfo-Diablo2/images/ChipGames_favicon-32x32.png" />
+<link rel="apple-touch-icon" href="/GameInfo-Diablo2/images/ChipGames_favicon-180x180.png" />
+<link rel="manifest" href="/GameInfo-Diablo2/manifest.webmanifest" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="dns-prefetch" href="//pagead2.googlesyndication.com" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/GameInfo-Diablo2/assets/css/main.css" />
+
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
+</script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/GameInfo-Diablo2/">
+      <img src="/GameInfo-Diablo2/images/ChipGames_Logo.webp" alt="ChipGames" width="36" height="36" />
+      <span class="brand-text">
+        <span class="brand-mark">ChipGames</span>
+        <span class="brand-name">디아블로 2: 레저렉션</span>
+      </span>
+    </a>
+
+    <button
+      id="nav-toggle"
+      class="nav-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="메뉴 열기"
+    >
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="/GameInfo-Diablo2/runes/">룬</a>
+      <a href="/GameInfo-Diablo2/runewords/">룬워드</a>
+      <a href="/GameInfo-Diablo2/recipes/">조합법</a>
+      <a href="/GameInfo-Diablo2/items/">아이템</a>
+      <a href="/GameInfo-Diablo2/identify/">아이템 감정</a>
+      <a href="/GameInfo-Diablo2/guides/">가이드</a>
+      <a href="/GameInfo-Diablo2/videos/">영상</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="테마 전환" aria-pressed="false">
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span class="theme-toggle-label">테마</span>
+    </button>
+  </div>
+</header>
+
+  <main id="main" class="container page-main">
+    <header class="page-header">
+      <h1>아이템 감정</h1>
+      <p class="page-lead">
+        게임 안에서 미확인 아이템을 감정하는 방법과, 드롭된 아이템이 무엇인지 이름·별칭·옵션으로 찾아보는 검색입니다.
+      </p>
+    </header>
+
+    <aside class="notice" role="note">
+      <p>
+        상세 옵션·요구 레벨은 <a href="/GameInfo-Diablo2/items/">아이템</a> 목록을 참고하세요.
+        거래 시세는 다루지 않습니다.
+      </p>
+    </aside>
+
+    <section class="section" aria-labelledby="lookup-heading">
+      <div class="section-head">
+        <h2 id="lookup-heading">아이템 찾아보기</h2>
+      </div>
+      <p class="page-lead identify-lookup-lead">
+        한글·영문명, 별칭(예: 안다뚜껑), 옵션 일부를 입력하면 고유·세트 후보를 보여 줍니다.
+      </p>
+      <section class="filter-bar filter-bar-identify" aria-label="아이템 감정 검색">
+        <label class="filter-field filter-field-grow">
+          <span class="filter-label">검색</span>
+          <input
+            id="identify-search"
+            type="search"
+            placeholder="이름, 별칭, 베이스, 옵션…"
+            autocomplete="off"
+          />
+        </label>
+        <p id="identify-count" class="filter-count" aria-live="polite"></p>
+      </section>
+      <div id="identify-results" class="identify-results" role="list"></div>
+      <p id="identify-hint" class="empty-state">검색어를 입력하면 결과가 나타납니다.</p>
+      <p id="identify-empty" class="empty-state" hidden>조건에 맞는 아이템이 없습니다.</p>
+      <p id="identify-error" class="empty-state" hidden>아이템 데이터를 불러오지 못했습니다.</p>
+    </section>
+
+    <article class="prose">
+      <h2>게임에서 감정하는 방법</h2>
+      <p>
+        드롭된 노멀·매직·레어·유니크·세트 등은 감정하기 전까지 옵션이 보이지 않습니다.
+        아래 방법 중 하나로 감정을 완료하면 실제 옵션을 확인할 수 있습니다.
+      </p>
+
+      <h3>1. 감정 두루마리 (Identify Scroll)</h3>
+      <ul>
+        <li>인벤토리에서 두루마리를 우클릭(또는 사용)한 뒤, 미확인 아이템을 클릭합니다.</li>
+        <li>상점·드롭·상자에서 구할 수 있으며, 한 번에 아이템 하나만 감정합니다.</li>
+      </ul>
+
+      <h3>2. 데커드 케인</h3>
+      <ul>
+        <li>액트 1 퀘스트를 진행하면 마을에서 케인을 만날 수 있습니다.</li>
+        <li>케인에게 말을 걸면 인벤토리의 미확인 아이템을 한꺼번에 감정해 줍니다.</li>
+        <li>퀘스트 보상 이후에는 무료(또는 매우 저렴)로 감정을 맡길 수 있어, 두루마리보다 효율적입니다.</li>
+      </ul>
+
+      <h3>3. 마을 상인</h3>
+      <ul>
+        <li>일부 상인은 골드를 받고 감정을 대행합니다.</li>
+        <li>케인·두루마리가 없을 때 임시로 쓸 수 있지만, 비용이 더 드는 편입니다.</li>
+      </ul>
+
+      <h2>감정 전에 알아두면 좋은 점</h2>
+      <ul>
+        <li>미확인 상태에서도 아이템 종류(무기·갑옷 등)와 등급 색은 대략 구분할 수 있습니다.</li>
+        <li>인벤토리가 가득하면 두루마리·재료 공간을 먼저 확보하는 편이 좋습니다.</li>
+        <li>감정 후 쓸모없는 아이템은 상인에게 팔거나, 재료로 남길지 빠르게 정리하세요.</li>
+      </ul>
+    </article>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="/GameInfo-Diablo2/about/">사이트 소개</a>
+        <a href="/GameInfo-Diablo2/sources/">출처·편집 원칙</a>
+        <a href="/GameInfo-Diablo2/privacy/">개인정보처리방침</a>
+        <a href="/GameInfo-Diablo2/terms/">이용약관</a>
+        <a href="/GameInfo-Diablo2/copyright/">저작권·삭제 요청</a>
+        <a href="/GameInfo-Diablo2/contact/">문의</a>
+      </nav>
+
+      <section class="related-services" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="related-title">ChipGames 서비스</h2>
+        <ul>
+          <li>
+            <a href="https://chipgames.github.io/" target="_blank" rel="noopener noreferrer">
+              게임 쉼터 <small>(무료 웹게임)</small>
+            </a>
+          </li>
+          <li>
+            <a href="https://lotto-generato.web.app/" target="_blank" rel="noopener noreferrer">
+              대박 나기 <small>(로또 번호 생성기 · 참고용, 당첨 보장 아님)</small>
+            </a>
+          </li>
+        </ul>
+        <p class="related-note">위 링크는 광고가 아니라 ChipGames의 자체·연계 서비스입니다.</p>
+      </section>
+    </div>
+
+    <p class="copyright">
+      &copy; <span id="year">2026</span> ChipGames ·
+      디아블로 II 및 관련 자산의 저작권은 Blizzard Entertainment, Inc.에 있으며 본 사이트와 제휴 관계가 없습니다.
+    </p>
+  </div>
+</footer>
+
+<div class="container">
+  <div class="ad-slot" data-ad-slot="beforeFooter" aria-hidden="true"></div>
+</div>
+
+<script src="/GameInfo-Diablo2/assets/js/theme.js"></script>
+<script src="/GameInfo-Diablo2/assets/js/nav.js"></script>
+<script src="/GameInfo-Diablo2/assets/js/ads.js"></script>
+
+  <script type="module" src="/GameInfo-Diablo2/assets/js/identify.js"></script>
+</body>
+</html>

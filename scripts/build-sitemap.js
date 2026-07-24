@@ -15,6 +15,7 @@ const STATIC_PATHS = [
   { path: 'runewords/', changefreq: 'weekly', priority: '0.8' },
   { path: 'recipes/', changefreq: 'weekly', priority: '0.7' },
   { path: 'items/', changefreq: 'weekly', priority: '0.7' },
+  { path: 'identify/', changefreq: 'monthly', priority: '0.6' },
   { path: 'guides/', changefreq: 'weekly', priority: '0.7' },
   { path: 'videos/', changefreq: 'weekly', priority: '0.6' }
 ];
