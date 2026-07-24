@@ -340,6 +340,102 @@ async function buildItemsStatic() {
   }
 }
 
+const GUIDE_CATEGORY_LABEL = {
+  beginner: '초보',
+  systems: '시스템',
+  reference: '사이트 활용'
+};
+
+function renderGuideSection(section) {
+  const parts = [];
+  if (section.heading) {
+    parts.push(`    <h3>${escapeHtml(section.heading)}</h3>`);
+  }
+  for (const p of section.paragraphs || []) {
+    parts.push(`    <p>${escapeHtml(p)}</p>`);
+  }
+  if (section.bullets?.length) {
+    parts.push('    <ul>');
+    for (const b of section.bullets) {
+      parts.push(`      <li>${escapeHtml(b)}</li>`);
+    }
+    parts.push('    </ul>');
+  }
+  return parts.join('\n');
+}
+
+function renderGuideCard(item, basePath) {
+  const category = item.category || '';
+  const search = normalizeSearch(
+    [item.title, item.summary, ...(item.tags || []), category, GUIDE_CATEGORY_LABEL[category] || '']
+      .concat((item.sections || []).flatMap((s) => [
+        s.heading,
+        ...(s.paragraphs || []),
+        ...(s.bullets || [])
+      ]))
+      .join(' ')
+  );
+  const badge = item.verified
+    ? ''
+    : '<span class="badge badge-draft">초안</span>';
+  const catLabel = GUIDE_CATEGORY_LABEL[category] || category || '가이드';
+  const reviewed = item.reviewedAt
+    ? `검수 ${String(item.reviewedAt).slice(0, 10)}${item.reviewedVersion ? ` · v${escapeHtml(item.reviewedVersion)}` : ''}`
+    : '';
+
+  const sectionsHtml = (item.sections || []).map(renderGuideSection).join('\n');
+
+  let relatedHtml = '';
+  if (item.related?.length) {
+    const links = item.related
+      .map((r) => {
+        const href = `${basePath}${String(r.path || '').replace(/^\//, '')}`;
+        return `<a href="${escapeHtml(href)}">${escapeHtml(r.label)}</a>`;
+      })
+      .join('');
+    relatedHtml = `  <p class="guide-related"><span>관련</span> ${links}</p>`;
+  }
+
+  const tagsHtml = (item.tags || []).length
+    ? `  <p class="item-tags">${(item.tags || []).map((t) => `<span class="item-tag">${escapeHtml(t)}</span>`).join('')}</p>`
+    : '';
+
+  return [
+    `<article class="guide-card" id="${escapeHtml(item.slug)}" data-category="${escapeHtml(category)}" data-search="${escapeHtml(search)}">`,
+    '  <header class="guide-card-head">',
+    '    <div>',
+    `      <p class="guide-kicker">${escapeHtml(catLabel)}</p>`,
+    `      <h2 class="guide-title">${escapeHtml(item.title)}</h2>`,
+    `      <p class="guide-summary">${escapeHtml(item.summary)}</p>`,
+    reviewed ? `      <p class="guide-meta">${reviewed}</p>` : '',
+    '    </div>',
+    `    ${badge}`,
+    '  </header>',
+    '  <div class="guide-body prose">',
+    sectionsHtml,
+    '  </div>',
+    relatedHtml,
+    tagsHtml,
+    '</article>'
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+async function buildGuidesStatic(basePath) {
+  try {
+    const data = await readJson(dataPath('guides.json'));
+    const items = (data.items || []).filter((g) => g.verified !== false);
+    if (items.length === 0) {
+      return '<p class="empty-state">등록된 가이드가 없습니다.</p>';
+    }
+    return items.map((item) => renderGuideCard(item, basePath)).join('\n');
+  } catch (err) {
+    log.warn(`가이드 정적 HTML 생성 실패: ${err.message}`);
+    return '<p class="empty-state">가이드 데이터를 불러오지 못했습니다.</p>';
+  }
+}
+
 function buildTokens(site, ads, game) {
   const base = site.basePath ?? '/';
   return {
@@ -452,6 +548,7 @@ async function main() {
   const runewordsStatic = await buildRunewordsStatic(tokens['{{BASE_PATH}}']);
   const recipesStatic = await buildRecipesStatic();
   const itemsStatic = await buildItemsStatic();
+  const guidesStatic = await buildGuidesStatic(tokens['{{BASE_PATH}}']);
 
   const files = await walk(PUBLIC_DIR);
   let processed = 0;
@@ -475,7 +572,8 @@ async function main() {
       '{{RUNES_STATIC}}': runesStatic,
       '{{RUNEWORDS_STATIC}}': runewordsStatic,
       '{{RECIPES_STATIC}}': recipesStatic,
-      '{{ITEMS_STATIC}}': itemsStatic
+      '{{ITEMS_STATIC}}': itemsStatic,
+      '{{GUIDES_STATIC}}': guidesStatic
     };
 
     let out = applyIncludes(raw, partials);

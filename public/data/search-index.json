@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "gameId": "diablo-2-resurrected",
-  "generatedAt": "2026-07-24T06:21:30.361Z",
-  "count": 636,
+  "generatedAt": "2026-07-24T06:49:25.452Z",
+  "count": 641,
   "entries": [
     {
       "id": "rune-el",
@@ -7136,6 +7136,77 @@
       "tags": [],
       "url": null,
       "slug": null
+    },
+    {
+      "id": "beginner-start",
+      "type": "guide",
+      "title": "초보자 시작 가이드",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "초보",
+        "입문",
+        "액트"
+      ],
+      "url": "guides/#beginner-start",
+      "slug": "beginner-start"
+    },
+    {
+      "id": "runes-runewords-basics",
+      "type": "guide",
+      "title": "룬과 룬워드 입문",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "룬",
+        "룬워드",
+        "소켓"
+      ],
+      "url": "guides/#runes-runewords-basics",
+      "slug": "runes-runewords-basics"
+    },
+    {
+      "id": "horadric-cube-tips",
+      "type": "guide",
+      "title": "호라드릭 큐브 활용 팁",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "큐브",
+        "조합",
+        "보석"
+      ],
+      "url": "guides/#horadric-cube-tips",
+      "slug": "horadric-cube-tips"
+    },
+    {
+      "id": "item-options-trading-terms",
+      "type": "guide",
+      "title": "아이템 옵션·거래 용어 읽기",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "아이템",
+        "거래",
+        "용어",
+        "MF"
+      ],
+      "url": "guides/#item-options-trading-terms",
+      "slug": "item-options-trading-terms"
+    },
+    {
+      "id": "how-to-use-this-site",
+      "type": "guide",
+      "title": "이 사이트에서 정보 찾는 법",
+      "nameEn": null,
+      "aliases": [],
+      "tags": [
+        "사이트",
+        "검색",
+        "필터"
+      ],
+      "url": "guides/#how-to-use-this-site",
+      "slug": "how-to-use-this-site"
     }
   ]
 }

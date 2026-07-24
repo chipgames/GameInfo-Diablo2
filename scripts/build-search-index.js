@@ -38,7 +38,9 @@ async function main() {
         aliases: item.aliases ?? [],
         tags,
         popular: Boolean(item.popular) || undefined,
-        url: item.url ?? null,
+        url:
+          item.url ??
+          (src.type === 'guide' && item.slug ? `guides/#${item.slug}` : null),
         slug: item.slug ?? item.key ?? null
       });
     }

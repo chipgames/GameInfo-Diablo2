@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <title>가이드 · {{SITE_NAME}}</title>
-  <meta name="description" content="디아블로 2 레저렉션 팁과 가이드." />
+  <meta name="description" content="디아블로 2 레저렉션 초보 입문, 룬·큐브·아이템 용어, 사이트 사용법 등 직접 작성한 가이드." />
   {{INCLUDE:head}}
 </head>
 <body>
@@ -10,13 +10,52 @@
   <main id="main" class="container page-main">
     <header class="page-header">
       <h1>가이드</h1>
-      <p class="page-lead">직접 작성한 팁과 가이드를 게시합니다.</p>
+      <p class="page-lead">
+        {{GAME_NAME}}을 빠르게 익히기 위한 팁과 입문 글입니다. ChipGames가 직접 작성·검수합니다.
+      </p>
     </header>
-    <div class="coming-soon">
-      <p>첫 가이드를 준비 중입니다.</p>
-      <a class="btn btn-primary" href="{{BASE_PATH}}">홈으로</a>
+
+    <aside class="notice" role="note">
+      <p>
+        직업별 엔드 빌드·시세는 다루지 않습니다.
+        수치·조합은 <a href="{{BASE_PATH}}runes/">룬</a>·<a href="{{BASE_PATH}}runewords/">룬워드</a>·<a href="{{BASE_PATH}}recipes/">조합법</a>·<a href="{{BASE_PATH}}items/">아이템</a> 페이지를 함께 보세요.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-guide" aria-label="가이드 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="guide-search"
+          type="search"
+          placeholder="제목, 태그, 본문…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">분류</span>
+        <select id="guide-category">
+          <option value="all">전체</option>
+          <option value="beginner">초보</option>
+          <option value="systems">시스템</option>
+          <option value="reference">사이트 활용</option>
+        </select>
+      </label>
+      <p id="guide-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <nav class="guide-toc" aria-label="가이드 목차">
+      <p class="guide-toc-label">목차</p>
+      <ul id="guide-toc-list" class="guide-toc-list"></ul>
+    </nav>
+
+    <div id="guide-list" class="guide-list">
+      {{GUIDES_STATIC}}
     </div>
+
+    <p id="guide-empty" class="empty-state" hidden>조건에 맞는 가이드가 없습니다.</p>
   </main>
   {{INCLUDE:footer}}
+  <script type="module" src="{{BASE_PATH}}assets/js/guides.js"></script>
 </body>
 </html>

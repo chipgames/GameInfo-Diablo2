@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <title>가이드 · ChipGames 디아블로 2 레저렉션 정보</title>
-  <meta name="description" content="디아블로 2 레저렉션 팁과 가이드." />
+  <meta name="description" content="디아블로 2 레저렉션 초보 입문, 룬·큐브·아이템 용어, 사이트 사용법 등 직접 작성한 가이드." />
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="canonical" href="https://chipgames.github.io/GameInfo-Diablo2/guides/" />
@@ -11,7 +11,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="ChipGames 디아블로 2 레저렉션 정보" />
 <meta property="og:title" content="가이드 · ChipGames 디아블로 2 레저렉션 정보" />
-<meta property="og:description" content="디아블로 2 레저렉션 팁과 가이드." />
+<meta property="og:description" content="디아블로 2 레저렉션 초보 입문, 룬·큐브·아이템 용어, 사이트 사용법 등 직접 작성한 가이드." />
 <meta property="og:url" content="https://chipgames.github.io/GameInfo-Diablo2/guides/" />
 <meta property="og:image" content="https://chipgames.github.io/GameInfo-Diablo2/images/og-default.png" />
 <meta property="og:locale" content="ko_KR" />
@@ -87,12 +87,193 @@
   <main id="main" class="container page-main">
     <header class="page-header">
       <h1>가이드</h1>
-      <p class="page-lead">직접 작성한 팁과 가이드를 게시합니다.</p>
+      <p class="page-lead">
+        디아블로 2: 레저렉션을 빠르게 익히기 위한 팁과 입문 글입니다. ChipGames가 직접 작성·검수합니다.
+      </p>
     </header>
-    <div class="coming-soon">
-      <p>첫 가이드를 준비 중입니다.</p>
-      <a class="btn btn-primary" href="/GameInfo-Diablo2/">홈으로</a>
+
+    <aside class="notice" role="note">
+      <p>
+        직업별 엔드 빌드·시세는 다루지 않습니다.
+        수치·조합은 <a href="/GameInfo-Diablo2/runes/">룬</a>·<a href="/GameInfo-Diablo2/runewords/">룬워드</a>·<a href="/GameInfo-Diablo2/recipes/">조합법</a>·<a href="/GameInfo-Diablo2/items/">아이템</a> 페이지를 함께 보세요.
+      </p>
+    </aside>
+
+    <section class="filter-bar filter-bar-guide" aria-label="가이드 검색·필터">
+      <label class="filter-field">
+        <span class="filter-label">검색</span>
+        <input
+          id="guide-search"
+          type="search"
+          placeholder="제목, 태그, 본문…"
+          autocomplete="off"
+        />
+      </label>
+      <label class="filter-field">
+        <span class="filter-label">분류</span>
+        <select id="guide-category">
+          <option value="all">전체</option>
+          <option value="beginner">초보</option>
+          <option value="systems">시스템</option>
+          <option value="reference">사이트 활용</option>
+        </select>
+      </label>
+      <p id="guide-count" class="filter-count" aria-live="polite"></p>
+    </section>
+
+    <nav class="guide-toc" aria-label="가이드 목차">
+      <p class="guide-toc-label">목차</p>
+      <ul id="guide-toc-list" class="guide-toc-list"></ul>
+    </nav>
+
+    <div id="guide-list" class="guide-list">
+      <article class="guide-card" id="beginner-start" data-category="beginner" data-search="초보자시작가이드난이도·액트진행,마을·상인·저장,초반에알아두면좋은습관을정리합니다.초보입문액트beginner초보이가이드의대상디아블로2레저렉션을처음시작하거나,오래쉬었다가돌아온플레이어를위한짧은입문입니다.직업별스킬트리는다루지않고,공통으로알아두면좋은진행요령만정리합니다.난이도와진행일반→악몽→지옥순으로난이도가올라갑니다.처음에는일반에서스토리와조작에익숙해지는것을권합니다.각난이도는액트1~5로나뉩니다.막히면레벨·장비·용병을보강한뒤다시도전하는편이효율적입니다.저장은자주하세요.웨이포인트와포털을적극활용합니다.상인에게물건감정(identify)·수리·용병고용을할수있습니다.인벤토리가가득차면재료·보석·룬부터남기고잡템은정리하세요.초반에챙길것생명력·저항이붙는방어구와벨트(물약칸)를우선합니다.이동속도가붙은신발은파밍·도망에큰도움이됩니다.용병은초반생존과딜을나눠주는동료입니다.액트에맞는용병을고용해보세요.호라드릭큐브는스토리중손에넣습니다.이후재료승급·소켓·조합에씁니다.이사이트에서이어서볼것룬이름과효과가헷갈리면룬페이지를,자주쓰는조합은룬워드·큐브조합법페이지를참고하세요.">
+  <header class="guide-card-head">
+    <div>
+      <p class="guide-kicker">초보</p>
+      <h2 class="guide-title">초보자 시작 가이드</h2>
+      <p class="guide-summary">난이도·액트 진행, 마을·상인·저장, 초반에 알아두면 좋은 습관을 정리합니다.</p>
+      <p class="guide-meta">검수 2026-07-24 · v2.7</p>
     </div>
+    
+  </header>
+  <div class="guide-body prose">
+    <h3>이 가이드의 대상</h3>
+    <p>디아블로 2 레저렉션을 처음 시작하거나, 오래 쉬었다가 돌아온 플레이어를 위한 짧은 입문입니다. 직업별 스킬 트리는 다루지 않고, 공통으로 알아두면 좋은 진행 요령만 정리합니다.</p>
+    <h3>난이도와 진행</h3>
+    <p>일반 → 악몽 → 지옥 순으로 난이도가 올라갑니다. 처음에는 일반에서 스토리와 조작에 익숙해지는 것을 권합니다.</p>
+    <p>각 난이도는 액트 1~5로 나뉩니다. 막히면 레벨·장비·용병을 보강한 뒤 다시 도전하는 편이 효율적입니다.</p>
+    <ul>
+      <li>저장은 자주 하세요. 웨이포인트와 포털을 적극 활용합니다.</li>
+      <li>상인에게 물건 감정(Identify)·수리·용병 고용을 할 수 있습니다.</li>
+      <li>인벤토리가 가득 차면 재료·보석·룬부터 남기고 잡템은 정리하세요.</li>
+    </ul>
+    <h3>초반에 챙길 것</h3>
+    <ul>
+      <li>생명력·저항이 붙는 방어구와 벨트(물약 칸)를 우선합니다.</li>
+      <li>이동 속도가 붙은 신발은 파밍·도망에 큰 도움이 됩니다.</li>
+      <li>용병은 초반 생존과 딜을 나눠 주는 동료입니다. 액트에 맞는 용병을 고용해 보세요.</li>
+      <li>호라드릭 큐브는 스토리 중 손에 넣습니다. 이후 재료 승급·소켓·조합에 씁니다.</li>
+    </ul>
+    <h3>이 사이트에서 이어서 볼 것</h3>
+    <p>룬 이름과 효과가 헷갈리면 룬 페이지를, 자주 쓰는 조합은 룬워드·큐브 조합법 페이지를 참고하세요.</p>
+  </div>
+  <p class="guide-related"><span>관련</span> <a href="/GameInfo-Diablo2/runes/">룬</a><a href="/GameInfo-Diablo2/runewords/">룬워드</a><a href="/GameInfo-Diablo2/recipes/">큐브 조합법</a></p>
+  <p class="item-tags"><span class="item-tag">초보</span><span class="item-tag">입문</span><span class="item-tag">액트</span></p>
+</article>
+<article class="guide-card" id="runes-runewords-basics" data-category="beginner" data-search="룬과룬워드입문룬이무엇인지,소켓·순서·베이스가왜중요한지,사이트에서어떻게찾는지설명합니다.룬룬워드소켓beginner초보룬이란?룬은소켓이있는장비에꽂아효과를얻는재료입니다.el(엘)부터zod(조드)까지등급이있으며,높은룬일수록요구레벨과효과가커집니다.룬워드란?정해진종류의소켓장비에,정해진룬을정해진순서대로꽂으면특별한세트효과가발동합니다.순서가하나라도틀리거나소켓수가다르면룬워드가되지않습니다.베이스(갑옷·투구·무기등)와홈(소켓)수가맞아야합니다.룬순서는왼쪽(또는위)부터가이드에적힌그대로입니다.이미마법·희귀옵션이붙은아이템이아니라,보통은일반(흰템)소켓장비를씁니다.사이트에서확인하는법룬페이지에서한국어·영문명과장착효과를검색하세요.룬워드페이지에서는룬순서·홈수·허용베이스를확인할수있습니다.">
+  <header class="guide-card-head">
+    <div>
+      <p class="guide-kicker">초보</p>
+      <h2 class="guide-title">룬과 룬워드 입문</h2>
+      <p class="guide-summary">룬이 무엇인지, 소켓·순서·베이스가 왜 중요한지, 사이트에서 어떻게 찾는지 설명합니다.</p>
+      <p class="guide-meta">검수 2026-07-24 · v2.7</p>
+    </div>
+    
+  </header>
+  <div class="guide-body prose">
+    <h3>룬이란?</h3>
+    <p>룬은 소켓이 있는 장비에 꽂아 효과를 얻는 재료입니다. El(엘)부터 Zod(조드)까지 등급이 있으며, 높은 룬일수록 요구 레벨과 효과가 커집니다.</p>
+    <h3>룬워드란?</h3>
+    <p>정해진 종류의 소켓 장비에, 정해진 룬을 정해진 순서대로 꽂으면 특별한 세트 효과가 발동합니다. 순서가 하나라도 틀리거나 소켓 수가 다르면 룬워드가 되지 않습니다.</p>
+    <ul>
+      <li>베이스(갑옷·투구·무기 등)와 홈(소켓) 수가 맞아야 합니다.</li>
+      <li>룬 순서는 왼쪽(또는 위)부터 가이드에 적힌 그대로입니다.</li>
+      <li>이미 마법·희귀 옵션이 붙은 아이템이 아니라, 보통은 일반(흰템) 소켓 장비를 씁니다.</li>
+    </ul>
+    <h3>사이트에서 확인하는 법</h3>
+    <p>룬 페이지에서 한국어·영문명과 장착 효과를 검색하세요. 룬워드 페이지에서는 룬 순서·홈 수·허용 베이스를 확인할 수 있습니다.</p>
+  </div>
+  <p class="guide-related"><span>관련</span> <a href="/GameInfo-Diablo2/runes/">룬 목록</a><a href="/GameInfo-Diablo2/runewords/">룬워드 목록</a></p>
+  <p class="item-tags"><span class="item-tag">룬</span><span class="item-tag">룬워드</span><span class="item-tag">소켓</span></p>
+</article>
+<article class="guide-card" id="horadric-cube-tips" data-category="systems" data-search="호라드릭큐브활용팁큐브로할수있는일(룬·보석승급,소켓,수리등)과자주하는실수를정리합니다.큐브조합보석systems시스템큐브로하는일호라드릭큐브는재료를넣고변환(transmute)해다른결과물을만드는장치입니다.대표적으로룬·보석승급,소켓추가,수리·충전,일부제작(크래프트)이있습니다.자주하는실수재료개수·종류가공식조합과다르면아무일도일어나지않습니다.소켓조합은아이템등급·종류제한이있습니다.결과를기대하기전에조합법페이지를확인하세요.귀중품은변환전에한번더확인하세요.되돌릴수없는조합이있습니다.이사이트에서큐브조합법페이지에서분류(룬·보석·소켓·수리등)와검색으로원하는공식을찾을수있습니다.룬이름은룬페이지표기를따릅니다.">
+  <header class="guide-card-head">
+    <div>
+      <p class="guide-kicker">시스템</p>
+      <h2 class="guide-title">호라드릭 큐브 활용 팁</h2>
+      <p class="guide-summary">큐브로 할 수 있는 일(룬·보석 승급, 소켓, 수리 등)과 자주 하는 실수를 정리합니다.</p>
+      <p class="guide-meta">검수 2026-07-24 · v2.7</p>
+    </div>
+    
+  </header>
+  <div class="guide-body prose">
+    <h3>큐브로 하는 일</h3>
+    <p>호라드릭 큐브는 재료를 넣고 변환(Transmute)해 다른 결과물을 만드는 장치입니다. 대표적으로 룬·보석 승급, 소켓 추가, 수리·충전, 일부 제작(크래프트)이 있습니다.</p>
+    <h3>자주 하는 실수</h3>
+    <ul>
+      <li>재료 개수·종류가 공식 조합과 다르면 아무 일도 일어나지 않습니다.</li>
+      <li>소켓 조합은 아이템 등급·종류 제한이 있습니다. 결과를 기대하기 전에 조합법 페이지를 확인하세요.</li>
+      <li>귀중품은 변환 전에 한 번 더 확인하세요. 되돌릴 수 없는 조합이 있습니다.</li>
+    </ul>
+    <h3>이 사이트에서</h3>
+    <p>큐브 조합법 페이지에서 분류(룬·보석·소켓·수리 등)와 검색으로 원하는 공식을 찾을 수 있습니다. 룬 이름은 룬 페이지 표기를 따릅니다.</p>
+  </div>
+  <p class="guide-related"><span>관련</span> <a href="/GameInfo-Diablo2/recipes/">큐브 조합법</a><a href="/GameInfo-Diablo2/runes/">룬</a></p>
+  <p class="item-tags"><span class="item-tag">큐브</span><span class="item-tag">조합</span><span class="item-tag">보석</span></p>
+</article>
+<article class="guide-card" id="item-options-trading-terms" data-category="systems" data-search="아이템옵션·거래용어읽기한글옵션옆에영어가같이적힌이유와,mf·ias등거래에서자주쓰는약어를소개합니다.아이템거래용어mfsystems시스템한글(영문)표기이사이트의아이템옵션은거래·검색편의를위해한글명뒤에영문옵션을함께적습니다.예:마법아이템발견확률증가(betterchanceofgettingmagicitems).아이템이름·베이스·세트명도가능하면공식한글명(영문명)형식을사용합니다.자주보는약어mf—magicfind,마법아이템발견확률ias—increasedattackspeed,공격속도fcr—fastercastrate,시전속도fhr—fasterhitrecovery,타격회복속도frw—fasterrun/walk,달리기/걷기속도ed—enhanceddamage/defense,피해·방어력%증가cb/ds—crushingblow/deadlystrike,강타·치명적공격인기배지아이템페이지의「인기」배지는거래·빌드에서자주언급되는항목을표시합니다.시세나티어순위가아니며,필터에서「인기만」으로좁혀볼수있습니다.">
+  <header class="guide-card-head">
+    <div>
+      <p class="guide-kicker">시스템</p>
+      <h2 class="guide-title">아이템 옵션·거래 용어 읽기</h2>
+      <p class="guide-summary">한글 옵션 옆에 영어가 같이 적힌 이유와, MF·IAS 등 거래에서 자주 쓰는 약어를 소개합니다.</p>
+      <p class="guide-meta">검수 2026-07-24 · v2.7</p>
+    </div>
+    
+  </header>
+  <div class="guide-body prose">
+    <h3>한글 (영문) 표기</h3>
+    <p>이 사이트의 아이템 옵션은 거래·검색 편의를 위해 한글명 뒤에 영문 옵션을 함께 적습니다. 예: 마법 아이템 발견 확률 증가 (Better Chance of Getting Magic Items).</p>
+    <p>아이템 이름·베이스·세트명도 가능하면 공식 한글명 (영문명) 형식을 사용합니다.</p>
+    <h3>자주 보는 약어</h3>
+    <ul>
+      <li>MF — Magic Find, 마법 아이템 발견 확률</li>
+      <li>IAS — Increased Attack Speed, 공격 속도</li>
+      <li>FCR — Faster Cast Rate, 시전 속도</li>
+      <li>FHR — Faster Hit Recovery, 타격 회복 속도</li>
+      <li>FRW — Faster Run/Walk, 달리기/걷기 속도</li>
+      <li>ED — Enhanced Damage/Defense, 피해·방어력 % 증가</li>
+      <li>CB / DS — Crushing Blow / Deadly Strike, 강타·치명적 공격</li>
+    </ul>
+    <h3>인기 배지</h3>
+    <p>아이템 페이지의 「인기」 배지는 거래·빌드에서 자주 언급되는 항목을 표시합니다. 시세나 티어 순위가 아니며, 필터에서 「인기만」으로 좁혀 볼 수 있습니다.</p>
+  </div>
+  <p class="guide-related"><span>관련</span> <a href="/GameInfo-Diablo2/items/">아이템 목록</a></p>
+  <p class="item-tags"><span class="item-tag">아이템</span><span class="item-tag">거래</span><span class="item-tag">용어</span><span class="item-tag">MF</span></p>
+</article>
+<article class="guide-card" id="how-to-use-this-site" data-category="reference" data-search="이사이트에서정보찾는법메뉴구성,검색·필터,한글·영문·별칭검색팁을안내합니다.사이트검색필터reference사이트활용메뉴한눈에룬—33종룬의이름·요구레벨·장착효과룬워드—룬순서·홈수·베이스·주요효과조합법—호라드릭큐브공식아이템—고유·세트아이템과옵션가이드—지금보고있는팁·입문글영상—공식·추천영상링크검색팁상단검색과각목록페이지검색은한국어명,영문명,별칭을함께노립니다.예를들어샤코는harlequincrest,할리퀸관모로도찾을수있습니다.url해시로특정항목에바로이동할수있습니다.예:가이드의이글은#how-to-use-this-site로연결됩니다.검수와출처기준정보는검수후공개하는것을원칙으로합니다.출처·저작권정책은출처·저작권페이지를참고하세요.오류를발견하면문의메일로알려주시면반영하겠습니다.">
+  <header class="guide-card-head">
+    <div>
+      <p class="guide-kicker">사이트 활용</p>
+      <h2 class="guide-title">이 사이트에서 정보 찾는 법</h2>
+      <p class="guide-summary">메뉴 구성, 검색·필터, 한글·영문·별칭 검색 팁을 안내합니다.</p>
+      <p class="guide-meta">검수 2026-07-24 · v2.7</p>
+    </div>
+    
+  </header>
+  <div class="guide-body prose">
+    <h3>메뉴 한눈에</h3>
+    <ul>
+      <li>룬 — 33종 룬의 이름·요구 레벨·장착 효과</li>
+      <li>룬워드 — 룬 순서·홈 수·베이스·주요 효과</li>
+      <li>조합법 — 호라드릭 큐브 공식</li>
+      <li>아이템 — 고유·세트 아이템과 옵션</li>
+      <li>가이드 — 지금 보고 있는 팁·입문 글</li>
+      <li>영상 — 공식·추천 영상 링크</li>
+    </ul>
+    <h3>검색 팁</h3>
+    <p>상단 검색과 각 목록 페이지 검색은 한국어명, 영문명, 별칭을 함께 노립니다. 예를 들어 샤코는 Harlequin Crest, 할리퀸 관모로도 찾을 수 있습니다.</p>
+    <p>URL 해시로 특정 항목에 바로 이동할 수 있습니다. 예: 가이드의 이 글은 #how-to-use-this-site 로 연결됩니다.</p>
+    <h3>검수와 출처</h3>
+    <p>기준정보는 검수 후 공개하는 것을 원칙으로 합니다. 출처·저작권 정책은 출처·저작권 페이지를 참고하세요. 오류를 발견하면 문의 메일로 알려 주시면 반영하겠습니다.</p>
+  </div>
+  <p class="guide-related"><span>관련</span> <a href="/GameInfo-Diablo2/sources/">출처</a><a href="/GameInfo-Diablo2/contact/">문의</a><a href="/GameInfo-Diablo2/about/">사이트 소개</a></p>
+  <p class="item-tags"><span class="item-tag">사이트</span><span class="item-tag">검색</span><span class="item-tag">필터</span></p>
+</article>
+    </div>
+
+    <p id="guide-empty" class="empty-state" hidden>조건에 맞는 가이드가 없습니다.</p>
   </main>
   <footer class="site-footer">
   <div class="container footer-inner">
@@ -134,5 +315,6 @@
 <script src="/GameInfo-Diablo2/assets/js/theme.js"></script>
 <script src="/GameInfo-Diablo2/assets/js/nav.js"></script>
 
+  <script type="module" src="/GameInfo-Diablo2/assets/js/guides.js"></script>
 </body>
 </html>

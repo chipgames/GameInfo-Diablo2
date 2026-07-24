@@ -2,6 +2,287 @@
   "schemaVersion": "1.0.0",
   "gameId": "diablo-2-resurrected",
   "type": "guides",
-  "generatedAt": "2026-07-21T00:00:00.000Z",
-  "items": []
+  "generatedAt": "2026-07-24T00:00:00.000Z",
+  "gameVersion": "2.7",
+  "source": {
+    "method": "manual",
+    "note": "ChipGames 자체 작성·검수 가이드"
+  },
+  "items": [
+    {
+      "id": "beginner-start",
+      "slug": "beginner-start",
+      "title": "초보자 시작 가이드",
+      "summary": "난이도·액트 진행, 마을·상인·저장, 초반에 알아두면 좋은 습관을 정리합니다.",
+      "category": "beginner",
+      "tags": [
+        "초보",
+        "입문",
+        "액트"
+      ],
+      "sections": [
+        {
+          "heading": "이 가이드의 대상",
+          "paragraphs": [
+            "디아블로 2 레저렉션을 처음 시작하거나, 오래 쉬었다가 돌아온 플레이어를 위한 짧은 입문입니다. 직업별 스킬 트리는 다루지 않고, 공통으로 알아두면 좋은 진행 요령만 정리합니다."
+          ]
+        },
+        {
+          "heading": "난이도와 진행",
+          "paragraphs": [
+            "일반 → 악몽 → 지옥 순으로 난이도가 올라갑니다. 처음에는 일반에서 스토리와 조작에 익숙해지는 것을 권합니다.",
+            "각 난이도는 액트 1~5로 나뉩니다. 막히면 레벨·장비·용병을 보강한 뒤 다시 도전하는 편이 효율적입니다."
+          ],
+          "bullets": [
+            "저장은 자주 하세요. 웨이포인트와 포털을 적극 활용합니다.",
+            "상인에게 물건 감정(Identify)·수리·용병 고용을 할 수 있습니다.",
+            "인벤토리가 가득 차면 재료·보석·룬부터 남기고 잡템은 정리하세요."
+          ]
+        },
+        {
+          "heading": "초반에 챙길 것",
+          "bullets": [
+            "생명력·저항이 붙는 방어구와 벨트(물약 칸)를 우선합니다.",
+            "이동 속도가 붙은 신발은 파밍·도망에 큰 도움이 됩니다.",
+            "용병은 초반 생존과 딜을 나눠 주는 동료입니다. 액트에 맞는 용병을 고용해 보세요.",
+            "호라드릭 큐브는 스토리 중 손에 넣습니다. 이후 재료 승급·소켓·조합에 씁니다."
+          ]
+        },
+        {
+          "heading": "이 사이트에서 이어서 볼 것",
+          "paragraphs": [
+            "룬 이름과 효과가 헷갈리면 룬 페이지를, 자주 쓰는 조합은 룬워드·큐브 조합법 페이지를 참고하세요."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "룬",
+          "path": "runes/"
+        },
+        {
+          "label": "룬워드",
+          "path": "runewords/"
+        },
+        {
+          "label": "큐브 조합법",
+          "path": "recipes/"
+        }
+      ],
+      "createdAt": "2026-07-24T00:00:00.000Z",
+      "updatedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedVersion": "2.7",
+      "verified": true
+    },
+    {
+      "id": "runes-runewords-basics",
+      "slug": "runes-runewords-basics",
+      "title": "룬과 룬워드 입문",
+      "summary": "룬이 무엇인지, 소켓·순서·베이스가 왜 중요한지, 사이트에서 어떻게 찾는지 설명합니다.",
+      "category": "beginner",
+      "tags": [
+        "룬",
+        "룬워드",
+        "소켓"
+      ],
+      "sections": [
+        {
+          "heading": "룬이란?",
+          "paragraphs": [
+            "룬은 소켓이 있는 장비에 꽂아 효과를 얻는 재료입니다. El(엘)부터 Zod(조드)까지 등급이 있으며, 높은 룬일수록 요구 레벨과 효과가 커집니다."
+          ]
+        },
+        {
+          "heading": "룬워드란?",
+          "paragraphs": [
+            "정해진 종류의 소켓 장비에, 정해진 룬을 정해진 순서대로 꽂으면 특별한 세트 효과가 발동합니다. 순서가 하나라도 틀리거나 소켓 수가 다르면 룬워드가 되지 않습니다."
+          ],
+          "bullets": [
+            "베이스(갑옷·투구·무기 등)와 홈(소켓) 수가 맞아야 합니다.",
+            "룬 순서는 왼쪽(또는 위)부터 가이드에 적힌 그대로입니다.",
+            "이미 마법·희귀 옵션이 붙은 아이템이 아니라, 보통은 일반(흰템) 소켓 장비를 씁니다."
+          ]
+        },
+        {
+          "heading": "사이트에서 확인하는 법",
+          "paragraphs": [
+            "룬 페이지에서 한국어·영문명과 장착 효과를 검색하세요. 룬워드 페이지에서는 룬 순서·홈 수·허용 베이스를 확인할 수 있습니다."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "룬 목록",
+          "path": "runes/"
+        },
+        {
+          "label": "룬워드 목록",
+          "path": "runewords/"
+        }
+      ],
+      "createdAt": "2026-07-24T00:00:00.000Z",
+      "updatedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedVersion": "2.7",
+      "verified": true
+    },
+    {
+      "id": "horadric-cube-tips",
+      "slug": "horadric-cube-tips",
+      "title": "호라드릭 큐브 활용 팁",
+      "summary": "큐브로 할 수 있는 일(룬·보석 승급, 소켓, 수리 등)과 자주 하는 실수를 정리합니다.",
+      "category": "systems",
+      "tags": [
+        "큐브",
+        "조합",
+        "보석"
+      ],
+      "sections": [
+        {
+          "heading": "큐브로 하는 일",
+          "paragraphs": [
+            "호라드릭 큐브는 재료를 넣고 변환(Transmute)해 다른 결과물을 만드는 장치입니다. 대표적으로 룬·보석 승급, 소켓 추가, 수리·충전, 일부 제작(크래프트)이 있습니다."
+          ]
+        },
+        {
+          "heading": "자주 하는 실수",
+          "bullets": [
+            "재료 개수·종류가 공식 조합과 다르면 아무 일도 일어나지 않습니다.",
+            "소켓 조합은 아이템 등급·종류 제한이 있습니다. 결과를 기대하기 전에 조합법 페이지를 확인하세요.",
+            "귀중품은 변환 전에 한 번 더 확인하세요. 되돌릴 수 없는 조합이 있습니다."
+          ]
+        },
+        {
+          "heading": "이 사이트에서",
+          "paragraphs": [
+            "큐브 조합법 페이지에서 분류(룬·보석·소켓·수리 등)와 검색으로 원하는 공식을 찾을 수 있습니다. 룬 이름은 룬 페이지 표기를 따릅니다."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "큐브 조합법",
+          "path": "recipes/"
+        },
+        {
+          "label": "룬",
+          "path": "runes/"
+        }
+      ],
+      "createdAt": "2026-07-24T00:00:00.000Z",
+      "updatedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedVersion": "2.7",
+      "verified": true
+    },
+    {
+      "id": "item-options-trading-terms",
+      "slug": "item-options-trading-terms",
+      "title": "아이템 옵션·거래 용어 읽기",
+      "summary": "한글 옵션 옆에 영어가 같이 적힌 이유와, MF·IAS 등 거래에서 자주 쓰는 약어를 소개합니다.",
+      "category": "systems",
+      "tags": [
+        "아이템",
+        "거래",
+        "용어",
+        "MF"
+      ],
+      "sections": [
+        {
+          "heading": "한글 (영문) 표기",
+          "paragraphs": [
+            "이 사이트의 아이템 옵션은 거래·검색 편의를 위해 한글명 뒤에 영문 옵션을 함께 적습니다. 예: 마법 아이템 발견 확률 증가 (Better Chance of Getting Magic Items).",
+            "아이템 이름·베이스·세트명도 가능하면 공식 한글명 (영문명) 형식을 사용합니다."
+          ]
+        },
+        {
+          "heading": "자주 보는 약어",
+          "bullets": [
+            "MF — Magic Find, 마법 아이템 발견 확률",
+            "IAS — Increased Attack Speed, 공격 속도",
+            "FCR — Faster Cast Rate, 시전 속도",
+            "FHR — Faster Hit Recovery, 타격 회복 속도",
+            "FRW — Faster Run/Walk, 달리기/걷기 속도",
+            "ED — Enhanced Damage/Defense, 피해·방어력 % 증가",
+            "CB / DS — Crushing Blow / Deadly Strike, 강타·치명적 공격"
+          ]
+        },
+        {
+          "heading": "인기 배지",
+          "paragraphs": [
+            "아이템 페이지의 「인기」 배지는 거래·빌드에서 자주 언급되는 항목을 표시합니다. 시세나 티어 순위가 아니며, 필터에서 「인기만」으로 좁혀 볼 수 있습니다."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "아이템 목록",
+          "path": "items/"
+        }
+      ],
+      "createdAt": "2026-07-24T00:00:00.000Z",
+      "updatedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedVersion": "2.7",
+      "verified": true
+    },
+    {
+      "id": "how-to-use-this-site",
+      "slug": "how-to-use-this-site",
+      "title": "이 사이트에서 정보 찾는 법",
+      "summary": "메뉴 구성, 검색·필터, 한글·영문·별칭 검색 팁을 안내합니다.",
+      "category": "reference",
+      "tags": [
+        "사이트",
+        "검색",
+        "필터"
+      ],
+      "sections": [
+        {
+          "heading": "메뉴 한눈에",
+          "bullets": [
+            "룬 — 33종 룬의 이름·요구 레벨·장착 효과",
+            "룬워드 — 룬 순서·홈 수·베이스·주요 효과",
+            "조합법 — 호라드릭 큐브 공식",
+            "아이템 — 고유·세트 아이템과 옵션",
+            "가이드 — 지금 보고 있는 팁·입문 글",
+            "영상 — 공식·추천 영상 링크"
+          ]
+        },
+        {
+          "heading": "검색 팁",
+          "paragraphs": [
+            "상단 검색과 각 목록 페이지 검색은 한국어명, 영문명, 별칭을 함께 노립니다. 예를 들어 샤코는 Harlequin Crest, 할리퀸 관모로도 찾을 수 있습니다.",
+            "URL 해시로 특정 항목에 바로 이동할 수 있습니다. 예: 가이드의 이 글은 #how-to-use-this-site 로 연결됩니다."
+          ]
+        },
+        {
+          "heading": "검수와 출처",
+          "paragraphs": [
+            "기준정보는 검수 후 공개하는 것을 원칙으로 합니다. 출처·저작권 정책은 출처·저작권 페이지를 참고하세요. 오류를 발견하면 문의 메일로 알려 주시면 반영하겠습니다."
+          ]
+        }
+      ],
+      "related": [
+        {
+          "label": "출처",
+          "path": "sources/"
+        },
+        {
+          "label": "문의",
+          "path": "contact/"
+        },
+        {
+          "label": "사이트 소개",
+          "path": "about/"
+        }
+      ],
+      "createdAt": "2026-07-24T00:00:00.000Z",
+      "updatedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedAt": "2026-07-24T00:00:00.000Z",
+      "reviewedVersion": "2.7",
+      "verified": true
+    }
+  ]
 }
